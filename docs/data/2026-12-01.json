@@ -1,0 +1,1029 @@
+{
+ "generated": "2026-12-01T07:30:43.160344+09:00",
+ "start": "2026-11-30T07:30:40+09:00",
+ "end": "2026-12-01T07:30:43.160344+09:00",
+ "window_label": "11/30(월) 07:30 ~ 12/1(화) 07:30",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input": 155479,
+  "output": 19593,
+  "cache_read": 37566,
+  "cache_write": 6261,
+  "calls": 7,
+  "max_prompt": 73789,
+  "cost": 0.026502684999999998,
+  "cost_usd": 0.0265
+ },
+ "sections": {
+  "WISET 직접 언급": {
+   "items": [],
+   "note": null,
+   "candidates": 0
+  },
+  "정부정책동향": {
+   "items": [
+    {
+     "title": "고정 지출 떠안는 건 부적절…‘재정 안정화’ 취지대로 가야[뉴스분석...",
+     "desc": "이준배 과학기술정보통신부 미래인재정책국장은 이공계 연구생활장려금 사업에 대해 “재원 변동성이 클 때는 다시 일반회계로 옮기는 협의를 진행하기로 했다”고 말했다. 금융위원회도 청년미래보금자리론의...",
+     "link": "https://www.khan.co.kr/article/202611302033005",
+     "naver_link": "https://n.news.naver.com/mnews/article/032/0003486039?sid=101",
+     "source": "경향신문",
+     "pub": "2026-11-30T20:33+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {
+      "참고보도": "인재·채용"
+     },
+     "summary": "과기정통부 이준배 미래인재정책국장이 이공계 연구생활장려금 사업의 재원 변동 시 일반회계 전환 협의 방침을 밝혔다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "미래기금, 존폐보다 설계가 문제···반도체 호황 끝나면?[뉴스분석]",
+       "source": "경향신문",
+       "link": "https://www.khan.co.kr/article/202611301625001"
+      }
+     ]
+    },
+    {
+     "title": "HMM, 성평등가족부 장관상…\"여성 고용 확대, 일·가정 양립 지원\"",
+     "desc": "HMM(011200)은 성평등가족부가 주관하는 '2026년 성평등 우수기업 유공 포상'에서 장관상을 받았다고 30일 밝혔다. HMM은 여성 고용을 확대하고 임직원의 일·가정 양립을 지원한 공로로 수상했다. HMM의 여성 근로자...",
+     "link": "https://www.news1.kr/industry/general-industry/6370592",
+     "naver_link": "https://n.news.naver.com/mnews/article/421/0009317937?sid=101",
+     "source": "뉴스1",
+     "pub": "2026-11-30T14:37+09:00",
+     "keyword": "성평등가족부",
+     "section": "정부정책동향",
+     "sub": "성평등가족부·여성가족부",
+     "alt_sections": {},
+     "summary": "HMM이 성평등가족부 주관 2026년 성평등 우수기업 포상에서 장관상을 받았으며 여성 직원 비율 33.5%를 밝혔다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "HMM, 성평등 우수기업 장관상…여성 고용·육아 지원 성과",
+       "source": "더팩트",
+       "link": "https://news.tf.co.kr/read/economy/2395018.htm"
+      },
+      {
+       "title": "HMM, 성평등 우수기업 장관상 수상…여성 근로자 비율 33.5%",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2654757"
+      },
+      {
+       "title": "국토연구원, 성평등 고용 국무총리 표창",
+       "source": "내일신문",
+       "link": "https://www.naeil.com/news/read/610551?ref=naver"
+      }
+     ]
+    },
+    {
+     "title": "초등돌봄 신청, 12월 1일부터 '정부24'서 한번에 끝낸다",
+     "desc": "교육부와 행정안전부, 보건복지부, 성평등가족부는 부처별로 흩어져 있던 초등돌봄 서비스를 '온동네 돌봄'이라는 하나의 브랜드로 통합해 정부24에서 원스톱으로 제공한다고 30일 밝혔다. 이번 개편에 따라 학부모들은...",
+     "link": "https://www.fnnews.com/news/202611301114155813",
+     "naver_link": "https://n.news.naver.com/mnews/article/014/0005611622?sid=102",
+     "source": "파이낸셜뉴스",
+     "pub": "2026-11-30T12:02+09:00",
+     "keyword": "성평등가족부",
+     "section": "정부정책동향",
+     "sub": "성평등가족부·여성가족부",
+     "alt_sections": {},
+     "summary": "교육부·행정안전부·보건복지부·성평등가족부가 12월 1일부터 정부24에서 초등돌봄을 통합 신청하는 '온동네 돌봄' 서비스를 제공한다고 밝혔다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "초등돌봄 신청도 정부24에서…부처별 돌봄 정보 통합",
+       "source": "더팩트",
+       "link": "https://news.tf.co.kr/read/life/2394971.htm"
+      },
+      {
+       "title": "집 근처 초등돌봄, 내일부터 ‘정부24’에서 한눈에 보고 신청",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/society/schooling/1289737.html"
+      },
+      {
+       "title": "초등돌봄 신청, 정부24에서 한 번에…'온동네 돌봄' 원스톱 서비스 개시",
+       "source": "BBS",
+       "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4121823"
+      },
+      {
+       "title": "초등돌봄 신청, “정부24에서 한 번에”…‘온동네 돌봄’으로 통합",
+       "source": "디지털타임스",
+       "link": "https://www.dt.co.kr/article/12097965?ref=naver"
+      },
+      {
+       "title": "3개 부처 흩어졌던 초등돌봄 정보 하나로…'온동네 돌봄' 원스톱 개통",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1721236/?sc=Naver"
+      },
+      {
+       "title": "우리 아이 방과후 어디에 맡길까…정부24에서 초등돌봄 ‘한눈에’",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=02296006645650968&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "초등돌봄 신청 정부24로 통합…시설 검색부터 서류 제출까지",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1721148/?sc=Naver"
+      },
+      {
+       "title": "초등돌봄 신청 ‘정부24’서 한 번에…부처별 돌봄 서비스 통합",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10953418?ref=naver"
+      },
+      {
+       "title": "초등돌봄 신청, 앞으로는 '정부24'에서 한 번에",
+       "source": "노컷뉴스",
+       "link": "https://www.nocutnews.co.kr/news/6614449?utm_source=naver&utm_medium=article&utm_campaign=20261130120014"
+      },
+      {
+       "title": "집 주변 초등돌봄시설 찾고 신청까지…정부24 '온동네 돌봄' 개편",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/local/moi/6369796"
+      },
+      {
+       "title": "초등돌봄 신청, 정부24서 한 번에⋯시설 검색ㆍ신청 통합",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2654634"
+      },
+      {
+       "title": "초등돌봄, 내일부터 정부24에서 한 번에 조회·신청",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261130015400530?input=1195m"
+      },
+      {
+       "title": "초등돌봄 신청, 12월 1일부터 정부24에서 한 번에",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2654668"
+      },
+      {
+       "title": "초등자녀 돌봄기관, 쉽게 빠르게 찾는다…'온동네 돌봄' 서비스 개시",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/policy/2026/11/30/2026113009323677439"
+      },
+      {
+       "title": "초등돌봄 조회부터 신청까지 정부24에서…12월 1일 서비스 개시",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261130000168"
+      },
+      {
+       "title": "부처별 초등돌봄, '온동네 돌봄' 통합…정부24서 온라인 신청",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261130_0003888224"
+      },
+      {
+       "title": "부처별로 나뉘었던 초등돌봄, ‘정부24’서 한 번에 신청한다",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026113011003786936"
+      },
+      {
+       "title": "정부24의 진화⋯출산축하금 등 19종 자동 신청ㆍ초등돌봄까지",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2654482"
+      },
+      {
+       "title": "초등돌봄 신청 12월부터 정부24서 한 번에…주변 시설 검색도 가능",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/society/education/6369961"
+      }
+     ]
+    },
+    {
+     "title": "지난해 공공·민간 R&D 투자 '139조' 돌파…GDP 대비 비중 '세계 2위'",
+     "desc": "과학기술정보통신부가 30일 발표한 '2025년도 연구개발활동조사 결과'에 따르면 지난해 국내 총 연구개발비는 139조 2,866억 원으로 전년(131조 4,62억원)보다 '8조 2,404억 원(6.3%)' 증가했다. GDP 대비 연구개발비...",
+     "link": "https://www.kyosu.net/news/articleView.html?idxno=212986",
+     "naver_link": "https://www.kyosu.net/news/articleView.html?idxno=212986",
+     "source": "교수신문",
+     "pub": "2026-11-30T19:44+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부가 30일 발표한 2025년도 연구개발활동조사 결과, 지난해 국내 총 연구개발비는 139조 2,866억 원으로 집계됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "지난해 국내 R&D 투자 139조 원...GDP 대비 세계 2위",
+       "source": "YTN",
+       "link": "https://www.ytn.co.kr/_ln/0105_202611300928378171"
+      }
+     ]
+    },
+    {
+     "title": "5G 단독모드 전국 상용화 시작… 통신 3사, 특화 서비스 경쟁 시동",
+     "desc": "통신업계는 맞춤형 요금제 출시일을 과학기술정보통신부가 5G SA 평가 지표 개발을 마치는 내년 상반기 이후로 전망한다. 올해 12월 진행하는 통신품질 평가에도 시범 측정한 5G SA 지표가 반영될 예정이다.",
+     "link": "http://www.metroseoul.co.kr/article/20261130500529",
+     "naver_link": "http://www.metroseoul.co.kr/article/20261130500529",
+     "source": "메트로신문",
+     "pub": "2026-11-30T15:56+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부가 5G SA 평가 지표를 개발하는 등 통신 3사의 5G 단독모드 전국 상용화 흐름을 보여준다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "12월 1일 '5G 단독모드' 온다…맞춤형 서비스 출시",
+       "source": "EBN",
+       "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733072"
+      },
+      {
+       "title": "SKT “1일부터 5G 단독모드 상용화”…최신 단말 18종부터 적용",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10953486?ref=naver"
+      },
+      {
+       "title": "5G, 접속 빨라지고 배터리 효율 개선…SKT·LG유플 단독망 상용화",
+       "source": "뉴스웍스",
+       "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=904870"
+      },
+      {
+       "title": "SKT, 5G SA 상용화…1만명 대상 맞춤형 통신 품질 실험",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1721087/?sc=Naver"
+      }
+     ]
+    },
+    {
+     "title": "사업체 종사자 23만8000명 증가…3분의 2는 임시·일용직",
+     "desc": "30일 고용노동부가 발표한 사업체노동력조사 결과에 따르면 10월 말 기준 종사자 수는... 2%), 본·지사 간 전출, 정년퇴직, 병가·육아휴직 등으로 인한 기타 이직은 1만6000명(30.7%) 늘었다. 상용근로자 1인...",
+     "link": "https://news.tf.co.kr/read/life/2395074.htm",
+     "naver_link": "https://n.news.naver.com/mnews/article/629/0000556890?sid=102",
+     "source": "더팩트",
+     "pub": "2026-11-30T15:32+09:00",
+     "keyword": "고용노동부+육아",
+     "section": "정부정책동향",
+     "sub": "고용노동부",
+     "alt_sections": {},
+     "summary": "고용노동부가 발표한 10월 사업체노동력조사 결과, 종사자가 23만8000명 늘었고 증가분의 3분의 2가 임시·일용직이었다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "고용 증가분 66%가 임시일용직…임금 상승률은 물가보다 낮은 수준",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1721282/?sc=Naver"
+      },
+      {
+       "title": "10월 사업체 종사자 23만8000명 늘어…증가분 3분의 2가 임시·일용직",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10953696?ref=naver"
+      },
+      {
+       "title": "자발적 이직 1년새 30% 급증…대형마트 휴업 등에 '불황형 퇴사'도",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261130086400530?input=1195m"
+      }
+     ]
+    },
+    {
+     "title": "11월 25~12월 1일 ‘여성폭력 추방주간’…폭력, 인권넘어 건강 위협",
+     "desc": "성평등가족부가 전국 만 19세 이상 여성 7,027명을 대상으로 조사한 ‘2024년 여성폭력 실태’를 살펴보면, 우리나라 성인 여성의 36.1%가 평생 신체적·성적·정서적·경제적 폭력이나 통제, 스토킹 등 여성폭력 피해를 한 번...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/11/30/20261130500072?wlog_tag3=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/081/0003704384?sid=103",
+     "source": "서울신문",
+     "pub": "2026-11-30T10:41+09:00",
+     "keyword": "성평등가족부",
+     "section": "정부정책동향",
+     "sub": "성평등가족부·여성가족부",
+     "alt_sections": {},
+     "summary": "성평등가족부의 2024년 여성폭력 실태조사에서 성인 여성의 36.1%가 평생 폭력 피해를 경험했다고 나타났다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 534
+  },
+  "유관기관동향": {
+   "items": [
+    {
+     "title": "[인사] 한국전기연구원",
+     "desc": "◆한국전기연구원 ▶기술사업화본부장 박상훈 ▶감사부장 백창제 ▶감사실장 김대웅 ▶경영기획실장 김기홍 ▶예산실장 노병욱 ▶사업운영실장 김영욱 ▶총무복지실장 배삼열 ▶인력개발실장 지현미 ▶재무실장 장우영...",
+     "link": "https://www.joongang.co.kr/article/25483326",
+     "naver_link": "https://n.news.naver.com/mnews/article/025/0003569036?sid=102",
+     "source": "중앙일보",
+     "pub": "2026-12-01T00:01+09:00",
+     "keyword": "한국전기연구원",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "한국전기연구원 기술사업화본부장 박상훈 등 본부·실장급 인사가 발표됐다. 같은 인사 기사가 여러 매체에 중복 게재됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "[11월30일 인사종합] 지식재산처 외",
+       "source": "디지털타임스",
+       "link": "https://www.dt.co.kr/article/12098118?ref=naver"
+      },
+      {
+       "title": "[인사] 한국농촌경제연구원 外",
+       "source": "국민일보",
+       "link": "https://www.kmib.co.kr/article/20261130501662"
+      },
+      {
+       "title": "12월1일 인사",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/society/internalmove/1289824.html"
+      },
+      {
+       "title": "[인사] 효성그룹 / DB그룹 / 롯데카드 등",
+       "source": "매일경제",
+       "link": "https://www.mk.co.kr/article/12221920"
+      },
+      {
+       "title": "오늘의 인사 종합",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=03480086645650968&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "[인사] 한국전기연구원 외",
+       "source": "한국일보",
+       "link": "https://www.hankookilbo.com/news/article/A2026113016000001734?did=NA"
+      },
+      {
+       "title": "오늘의 인사-한국전기연구원, 한국농촌경제연구원 외",
+       "source": "경향신문",
+       "link": "https://www.khan.co.kr/article/202611301551001"
+      },
+      {
+       "title": "[인사] 11월 30일",
+       "source": "메트로신문",
+       "link": "http://www.metroseoul.co.kr/article/20261130500459"
+      },
+      {
+       "title": "<오늘의 인사>",
+       "source": "아주경제",
+       "link": "https://www.ajunews.com/view/20261130130203838"
+      },
+      {
+       "title": "[인사] 연합뉴스TV, 롯데카드, DB그룹 외",
+       "source": "비즈니스포스트",
+       "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453241"
+      },
+      {
+       "title": "[인사]한국전기연구원 기술사업화본부장 박상훈",
+       "source": "BBS",
+       "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4121779"
+      }
+     ]
+    },
+    {
+     "title": "화학연, 미지 물질 원자구조 스스로 찾아내는 AI 기술 개발",
+     "desc": "한국화학연구원은 나경석 화학AI연구팀과 박찬영 KAIST 산업및시스템공학과 교수 연구팀이 미지 물질의 원자구조를 스스로 찾아내는 AI 기술을 개발했다고 30일 밝혔다. 연구팀은 지난 2024년 화학식을 알면 합성에...",
+     "link": "https://zdnet.co.kr/view/?no=20261130222248",
+     "naver_link": "https://n.news.naver.com/mnews/article/092/0002447565?sid=105",
+     "source": "지디넷코리아",
+     "pub": "2026-11-30T22:23+09:00",
+     "keyword": "한국화학연구원",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "한국화학연구원 나경석 팀과 KAIST 박찬영 교수팀이 미지 물질의 원자구조를 스스로 찾는 AI 기술을 개발했다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "화학연, 화학 자율실험의 난제 푸는 AI 개발",
+       "source": "금강일보",
+       "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196501"
+      },
+      {
+       "title": "화학연 '분광·분석 데이터로 분자·결정구조 식별' AI 개발",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261130_0003889173"
+      },
+      {
+       "title": "원자 구조 몰라도 ‘알아서 척척’…AI로 미지 화학물질 찾는다",
+       "source": "디지털타임스",
+       "link": "https://www.dt.co.kr/article/12097983?ref=naver"
+      },
+      {
+       "title": "잘모르는 화학물질 구조 예측 AI 성능 3배 향상",
+       "source": "동아사이언스",
+       "link": "https://www.dongascience.com/news/view/81136"
+      },
+      {
+       "title": "“미지 물질 원자구조 AI가 찾아낸다”…신약·신소재 개발 가속도",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10953902?ref=naver"
+      },
+      {
+       "title": "화학 자율실험 난제 '원자구조 식별', AI로 푼다",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/local/daejeon-chungnam/6369953"
+      },
+      {
+       "title": "AI가 미지 물질 원자구조 찾아낸다…화학 자율실험실 난제 해결[과학을...",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026113010500944072"
+      }
+     ]
+    },
+    {
+     "title": "“국가 R&D체계 재설계해야”…전략·연구·성과 기반 선순환 혁신 필요",
+     "desc": "전략과 거버넌스, 연구수행 방식, 성과 관리 등의 측면에서 국가 R&D 체계를 재설계해야 한다.” 이민형(사진) 과학기술정책연구원(STEPI) 선임연구위원은 30일 대전 유성구 한국화학연구원 상생기술협력센터에서 열린...",
+     "link": "https://www.dt.co.kr/article/12098054?ref=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/029/0003061960?sid=105",
+     "source": "디지털타임스",
+     "pub": "2026-11-30T16:54+09:00",
+     "keyword": "STEPI",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "이민형 STEPI 선임연구위원이 30일 대전 포럼에서 전략·연구·성과 기반의 국가 R&D 체계 재설계를 주장했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "\"출연연 AI시대 새 임무, 연구문화·성과 창출 방식 바꿔야\"",
+       "source": "대덕넷",
+       "link": "http://www.hellodd.com/news/articleView.html?idxno=114065"
+      }
+     ]
+    },
+    {
+     "title": "지질연 연구자들, 핵심광물 공급망 다룬 서적 출간...韓 자원 확보 전략...",
+     "desc": "정부출연연구기관(출연연)의 핵심광물 전문가들이 광물 공급망 위험을 분석하고, 해외 공급처 다변화와 국내 가공 역량 확보 등 우리나라의 대응 방향을 제시했다. 한국지질자원연구원(원장 권이균)은 소속 연구자들이...",
+     "link": "https://www.etnews.com/20261130000455",
+     "naver_link": "https://n.news.naver.com/mnews/article/030/0003491519?sid=105",
+     "source": "전자신문",
+     "pub": "2026-11-30T16:43+09:00",
+     "keyword": "출연연",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "한국지질자원연구원 등 출연연 핵심광물 전문가들이 광물 공급망 위험 분석과 국내 대응 방향을 담은 서적을 출간했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "“과학기술인 성장을 이끌다”…포용성장 연구인력 양성 등 성과 발표",
+     "desc": "“과학기술인의 성장과 경력 설계를 이끈다.” 국가과학기술인력개발원(KIRD)은 30일 대전 유성구 대전컨벤션센터(DCC)에서 ‘2026년 LinKIRD: 과학기술인 잇다 페스티벌’을 했다고 밝혔다. 이날 행사는 KIRD의 한 해...",
+     "link": "https://www.dt.co.kr/article/12098024?ref=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/029/0003061929?sid=105",
+     "source": "디지털타임스",
+     "pub": "2026-11-30T15:58+09:00",
+     "keyword": "KIRD",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {
+      "참고보도": "인재·채용"
+     },
+     "summary": "KIRD가 30일 대전컨벤션센터에서 과학기술인 잇다 페스티벌을 열고 인재양성 8개 사업의 성과를 공유했다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "KIRD 인재양성 8개 사업 성과 한자리에…'과학기술인 잇다 페스티벌' 개...",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261130000433"
+      }
+     ]
+    },
+    {
+     "title": "ETRI, 안경없이 50개 시점서 보는 실시간 입체영상기술 국제무대 공개",
+     "desc": "한국전자통신연구원(ETRI)은 다음달 2일부터 4일까지 말레이시아 쿠알라룸푸르에서 열리는 국제 컴퓨터... 기존에는 입체공간을 구현하기 위해 많은 카메라와 복잡한 영상 처리 과정이 필요했지만 ETRI는 인공지능 기반...",
+     "link": "https://www.newsis.com/view/NISX20261130_0003889089",
+     "naver_link": "https://n.news.naver.com/mnews/article/003/0014353982?sid=102",
+     "source": "뉴시스",
+     "pub": "2026-11-30T15:32+09:00",
+     "keyword": "ETRI",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "ETRI가 말레이시아 시그라프 아시아 2026에서 안경 없이 50개 시점으로 보는 실시간 입체영상 기술을 공개한다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "[사이언스게시판] 국립어린이과학관, 성균관대 무용학과와 '춤추는 과학...",
+       "source": "동아사이언스",
+       "link": "https://www.dongascience.com/news/view/81146"
+      },
+      {
+       "title": "ETRI, 안경 없이 50개 시점서 보는 입체영상 기술 공개",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1721483/?sc=Naver"
+      },
+      {
+       "title": "현실 공간을 실시간 입체영상으로…ETRI, 국제무대서 기술 공개",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/local/daejeon-chungnam/6370515"
+      },
+      {
+       "title": "“안경 없이 360도 실감 관람”…ETRI, 입체영상 실시간 중계기술 공개",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10953280?ref=naver"
+      }
+     ]
+    },
+    {
+     "title": "[인사] UST·전기연·에너지연",
+     "desc": "과학기술연합대학원대학교(UST·총장 강대임)와 한국전기연구원(원장 강상희), 한국에너지기술연구원(원장 정학근) 12월 1일자로 다음과 같이 인사를 실시한다고 밝혔다. ◇ UST △ 학사실장 김희권 △ 입학실장 정주현...",
+     "link": "http://www.hellodd.com/news/articleView.html?idxno=114052",
+     "naver_link": "http://www.hellodd.com/news/articleView.html?idxno=114052",
+     "source": "대덕넷",
+     "pub": "2026-11-30T15:04+09:00",
+     "keyword": "한국전기연구원",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "과학기술연합대학원대학교, 한국전기연구원, 한국에너지기술연구원이 12월 1일자 인사를 실시한다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "한국과총 전북연합회, 12월 2일 '새만금 RE100 산단' 정책 포럼",
+     "desc": "한국과학기술단체총연합회(한국과총)의 기후위기 대응을 위한 지역 특화 탄소중립 정책포럼이다. 한국과총 전북지역연합회, 전북환경운동연합 전북도의회가 공동으로 주최하는 이번 포럼은 세 가지의 발제, 지정...",
+     "link": "https://www.news1.kr/local/jeonbuk/6370456",
+     "naver_link": "https://n.news.naver.com/mnews/article/421/0009317742?sid=102",
+     "source": "뉴스1",
+     "pub": "2026-11-30T13:23+09:00",
+     "keyword": "과총",
+     "section": "유관기관동향",
+     "sub": "과총·단체",
+     "alt_sections": {},
+     "summary": "한국과총 전북지역연합회 등이 12월 2일 새만금 RE100 산단 관련 정책 포럼을 연다고 알렸다. 전력망과 환경 해법이 논의 주제다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "현대차 데이터센터 \"전기는 어디서?\"…새만금 RE100 산단 12월 2일 토론회",
+       "source": "프레시안",
+       "link": "https://www.pressian.com/pages/articles/2026113022201622384?utm_source=naver&utm_medium=search"
+      },
+      {
+       "title": "현대차 9조원 투자 새만금 RE100 산단, 전력망·환경 해법 찾는다",
+       "source": "경향신문",
+       "link": "https://www.khan.co.kr/article/202611301540001"
+      }
+     ]
+    },
+    {
+     "title": "대덕특구본부, 올해 첨단기술 창업 35개사 지원…전년도보다 84% 향상",
+     "desc": "한국과학기술원(KAIST)과 함께 새로 만든 전문경영인 교육과정 'L.E.A.D.'에는 1기 교육생 26명이 참여하고 있다. 대덕특구본부는 내년에도 지역 혁신기관과 힘을 합쳐 공공기술 기반의 기획창업을 활성화하고, 바이오...",
+     "link": "https://cc.newdaily.co.kr/site/data/html/2026/11/30/2026113050194.html",
+     "naver_link": "https://cc.newdaily.co.kr/site/data/html/2026/11/30/2026113050194.html",
+     "source": "뉴데일리",
+     "pub": "2026-11-30T12:02+09:00",
+     "keyword": "KAIST",
+     "section": "유관기관동향",
+     "sub": "4대 과학기술원",
+     "alt_sections": {},
+     "summary": "대덕특구본부가 올해 첨단기술 창업 35개사를 지원해 전년보다 84% 늘었다고 밝혔다. KAIST와 전문경영인 교육과정도 신설했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "신규창업 19곳서 35곳으로···대덕특구, 딥테크 씨앗 '무럭무럭'",
+       "source": "대덕넷",
+       "link": "http://www.hellodd.com/news/articleView.html?idxno=114062"
+      },
+      {
+       "title": "대덕특구, 딥테크 기업 35개사 창업 지원…전년比 84%↑",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10953759?ref=naver"
+      },
+      {
+       "title": "대덕특구, 딥테크 창업 지원 성과 '껑충'…전년 대비 84% 증가",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261130000093"
+      }
+     ]
+    },
+    {
+     "title": "\"D램·HBM·낸드 수성 골든타임 1~2년…K-반도체 위기 경고\"",
+     "desc": "공학한림원 반도체특위, 8대 핵심 분야 경쟁력·골든타임 진단 반도체 산업에서 한국이 앞서고 있는 D램, 고대역폭 메모리(HBM), 낸드(NAND) 등의 수성을 위한 골든타임이 1~2년밖에 남지 않았다는 전문가 진단이 나왔다....",
+     "link": "https://www.yna.co.kr/view/AKR20261130086600017?input=1195m",
+     "naver_link": "https://n.news.naver.com/mnews/article/001/0016471229?sid=105",
+     "source": "연합뉴스",
+     "pub": "2026-11-30T12:00+09:00",
+     "keyword": "공학한림원",
+     "section": "유관기관동향",
+     "sub": "과학기술한림원",
+     "alt_sections": {},
+     "summary": "한국공학한림원 반도체특위가 포럼에서 D램·HBM·낸드 수성 골든타임을 1~2년으로 진단하고 대응전략 8개를 제시했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "역대급 호황 K반도체 위기 경고… “수성 골든타임 1∼2년”",
+       "source": "세계일보",
+       "link": "https://www.segye.com/newsView/20261130516072?OutUrl=naver"
+      },
+      {
+       "title": "[SK하이닉스 개편] ②HBM4 이후 글로벌 전략…미주 R&D·패키징 힘 싣나",
+       "source": "대한경제",
+       "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611301021314690155"
+      },
+      {
+       "title": "[관풍루] 스페인의 '반트럼프'인 산체스 총리 8년 집권에 종지부. 트럼프...",
+       "source": "매일신문",
+       "link": "https://www.imaeil.com/page/view/2026113017230462320"
+      },
+      {
+       "title": "국내 반도체 석학들 “韓 메모리, 수성 골든타임 1~2년 남았다”",
+       "source": "매일경제",
+       "link": "https://www.mk.co.kr/article/12222137"
+      },
+      {
+       "title": "[기획] 한림원 섬뜩한 경고 “K-칩 골든타임 2년”",
+       "source": "디지털타임스",
+       "link": "https://www.dt.co.kr/article/12098108?ref=naver"
+      },
+      {
+       "title": "반도체 호황에 울린 경고…“낸드 1년, D램 2년 내 대응해야”",
+       "source": "중앙일보",
+       "link": "https://www.joongang.co.kr/article/25483283"
+      },
+      {
+       "title": "“韓 반도체 골든타임 1~2년…주52시간 풀고 선제투자 나서야”",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20120881?ref=naver"
+      },
+      {
+       "title": "\"K반도체 골든타임 1~3년뿐\" … 中 추격에 메모리 초호황도 안심 못한다",
+       "source": "뉴데일리경제",
+       "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050365.html"
+      },
+      {
+       "title": "삼성·SK 반도체 올드보이의 조언 “메모리 기술 변곡점 노리는 中 추격...",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10954364?ref=naver"
+      },
+      {
+       "title": "\"韓 메모리 수성 시한 1~2년…첨단 파운드리는 내년이 분수령\"",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202611301546037907"
+      },
+      {
+       "title": "메모리 초호황 속 中 맹추격…\"낸드 1년·D램 2년이 골든타임\"[현장]",
+       "source": "아이뉴스24",
+       "link": "http://www.inews24.com/view/2031957"
+      },
+      {
+       "title": "거세지는 中추격에..\"K메모리 골든타임 1~2년에 불과\"",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/industry/2026/11/30/2026113014140068050"
+      },
+      {
+       "title": "반도체 사상 최대 호황인데… “K반도체 골든타임 1~3년뿐”",
+       "source": "조선일보",
+       "link": "https://www.chosun.com/economy/tech_it/2026/11/30/ZDS54JEKGZBVDISKQ6TR5MGLS4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
+      },
+      {
+       "title": "“K-반도체, 경쟁 우위 정점 2027~2029년 예상”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/economy/marketing/1289780.html"
+      },
+      {
+       "title": "오늘의 프리미엄9 콘텐츠 다이제스트(11월 30일)",
+       "source": "한국경제",
+       "link": "https://www.hankyung.com/article/202611309365i"
+      },
+      {
+       "title": "“낸드 기술격차 사실상 소멸”…K반도체 ‘위태’",
+       "source": "뉴스토마토",
+       "link": "http://www.newstomato.com/ReadNews.aspx?no=1322383&inflow=N"
+      },
+      {
+       "title": "[포토] 한국 반도체산업의 생존의 골든타임과 대응전략",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261130000414"
+      },
+      {
+       "title": "공학한림원 “D램ㆍHBMㆍ낸드 K-반도체 ‘초격차’ 수성 골든타임 1~2년...",
+       "source": "대한경제",
+       "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611301445265580246"
+      },
+      {
+       "title": "[포토] 한국공학한림원 반도체특별위원회 포럼",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261130000381"
+      },
+      {
+       "title": "\"낸드 한중 기술격차 1년 이내…K반도체 골든타임 2~3년뿐\"(종합)",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/industry/general-industry/6370520"
+      },
+      {
+       "title": "삼성 휴머노이드 직접 본 독립이사 “굉장한 발전…로봇 손 잘 만들어”",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10953983?ref=naver"
+      },
+      {
+       "title": "잘나가는 K-반도체에 ‘위기 경고’…HBM·첨단 파운드리 골든타임은 내...",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2654676"
+      },
+      {
+       "title": "\"韓 반도체 호황에도 中 추격 등 대비 골든타임 1~3년 불과\"",
+       "source": "동아사이언스",
+       "link": "https://www.dongascience.com/news/view/81137"
+      },
+      {
+       "title": "K-반도체 경고 \"D램·HBM·낸드 수성 골든타임 1~2년\"",
+       "source": "SBS",
+       "link": "https://biz.sbs.co.kr/article_hub/20000349713?division=NAVER"
+      },
+      {
+       "title": "\"K-반도체 '변곡점', 미래 경쟁력 위기감…새 성장 기회 고민해야\"",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/industry/general-industry/6368737"
+      },
+      {
+       "title": "K반도체 경쟁우위 언제까지…공학한림원, 8대 대응전략 제시",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026112809543535442"
+      }
+     ]
+    }
+   ],
+   "note": null,
+   "candidates": 284
+  },
+  "여성과학기술인": {
+   "items": [],
+   "note": null,
+   "candidates": 18
+  },
+  "참고보도": {
+   "items": [
+    {
+     "title": "'결혼·자녀 필요' 인식 반등…20대·미혼이 이끌었다",
+     "desc": "30일 한국보건사회연구원가 발간한 '출산·결혼 관련 가치관 변화 심층분석 연구' 보고서에 따르면... 있도록 일·가정 양립의 어려움, 주거비 부담, 고용 불안정 등 출산 이행을 제약하는 구조적 장벽을...",
+     "link": "https://www.newsis.com/view/NISX20261130_0003889176",
+     "naver_link": "https://n.news.naver.com/mnews/article/003/0014354403?sid=102",
+     "source": "뉴시스",
+     "pub": "2026-11-30T18:17+09:00",
+     "keyword": "일가정양립+연구",
+     "section": "참고보도",
+     "sub": "일·가정양립",
+     "alt_sections": {},
+     "summary": "한국보건사회연구원 보고서에 따르면 결혼·자녀 필요 인식이 반등했으며, 일·가정 양립 어려움과 주거비 부담 등이 출산 이행의 제약으로 꼽혔다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "아이티센그룹 4개 계열사, ‘2026 일·생활 균형 우수기업’ 선정",
+     "desc": "고용노동부와 관계부처, 경제·노동단체가 일·육아 병행과 유연근무, 근로시간 단축, 휴가 사용에서 모범을 보인 기업을 뽑는다. 올해는 서면 심사와 현장 실사를 거쳐 124개 기업이 선정됐다. 아이티센그룹은 매월 둘째...",
+     "link": "https://www.ddaily.co.kr/page/view/2026113016140305194",
+     "naver_link": "https://n.news.naver.com/mnews/article/138/0002250384?sid=105",
+     "source": "디지털데일리",
+     "pub": "2026-11-30T16:22+09:00",
+     "keyword": "고용노동부+육아",
+     "section": "참고보도",
+     "sub": "기타 동향",
+     "alt_sections": {},
+     "summary": "고용노동부 등이 일·육아 병행과 유연근무 등에 모범을 보인 2026 일·생활 균형 우수기업 124개를 선정했다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "참고보도",
+     "related": [
+      {
+       "title": "메디오젠, ‘2026 대한민국 일·생활 균형 우수기업’ 선정",
+       "source": "디지털타임스",
+       "link": "https://www.dt.co.kr/article/12097993?ref=naver"
+      },
+      {
+       "title": "육아휴직·유연근무 확대…토니모리, 일·생활 균형 우수기업 선정",
+       "source": "매일경제",
+       "link": "https://www.mk.co.kr/article/12221490"
+      },
+      {
+       "title": "콜마그룹, '2026 콜마 커넥트 위크' 진행…지역사회 온기 전달",
+       "source": "더팩트",
+       "link": "https://news.tf.co.kr/read/economy/2394714.htm"
+      }
+     ],
+     "moved_from": "정부정책동향"
+    },
+    {
+     "title": "철도ㆍ조선ㆍ복지 줄줄이 파업 예고…연말까지 노사 갈등",
+     "desc": "올해는 전통적인 임금ㆍ인력 갈등에 더해 개정 노동조합법(노란봉투법) 시행에 따른 원하청 교섭 범위, 공공기관 지방이전ㆍ통폐합, 이익 연동 성과급제 등 구조적 쟁점까지 노사 교섭의 쟁점으로 떠올랐다. 30일...",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611301232586260192",
+     "naver_link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611301232586260192",
+     "source": "대한경제",
+     "pub": "2026-12-01T06:40+09:00",
+     "keyword": "공공기관+통폐합",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "철도·조선·복지 등 공공기관 노사가 임금·인력 갈등에 더해 노란봉투법 시행, 지방이전·통폐합 등 구조적 쟁점으로 파업을 예고했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "하청 원청교섭에 창사 첫 파업 위기까지…업종별 ‘뇌관’ 제각각",
+       "source": "대한경제",
+       "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611301313394970198"
+      }
+     ]
+    },
+    {
+     "title": "일 잘하는 6급 96명, 조기 승진한다",
+     "desc": "분야별로 산업·국토·환경·에너지, 기획 조정 등 9개 분과의 ‘일반 정책 인재’가 86명, 부처 구분 없는 ‘첨단 과학기술 인재’는 10명이다. 남성이 60명, 여성은 36명이다. 6급 재직 연수별로 보면 △2년 미만 8명...",
+     "link": "https://www.segye.com/newsView/20261130519126?OutUrl=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/022/0004179402?sid=102",
+     "source": "세계일보",
+     "pub": "2026-12-01T06:04+09:00",
+     "keyword": "과학기술인재",
+     "section": "참고보도",
+     "sub": "인재·채용",
+     "alt_sections": {},
+     "summary": "6급 공무원 96명이 조기 승진 대상으로 발탁됐으며, 일반정책인재 86명과 첨단과학기술인재 10명으로 나뉘었다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "‘일잘러’ 공무원 96명 4년 일찍 5급 된다",
+       "source": "서울신문",
+       "link": "https://www.seoul.co.kr/news/peoples/2026/12/01/20261201023007?wlog_tag3=naver"
+      },
+      {
+       "title": "9년 걸리던 사무관 승진, 5년 만에…6급 공무원 96명 발탁",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202611301705251737"
+      },
+      {
+       "title": "4년 일찍 승진하는 '일잘러'…인정받은 6급 공무원 96명",
+       "source": "SBS",
+       "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869329&plink=ORI&cooper=NAVER"
+      },
+      {
+       "title": "유튜브 끼워팔기 막고 재난문자 번역 늘리고…6급 96명 사무관 조기승진",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/politics/pm-bai-comm/6369978"
+      },
+      {
+       "title": "첫 5급 조기승진 합격자 96명…승진 기간 평균 4년 점프",
+       "source": "노컷뉴스",
+       "link": "https://www.nocutnews.co.kr/news/6614277?utm_source=naver&utm_medium=article&utm_campaign=20261130091512"
+      },
+      {
+       "title": "유튜브 '꼼수' 잡아 요금 낮춘 공무원…5급 '고속승진'",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=01518646645650968&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "유튜브 끼워팔기 방지·다국어 재난정보…'일잘러' 6급 조기승진",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261130021800001?input=1195m"
+      },
+      {
+       "title": "올해 첫 5급 조기승진 합격자 96명…평균 승진기간 4년 단축",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261130_0003888002"
+      }
+     ]
+    },
+    {
+     "title": "한유원·공영홈쇼핑, 통합 첫발… 방식·예산·지방이전 '산 넘어 산'",
+     "desc": "배주현 공영홈쇼핑 노조위원장은 \"단순한 공공기관 통폐합에 그치지 않고 중기부와 통합 기관이 경쟁력을 가질 수 있도록 법제화와 예산 책정이 사전에 명확히 이뤄져야 한다는 의견을 전달했다\"고 말했다. 최근 지역...",
+     "link": "https://www.news1.kr/industry/sb-founded/6370235",
+     "naver_link": "https://n.news.naver.com/mnews/article/421/0009317767?sid=101",
+     "source": "뉴스1",
+     "pub": "2026-11-30T13:36+09:00",
+     "keyword": "공공기관+통폐합",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "한국농수산식품유통공사와 공영홈쇼핑의 통합이 시작됐으나 통합 방식, 예산, 지방이전 등 과제가 남아 있다고 보도했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "인사혁신처, 숨은 인재 발굴 국민 손으로…'국민추천제' 확 바꿨다",
+     "desc": "국가와 공공기관 주요 직위에 적합한 인재를 국민이 직접 발굴하고 추천하는 길이 한층 넓어진다.... 이밖에 추천 사유 작성 지침(가이드)을 마련하고 기관 명의 추천, 세부 추천 직위명 제공, 추천 이력 저장 기능 등을...",
+     "link": "https://www.etnews.com/20261130000204",
+     "naver_link": "https://n.news.naver.com/mnews/article/030/0003491303?sid=102",
+     "source": "전자신문",
+     "pub": "2026-11-30T12:01+09:00",
+     "keyword": "공공기관+지침",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "인사혁신처가 국민추천제를 개편해 국가와 공공기관 주요 직위에 국민이 직접 인재를 추천할 수 있는 길을 넓혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "'3일 연속 야간근무 안 된다' 권고에도…공공기관 75%는 제한 없어",
+     "desc": "20곳 중 15곳은 보건복지부 간호사 야간근무 지침이 따로 있는 병원이었다. 병원을 뺀 일반 공공기관 63곳 중에서는 5곳(7.9%)에 그쳤다. 제한 규정을 둔 20곳 가운데 절반인 10곳은 예외조항을 함께 뒀다. 수서고속철도(SRT)...",
+     "link": "https://www.news1.kr/society/labor/6370107",
+     "naver_link": "https://n.news.naver.com/mnews/article/421/0009317086?sid=102",
+     "source": "뉴스1",
+     "pub": "2026-11-30T10:36+09:00",
+     "keyword": "공공기관+지침",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "공공기관 20곳 중 15곳은 간호사 야간근무 지침이 있는 병원이었고, 일반 공공기관 63곳 중에서는 5곳만 야간근무 제한을 두고 있었다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "\"교부세 31조 감소 우려\"…전국 시장·군수·구청장 공동 대응 나섰다",
+     "desc": "협의회는 성평등가족부 소관 17개 사업의 국고보조율이 현행 70%에서 50%로 낮아지면 지방정부가 3180억원가량을 추가 부담해야 할 것으로 추산했다. 2022년 지방으로 이양된 사회복무요원 지원사업도 지방정부의 재정...",
+     "link": "https://www.mt.co.kr/policy/2026/11/30/2026112722130191222",
+     "naver_link": "https://n.news.naver.com/mnews/article/008/0005448071?sid=102",
+     "source": "머니투데이",
+     "pub": "2026-11-30T09:02+09:00",
+     "keyword": "성평등가족부",
+     "section": "참고보도",
+     "sub": "기타 동향",
+     "alt_sections": {},
+     "summary": "전국 시장·군수·구청장 협의회가 성평등가족부 소관 17개 사업의 국고보조율이 70%에서 50%로 낮아질 경우 지방정부 추가 부담이 3180억원가량이라고 추산했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "참고보도",
+     "related": [],
+     "moved_from": "정부정책동향"
+    },
+    {
+     "title": "[김민아 칼럼]‘국정원장 강금실’ 문제 삼는 이들에게",
+     "desc": "또 다른 보수 성향 B신문은 영국 MI6·미국 CIA의 첫 여성 수장을 언급하며, 이들이 수십년간 정보기관에 몸담은 요원 출신임을 강조했다. 이런 비교를 하려면 국정원의 여성 간부 비율·보직 현황을 MI6·CIA와 비교해봐야...",
+     "link": "https://www.khan.co.kr/article/202611301610001",
+     "naver_link": "https://n.news.naver.com/mnews/article/032/0003485956?sid=110",
+     "source": "경향신문",
+     "pub": "2026-11-30T16:10+09:00",
+     "keyword": "첫 여성",
+     "section": "참고보도",
+     "sub": "기타 동향",
+     "alt_sections": {},
+     "summary": "또 다른 보수 성향 B신문은 영국 MI6·미국 CIA의 첫 여성 수장을 언급하며, 이들이 수십년간 정보기관에 몸담은 요원 출신임을 강조했다. 이런 비교를 하려면…",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "참고보도",
+     "related": [],
+     "moved_from": "여성과학기술인"
+    }
+   ],
+   "note": null,
+   "candidates": 72
+  },
+  "기고칼럼": {
+   "items": [
+    {
+     "title": "[주춘렬 칼럼] 젠슨 황 귀환과 AI 인재전쟁",
+     "desc": "지금 한국은 이공계 핵심두뇌의 해외유출이 끊이지 않고 스타급 인재의 빈곤에 허덕인 지 오래다. 이래서는 핵심인재가 좌우하는 첨단기술전쟁은 해보나 마나다. 더 늦기 전에 ‘이건희식 인재경영’의 지평을 국가...",
+     "link": "https://www.segye.com/newsView/20261130516381?OutUrl=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/022/0004179356?sid=110",
+     "source": "세계일보",
+     "pub": "2026-11-30T23:22+09:00",
+     "keyword": "이공계",
+     "section": "기고칼럼",
+     "sub": "과학기술 칼럼·기고",
+     "alt_sections": {
+      "기고칼럼": "과학기술 칼럼·기고"
+     },
+     "summary": "이공계 핵심두뇌의 해외 유출이 이어지고 스타급 인재가 부족해 첨단기술 경쟁력이 위협받는다고 칼럼이 지적했다.",
+     "importance": "★★☆",
+     "author": "주춘렬",
+     "move_to": "기고칼럼",
+     "related": [],
+     "moved_from": "참고보도"
+    }
+   ],
+   "note": null,
+   "candidates": 8
+  }
+ }
+}
