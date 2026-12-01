@@ -1,0 +1,819 @@
+{
+ "generated": "2026-12-02T01:30:12.946260+09:00",
+ "start": "2026-12-01T07:30:43+09:00",
+ "end": "2026-12-02T01:30:12.946260+09:00",
+ "window_label": "12/1(화) 07:30 ~ 12/2(수) 01:30",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input": 135423,
+  "output": 23499,
+  "cache_read": 43827,
+  "cache_write": 6261,
+  "calls": 8,
+  "max_prompt": 74671,
+  "cost": 0.026512695000000003,
+  "cost_usd": 0.02651
+ },
+ "sections": {
+  "WISET 직접 언급": {
+   "items": [],
+   "note": null,
+   "candidates": 1
+  },
+  "정부정책동향": {
+   "items": [
+    {
+     "title": "충북 오송에 국내 첫 AI·바이오 영재학교…2029년 문 연다",
+     "desc": "과학기술정보통신부와 충북도, 충북도교육청은 2024년부터 2029년까지 총사업비 585억원을 투입해 연면적 1만5990㎡, 지하 1층~지상 4층 규모 학교를 건립한다. 2029년 개교가 목표다. 기존 과학영재학교와 달리 AI와 바이오...",
+     "link": "https://www.etnews.com/20261201000103",
+     "naver_link": "https://n.news.naver.com/mnews/article/030/0003491803?sid=105",
+     "source": "전자신문",
+     "pub": "2026-12-01T13:01+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {
+      "유관기관동향": "4대 과학기술원"
+     },
+     "summary": "과기정통부와 충북도·도교육청이 2024~2029년 585억원을 투입해 AI·바이오 영재학교를 건립하며 2029년 개교를 목표로 한다고 밝혔다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "충북 카이스트 부설 AI BIO 영재학교 건립 시동…2029년 개교 목표",
+       "source": "대전일보",
+       "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2317808"
+      },
+      {
+       "title": "충북도-충북교육청-KAIST, 오송 AI 바이오 영재학교 설립 업무협약",
+       "source": "BBS",
+       "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122197"
+      },
+      {
+       "title": "청주 오송 'AI 바이오 영재학교' 설립 시동…2029년 개교 목표",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261201122100064?input=1195m"
+      },
+      {
+       "title": "충북, KAIST와 손잡고 'AI·바이오 영재학교' 짓는다…총사업비 585억원",
+       "source": "뉴데일리",
+       "link": "https://cc.newdaily.co.kr/site/data/html/2026/12/01/2026120150208.html"
+      },
+      {
+       "title": "충북도-충북교육청-KAIST 'AI BIO 영재학교 설립' MOU",
+       "source": "금강일보",
+       "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196687"
+      }
+     ]
+    },
+    {
+     "title": "전 국민 무료 이용 ‘모두의 AI’ 15일 첫선",
+     "desc": "배경훈 부총리 겸 과학기술정보통신부 장관은 1일 청와대에서 열린 국무회의에서 이 같은 출시 계획을 밝혔다. 배 부총리는 “모두의 AI가 해외 유료 서비스 성능의 90% 수준에 도달했다. 유료 버전에 준하는 서비스를...",
+     "link": "https://www.donga.com/news/Economy/article/all/20261201/135124399/2",
+     "naver_link": "https://n.news.naver.com/mnews/article/020/0003766687?sid=101",
+     "source": "동아일보",
+     "pub": "2026-12-02T00:32+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "배경훈 부총리는 1일 국무회의에서 전 국민 무료 AI 서비스 '모두의 AI'를 15일 출시한다고 밝혔다. 해외 유료 서비스 성능의 90% 수준이라고 설명했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "‘모두의 AI’ 15일 출시…이 대통령 “많이 쓰면 데이터 배당”",
+       "source": "경향신문",
+       "link": "https://www.khan.co.kr/article/202612012035025"
+      },
+      {
+       "title": "'모두의 AI' 15일 출격…바우처·데이터 배당 검토",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=04506726645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "이재명 대통령 \"모두의 AI, 많이 쓰면 혜택 주는 '데이터배당' 어떤가\"",
+       "source": "아이뉴스24",
+       "link": "http://www.inews24.com/view/2032628"
+      },
+      {
+       "title": "‘모두의 AI’ 이달 15일 출시…李 대통령 “데이터 배당” 제안",
+       "source": "서울신문",
+       "link": "https://www.seoul.co.kr/news/economy/2026/12/01/20261201500275?wlog_tag3=naver"
+      },
+      {
+       "title": "'모두의 AI' 15일 출시…\"유료 버전의 90% 성능\"",
+       "source": "SBS",
+       "link": "https://biz.sbs.co.kr/article_hub/20000350090?division=NAVER"
+      },
+      {
+       "title": "“해외 유료 AI 성능의 90% 수준”…전 국민 무료 AI 서비스 15일 출시",
+       "source": "동아일보",
+       "link": "https://www.donga.com/news/Economy/article/all/20261201/135122331/1"
+      },
+      {
+       "title": "‘모두의 AI’ 오는 15일 출시…과기부 “사활 걸고 진행”",
+       "source": "KBS",
+       "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727088&ref=A"
+      },
+      {
+       "title": "'모두의 AI' 15일 출시...해외 AI 유료 버전 90% 성능 도달",
+       "source": "아주경제",
+       "link": "https://www.ajunews.com/view/20261201140449126"
+      },
+      {
+       "title": "'모두의 AI' 오는 15일 출시…\"해외 유료 버전의 90% 성능 도달\"",
+       "source": "연합뉴스TV",
+       "link": "http://www.yonhapnewstv.co.kr/news/AKR20261201140735hIm"
+      },
+      {
+       "title": "'모두의 AI' 이달 15일 출시…\"유료 버전의 90% 성능 도달\"",
+       "source": "SBS",
+       "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871995&plink=ORI&cooper=NAVER"
+      }
+     ]
+    },
+    {
+     "title": "과기정통부·KISA, '정보보호 인재혁신협의체' 출범",
+     "desc": "과학기술정보통신부와 한국인터넷진흥원(KISA)은 1일 그랜드 인터컨티넨탈 서울 파르나스에서 ‘정보보호 인재혁신협의체’를 발족했다. 이날 ‘2026 AI 해킹방어대회(ACDC)’와 연계해 열린 출범 세미나에는 기업·대학...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=05018406645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "naver_link": "https://n.news.naver.com/mnews/article/018/0006418553?sid=105",
+     "source": "이데일리",
+     "pub": "2026-12-01T23:57+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부와 KISA가 1일 정보보호 인재혁신협의체를 발족하고 기념 세미나를 개최했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "과기정통부, 보안 인재 양성사업 손본다…'정보보호 인재혁신협의체' 출...",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612011613271850"
+      },
+      {
+       "title": "과기정통부, 정보보호 인재혁신협의체 출범…보안 인재 양성 지원",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261201000337"
+      },
+      {
+       "title": "\"AI 보안인재 공동 육성\"…산학연, 인재 혁신협의체 발족",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261201108900017?input=1195m"
+      },
+      {
+       "title": "과기정통부 ‘정보보호 인재혁신협의체’ 발족",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1721737/?sc=Naver"
+      },
+      {
+       "title": "AI 시대 보안인재 키운다…과기정통부, 정보보호 인재혁신협의체 출범",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/01/2026120109222891892"
+      },
+      {
+       "title": "AI 해킹 시대 실전형 보안 인재 키운다…'정보보호 인재혁신협의체' 출...",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261201_0003890008"
+      },
+      {
+       "title": "과기정통부, '정보보호 인재혁신협의체' 출범…AI 보안인재 양성",
+       "source": "디지털투데이",
+       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719514"
+      },
+      {
+       "title": "정보보호 인재혁신협의체 출범…AI 해킹 시대 최정예 키운다",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/it-science/security-hacking/6371618"
+      }
+     ]
+    },
+    {
+     "title": "기술 개발해도 中 가격 공세에 '속수무책'⋯핵심광물 공급망 비상",
+     "desc": "김동준 과학기술정보통신부 원천기술과장은 희토류 사용량 저감과 대체, 재자원화를 위한 영구자석 관련 R&D 사업을 소개했다. 과기정통부는 2033년까지 약 970억원을 투입해 관련 기술을 개발할 계획이다....",
+     "link": "http://www.inews24.com/view/2032592",
+     "naver_link": "https://n.news.naver.com/mnews/article/031/0001080138?sid=101",
+     "source": "아이뉴스24",
+     "pub": "2026-12-01T17:12+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부 김동준 원천기술과장은 영구자석 관련 R&D 사업을 소개했다. 과기정통부는 2033년까지 약 970억원을 투입한다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "중국 AI기업, 개방 대상국서 한국 제외",
+     "desc": "과학기술정보통신부는 10월 중국 정부가 파라미터 2조개 이상 초거대 AI 모델을 비롯한 첨단 기술의 수출 제한을 추진하자 한국인공지능·소프트웨어산업협회(KOSA)를 통해 국내 AI·소프트웨어(SW) 기업을 대상으로 긴급...",
+     "link": "https://biz.heraldcorp.com/article/10955107?ref=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/016/0002730898?sid=105",
+     "source": "헤럴드경제",
+     "pub": "2026-12-01T11:22+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부는 중국 정부의 첨단 AI 수출 제한 추진에 대응해 KOSA를 통해 국내 AI 기업 상황을 파악했다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "500억 받고 1조 더…“배보다 배꼽” 국회서 질타받은 중기부 예산 뜯어...",
+     "desc": "최수진 국민의힘 의원이 노용석 중소벤처기업부 1차관을 향해 따져 물었다. 당초 500억원이었던... 4대 과학기술원을 활용한 5년간의 제조 AI 인력 양성사업에 내년도 예산 283억원을 편성했다. 이 가운데 212억원은...",
+     "link": "https://biz.heraldcorp.com/article/10954876?ref=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/016/0002730786?sid=101",
+     "source": "헤럴드경제",
+     "pub": "2026-12-01T09:53+09:00",
+     "keyword": "중소벤처기업부+과학",
+     "section": "정부정책동향",
+     "sub": "중소벤처기업부",
+     "alt_sections": {},
+     "summary": "당초 500억원이던 중소벤처기업부 예산이 1조원가량 늘어 국회에서 질타받았다는 보도다. 4대 과학기술원을 활용한 제조 AI 인력 양성사업 예산도 포함됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 521
+  },
+  "유관기관동향": {
+   "items": [
+    {
+     "title": "카이스트 AI 바이오 영재학교 본궤도…2029년 3월 개교 목표",
+     "desc": "[리포트] 충청북도와 충북교육청, 한국과학기술원, 세 기관의 수장이 한 자리에 모였습니다. 카이스트 부설 AI 바이오 영재학교 설립을 위한 기관별 역할과 지원 방안 등을 공식화한 협약을 하기 위해섭니다. 2018년 첫...",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727521&ref=A",
+     "naver_link": "https://n.news.naver.com/mnews/article/056/0012304957?sid=102",
+     "source": "KBS",
+     "pub": "2026-12-01T21:51+09:00",
+     "keyword": "한국과학기술원",
+     "section": "유관기관동향",
+     "sub": "4대 과학기술원",
+     "alt_sections": {},
+     "summary": "충북도·충북교육청·KAIST가 오송에 KAIST 부설 AI바이오 영재학교 설립 협약을 맺고 2029년 3월 개교를 목표로 한다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "충북도·충북교육청·KAIST, AI BIO 영재학교 성공 건립 맞손",
+       "source": "노컷뉴스",
+       "link": "https://www.nocutnews.co.kr/news/6615539?utm_source=naver&utm_medium=article&utm_campaign=20261201174128"
+      },
+      {
+       "title": "오송에 국내 첫 AI바이오 영재고 설립... 2029년 3월 개교",
+       "source": "한국일보",
+       "link": "https://www.hankookilbo.com/news/article/A2026120114070003096?did=NA"
+      },
+      {
+       "title": "'KAIST 부설 AI BIO 영재학교' 설립 본궤도…3자 업무협약",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261201_0003890712"
+      },
+      {
+       "title": "충북도·교육청·KAIST, 오송 AI·바이오 영재학교 설립 협력",
+       "source": "아이뉴스24",
+       "link": "http://www.inews24.com/view/2032378"
+      },
+      {
+       "title": "오송에 AI·바이오 영재학교 들어선다…충북도·교육청·KAIST 협약",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261201000719"
+      },
+      {
+       "title": "충북도·교육청·KAIST, AI BIO 영재학교 설립 협약…2029년 개교 목표",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/local/sejong-chungbuk/6371812"
+      }
+     ]
+    },
+    {
+     "title": "[인사] 광주과학기술원(GIST)",
+     "desc": "▲대외부총장 겸 GIST아카데미 원장 박지용 ▲대외협력처장 직무대행 겸 GIST아카데미 책임교수(기술경영) 직무대행 공득조",
+     "link": "https://www.newspim.com/news/view/20261201001285",
+     "naver_link": "https://www.newspim.com/news/view/20261201001285",
+     "source": "뉴스핌",
+     "pub": "2026-12-01T19:22+09:00",
+     "keyword": "GIST",
+     "section": "유관기관동향",
+     "sub": "4대 과학기술원",
+     "alt_sections": {},
+     "summary": "GIST가 대외부총장 겸 GIST아카데미 원장에 박지용, 대외협력처장 직무대행에 공득조를 임명하는 인사를 발표했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "12월2일 인사",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/society/internalmove/1290052.html"
+      },
+      {
+       "title": "[인사] 한국기초과학지원연구원·한국원자력연료·한국철도기술연구원...",
+       "source": "대덕넷",
+       "link": "http://www.hellodd.com/news/articleView.html?idxno=114070"
+      },
+      {
+       "title": "오늘의 인사 종합",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=04264006645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "[인사] 산업통상부 외",
+       "source": "한국일보",
+       "link": "https://www.hankookilbo.com/news/article/A2026120115560002916?did=NA"
+      },
+      {
+       "title": "[인사] 코웨이 / 세아그룹 / 휴온스그룹 등",
+       "source": "매일경제",
+       "link": "https://www.mk.co.kr/article/12222944"
+      },
+      {
+       "title": "[인사] 보령, 서울신문, 휴온스그룹 외",
+       "source": "비즈니스포스트",
+       "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453414"
+      },
+      {
+       "title": "[인사] GIST(광주과학기술원)",
+       "source": "지디넷코리아",
+       "link": "https://zdnet.co.kr/view/?no=20261201151423"
+      }
+     ]
+    },
+    {
+     "title": "연구재단, 지역사회공헌 8년 연속 '인정기관' 선정",
+     "desc": "한국연구재단이 지역사회공헌 인정제 시행 첫해인 지난 2019년부터 8년 연속 인정기관으로 선정되고 2년 연속 최고 등급인 S등급을 달성해 보건복지부 장관상을 받았다. 연구재단은 1일 서울 서초구 엘타워에서 열린...",
+     "link": "https://www.newsis.com/view/NISX20261201_0003891264",
+     "naver_link": "https://n.news.naver.com/mnews/article/003/0014357030?sid=102",
+     "source": "뉴시스",
+     "pub": "2026-12-01T17:32+09:00",
+     "keyword": "한국연구재단",
+     "section": "유관기관동향",
+     "sub": "기타 유관기관",
+     "alt_sections": {},
+     "summary": "한국연구재단이 지역사회공헌 인정제에서 8년 연속 인정기관으로 선정되고 2년 연속 최고 등급 S등급을 받아 복지부 장관상을 받았다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "한국연구재단, 지역사회공헌 ‘최고 등급’…복지부 장관상 수상",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10955844?ref=naver"
+      },
+      {
+       "title": "연구재단, 지역사회공헌 복지부 장관상",
+       "source": "금강일보",
+       "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196796"
+      },
+      {
+       "title": "한국연구재단, 지역사회공헌 공로로 '복지부 장관상' 수상",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026120118001392627"
+      }
+     ]
+    },
+    {
+     "title": "생기원, 손길·표정에 반응하는 고양이형 반려로봇 ‘페페’ 개발",
+     "desc": "한국생산기술연구원(생기원)은 이동욱·고재훈 수석연구원 연구진과 한국전자통신연구원(ETRI) 김도형 책임연구원 연구진이 공동으로 촉각·시각 인식 기술을 적용한 반려로봇 ‘페페(PEPE)’를 개발했다고 밝혔다....",
+     "link": "https://biz.chosun.com/science-chosun/science/2026/12/01/AP2CYAG2LZDRNPTKTAHLCDV7TI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "naver_link": "https://n.news.naver.com/mnews/article/366/0001208641?sid=105",
+     "source": "조선비즈",
+     "pub": "2026-12-01T17:25+09:00",
+     "keyword": "ETRI",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "생기원과 ETRI 연구팀이 손길과 표정을 인식해 반응하는 고양이형 반려로봇 '페페'를 공동 개발했다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "\"귀 쫑긋 꼬리 흔들흔들\" 손길·감정 알아채는 고양이 로봇 '페페' 탄생",
+       "source": "대덕넷",
+       "link": "http://www.hellodd.com/news/articleView.html?idxno=114073"
+      },
+      {
+       "title": "생기원, 고양이형 반려로봇 개발…\"쓰다듬으면 반응, 표정 읽어\"",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261201_0003891112"
+      },
+      {
+       "title": "인공 피부 입은 고양이 로봇…집사 손길에 \"야옹\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261201128000063?input=1195m"
+      },
+      {
+       "title": "생기원, 감정 교감하는 고양이형 반려로봇 ‘페페’ 개발",
+       "source": "쿠키뉴스",
+       "link": "https://www.kukinews.com/article/view/kuk202612010141"
+      },
+      {
+       "title": "알레르기 때문에 반려묘 못 키우는 이들 위한 로봇 고양이 개발",
+       "source": "서울신문",
+       "link": "https://www.seoul.co.kr/news/society/science-news/2026/12/01/20261201500171?wlog_tag3=naver"
+      },
+      {
+       "title": "몸짓으로 감정 표현하는 고양이형 로봇 반려동물 등장",
+       "source": "지디넷코리아",
+       "link": "https://zdnet.co.kr/view/?no=20261201135005"
+      },
+      {
+       "title": "고양이 닮은 반려로봇 나왔다… 사람 손길·표정 인식해 반응",
+       "source": "디지털타임스",
+       "link": "https://www.dt.co.kr/article/12098234?ref=naver"
+      },
+      {
+       "title": "손길·표정 읽고 몸짓으로 답하는 고양이 반려로봇 '페페'",
+       "source": "동아사이언스",
+       "link": "https://www.dongascience.com/news/view/81155"
+      },
+      {
+       "title": "손길 느끼고 표정 읽는 고양이 로봇…생기원 '페페' 개발",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1721837/?sc=Naver"
+      },
+      {
+       "title": "촉각으로 손길·표정 인지 '반려로봇'…\"인간과 정서적 교감\"",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026120110034073111"
+      },
+      {
+       "title": "“쓰다듬고 안아주면 반응”…사람과 교감하는 ‘AI 고양이’ 등장",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10954834?ref=naver"
+      },
+      {
+       "title": "손길과 표정 읽고 스스로 감정도 표현…정서 교감하는 고양이 로봇 '페...",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261201000022"
+      }
+     ]
+    },
+    {
+     "title": "엄지원·홍선표, 제6회 암젠한림생명공학상 수상",
+     "desc": "엄지원 대구경북과학기술원(DGIST) 뇌과학과 교수와 홍선표 기초과학연구원(IBS) 혈관연구단 연구위원이 '제6회 암젠한림생명공학상'을 받았다. 암젠코리아와 한국과학기술한림원은 지난달 30일 한림원회관에서 시상식을...",
+     "link": "https://www.news1.kr/bio/pharmaceutical-bio/6372372",
+     "naver_link": "https://n.news.naver.com/mnews/article/421/0009320835?sid=103",
+     "source": "뉴스1",
+     "pub": "2026-12-01T17:10+09:00",
+     "keyword": "IBS",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "엄지원 DGIST 교수와 홍선표 IBS 연구위원이 제6회 암젠한림생명공학상을 받았다. 암젠코리아와 한국과학기술한림원이 시상했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "암젠코리아·한림원, 제6회 생명공학상 시상…젊은 연구자 2명 선정",
+       "source": "약사공론",
+       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550343"
+      }
+     ]
+    },
+    {
+     "title": "문일재 강원사랑회 회장, 한국과학기술한림원 감사 취임",
+     "desc": "영월 출신 문일재 강원사랑회 회장이 1일 한국과학기술한림원(KAST) 감사로 취임했다. 한국과학기술한림원은 과학기술인들이 모여 만든 학술단체로 국가과학기술 발전에 기여하는 것을 목적으로 한다. 이날 감사로...",
+     "link": "https://www.kwnews.co.kr/article/20261201500761",
+     "naver_link": "https://n.news.naver.com/mnews/article/087/0001234727?sid=100",
+     "source": "강원일보",
+     "pub": "2026-12-01T15:22+09:00",
+     "keyword": "과학기술한림원",
+     "section": "유관기관동향",
+     "sub": "과학기술한림원",
+     "alt_sections": {},
+     "summary": "문일재 강원사랑회 회장이 1일 한국과학기술한림원 감사로 취임했다. 한림원은 과학기술인들이 모인 학술단체다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "中 턱밑 추격에 반도체 비상…“주52시간 풀고 선제투자 나서야”",
+     "desc": "■ 반도체 골든타임 임박, 메모리 수성과 비메모리 추격 동시 과제: 한국공학한림원은 D램·HBM·낸드 등 8개 반도체 분야의 골든타임이 1~2년밖에 남지 않았다고 경고했다. HBM·낸드는 2027년, D램은 2028년을...",
+     "link": "https://www.sedaily.com/article/20121091?ref=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/011/0004688002?sid=101",
+     "source": "서울경제",
+     "pub": "2026-12-01T10:24+09:00",
+     "keyword": "공학한림원",
+     "section": "유관기관동향",
+     "sub": "과학기술한림원",
+     "alt_sections": {
+      "여성과학기술인": "이공계 여성 현황·정책"
+     },
+     "summary": "한국공학한림원은 D램·HBM·낸드 등 8개 반도체 분야 골든타임이 1~2년 남았다고 경고하며 선제 투자를 요구했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "D램·낸드 꺾였다는데… 현장선 “공급 못 맞춰 과로 걱정”",
+       "source": "국민일보",
+       "link": "https://www.kmib.co.kr/article/20261201502175"
+      },
+      {
+       "title": "낸드값 하락 전환·D램 상승폭 둔화… ‘메모리 겨울’ 진짜 오나",
+       "source": "국민일보",
+       "link": "https://www.kmib.co.kr/article/20261201501719"
+      },
+      {
+       "title": "[투자전략 따라잡기] 논란의 증안펀드 \"10조만 있어도 충분해\"",
+       "source": "SBS",
+       "link": "https://biz.sbs.co.kr/article_hub/20000350024?division=NAVER"
+      },
+      {
+       "title": "증안펀드·외인 쌍끌이 반등한 韓 증시…‘젠슨 황 청문회’가 분수령",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20121089?ref=naver"
+      },
+      {
+       "title": "LG엔솔, 북미 넘어 세계 최대 中 ESS 공략…현지 공급망 본격화",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20121090?ref=naver"
+      },
+      {
+       "title": "증안펀드 효과로 반등한 韓 증시…“FOMC 행보 지켜봐야”",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20121085?ref=naver"
+      }
+     ]
+    },
+    {
+     "title": "'AI로 '내 일'을 바꿨다”…GIST, 직원 주도 업무 혁신 성과발표회 개최",
+     "desc": "광주과학기술원(GIST·총장 임기철)은 11월 30일 GIST 오룡관에서 '2026 하반기 직원 혁신·교류 프로그램 성과발표회'를 개최했다고 밝혔다. 이번 행사는 지난 9월부터 3개월간 직원들이 직접 추진한 업무 개선 과제의...",
+     "link": "https://www.etnews.com/20261201000030",
+     "naver_link": "https://n.news.naver.com/mnews/article/030/0003491631?sid=102",
+     "source": "전자신문",
+     "pub": "2026-12-01T09:12+09:00",
+     "keyword": "GIST",
+     "section": "유관기관동향",
+     "sub": "4대 과학기술원",
+     "alt_sections": {},
+     "summary": "GIST가 직원 주도 업무혁신 성과발표회를 열어 AI 활용 업무 자동화 성과를 공유했다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "“규정 검색 1분, 보안업무 실시간 처리”…GIST, 직원 주도 AI 행정혁신",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10955595?ref=naver"
+      },
+      {
+       "title": "GIST 직원들 AI 활용 업무혁신…예산 3459만원 절감",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261201_0003890112"
+      },
+      {
+       "title": "GIST, 3개월간 직원 주도 행정 혁신 결실 공유... 'AI 업무 효율화' 13개...",
+       "source": "뉴스워커",
+       "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=517083"
+      }
+     ]
+    }
+   ],
+   "note": null,
+   "candidates": 201
+  },
+  "여성과학기술인": {
+   "items": [
+    {
+     "title": "북극 빙하 녹는 이유, 한라산 눈에서 찾았다",
+     "desc": "여성 과학자 2명이 한라산의 눈을 통해 북극 환경변화의 단서를 찾았다. 1일 포스텍에 따르면 권세윤 환경공학부 교수팀과 이주현 미국 하버드 응용공학대학 박사가 겨울철 한라산의 눈과 대기를 4년간 관측해...",
+     "link": "https://www.news1.kr/local/daegu-gyeongbuk/6371302",
+     "naver_link": "https://n.news.naver.com/mnews/article/421/0009318971?sid=102",
+     "source": "뉴스1",
+     "pub": "2026-12-01T08:55+09:00",
+     "keyword": "여성 과학자",
+     "section": "여성과학기술인",
+     "sub": "여성 과학자·연구자",
+     "alt_sections": {},
+     "summary": "여성 과학자 2명이 겨울철 한라산의 눈을 분석해 북극 환경변화의 단서를 찾았다고 포스텍이 1일 밝혔다. 권세윤 포스텍 환경공학부 교수팀과 이주현 하버드대 박사가 참여했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 17
+  },
+  "참고보도": {
+   "items": [
+    {
+     "title": "육아휴직 내고 창업·시험 준비에 해외여행… ‘도덕적 해이’ 논란",
+     "desc": "기업이나 기관은 육아휴직 목적 외 사용을 적발하기도 어렵고, 알고도 쉬쉬하는 경우가 많다. 고용노동부 관계자는 “공무원은 복무규정으로 간간이 관리한다지만 민간에서는 이런 사례를 적발해도 신고하지 않는 경우가...",
+     "link": "https://www.kmib.co.kr/article/20261201502251",
+     "naver_link": "https://n.news.naver.com/mnews/article/005/0001888633?sid=102",
+     "source": "국민일보",
+     "pub": "2026-12-01T23:07+09:00",
+     "keyword": "고용노동부+육아",
+     "section": "참고보도",
+     "sub": "기타 동향",
+     "alt_sections": {},
+     "summary": "육아휴직을 내고 창업이나 해외여행을 하는 목적 외 사용이 논란이다. 기업과 기관에서는 적발이 어렵다는 점이 지적됐다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "참고보도",
+     "related": [],
+     "moved_from": "정부정책동향"
+    },
+    {
+     "title": "[단독] 청년 더 뽑으라 별도정원 줬는데… 공공기관 116곳 채용 외면",
+     "desc": "국민일보가 1일 고용노동부의 청년고용의무 미이행 기관 공고와 공공기관 경영정보 공개시스템(알리오) 공시를 교차 분석한 결과 2021~2025년 ‘임금피크제 별도정원’을 한 해라도 받은 공공기관은 297곳이었다. 이...",
+     "link": "https://www.kmib.co.kr/article/20261201502254",
+     "naver_link": "https://n.news.naver.com/mnews/article/005/0001888631?sid=102",
+     "source": "국민일보",
+     "pub": "2026-12-01T23:04+09:00",
+     "keyword": "고용노동부+공공기관",
+     "section": "참고보도",
+     "sub": "기타 동향",
+     "alt_sections": {},
+     "summary": "국민일보 분석 결과 임금피크제 별도정원을 받은 공공기관 116곳이 청년고용의무 이행에 소극적이었던 것으로 나타났다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "참고보도",
+     "related": [],
+     "moved_from": "정부정책동향"
+    },
+    {
+     "title": "보령 '성과주의' 인사에 김성진 CSO 부사장 승진",
+     "desc": "장 신임 상무는 2024년 보령에 합류한 뒤 우주 생명과학 분야의 미래 인재 저변을 넓혀왔다. 김 신임 상무는 20년 넘게 보령에서 성장한 약사 출신 내부 인재다. 보령컨슈머헬스케어는 박찬준 영업본부장을 상무로 신규...",
+     "link": "https://www.dailian.co.kr/news/view/1722062/?sc=Naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/119/0003161644?sid=101",
+     "source": "데일리안",
+     "pub": "2026-12-01T17:04+09:00",
+     "keyword": "미래인재+과학",
+     "section": "참고보도",
+     "sub": "인재·채용",
+     "alt_sections": {},
+     "summary": "보령이 성과주의 인사로 김성진 CSO를 부사장으로 승진시키고 30대 상무 등을 발탁했다고 전했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "보령, 김성진 부사장 승진…30대 임원 전진 배치",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=03444006645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "보령, 30대 부사장·상무 발탁… 글로벌 제약·우주사업 실행력 강화",
+       "source": "IT조선",
+       "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002283"
+      }
+     ]
+    },
+    {
+     "title": "인구위 “대전서 ‘인구의 판’ 바꾼다”… 중앙·지방 협력 첫발",
+     "desc": "두 사람은 공무원 수준의 일·가정 양립 제도가 자리 잡지 않으면 저출생 문제를 풀기 어렵다는 데... 이날 오후에는 인구위와 한국보건사회연구원이 ‘인구전략 기본계획과 지역 사회의 실행’을 주제로 제45회...",
+     "link": "https://www.munhwa.com/article/11635458?ref=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/021/0002836847?sid=102",
+     "source": "문화일보",
+     "pub": "2026-12-01T15:57+09:00",
+     "keyword": "일가정양립+연구",
+     "section": "참고보도",
+     "sub": "일·가정양립",
+     "alt_sections": {},
+     "summary": "인구위가 대전시와 면담하며 저출생 대응을 위해 공무원 수준의 일·가정 양립 제도 정착이 필요하다는 데 공감했다고 전했다. 인구위와 보건사회연구원은 인구포럼을 열었다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "대전시, 청년 인턴·임대주택 확대 추진…인구전략위와 정착 해법 논의",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10955555?ref=naver"
+      }
+     ]
+    },
+    {
+     "title": "AI 안경 부정행위 막는다…서울시, 시험 감독관 늘리고 금속탐지기 검토",
+     "desc": "이에 서울시 인재개발원은 산하 공공기관 채용시험에서 시험실당 감독관을 2명에서 3명으로 늘리고, 복도... 시는 내년 4월 상반기 채용부터 대책을 적용하는 것을 목표로 세부 지침을 마련할 계획이다. 한편 서울시...",
+     "link": "https://www.news1.kr/local/seoul/6372213",
+     "naver_link": "https://n.news.naver.com/mnews/article/421/0009320626?sid=102",
+     "source": "뉴스1",
+     "pub": "2026-12-01T15:55+09:00",
+     "keyword": "공공기관+지침",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "서울시 인재개발원이 산하 공공기관 채용시험의 AI 부정행위 방지를 위해 감독관 증원과 금속탐지기 도입을 검토하며 세부 지침을 마련 중이라고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "[단독] 서울시도 'AI 부정' 차단 강화…감독관 늘리고 금속탐지기 도입",
+       "source": "TV조선",
+       "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/01/2026120190206.html"
+      }
+     ]
+    },
+    {
+     "title": "한수정, 3년 연속 '지역사회공헌 인정기관'...복지부 장관상",
+     "desc": "최근 공공기관 경영평가와 환경·사회·지배구조(ESG) 경영 기조가 강화되면서 단순 물품 후원이나 노력 봉사를 넘어 기관의 고유 사업과 연계한 '업(業) 기반 사회공헌'이 핵심 화두로 자리 잡고 있다. 한수정의 이번 수상은...",
+     "link": "https://www.fnnews.com/news/202612011507246853",
+     "naver_link": "https://n.news.naver.com/mnews/article/014/0005612444?sid=102",
+     "source": "파이낸셜뉴스",
+     "pub": "2026-12-01T15:17+09:00",
+     "keyword": "공공기관 경영평가",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "한수정이 3년 연속 지역사회공헌 인정기관으로 선정돼 복지부 장관상을 받았다. 공공기관 경영평가와 ESG 경영 강화 흐름 속 업 기반 사회공헌이 강조됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "“증원 인력 인건비 18년째 자체 충당”…근로복지공단 노조 8일 총파업...",
+     "desc": "정부가 정한 공공기관 임금인상 지침조차 이행하기 어려워지면서 총액인건비 제도를 둘러싼 갈등이 산업재해 노동자의 치료와 재활을 위협하는 상황으로 번지고 있다. 1일 근로복지공단 노동조합 공동투쟁본부에...",
+     "link": "https://biz.heraldcorp.com/article/10955012?ref=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/016/0002730840?sid=101",
+     "source": "헤럴드경제",
+     "pub": "2026-12-01T10:50+09:00",
+     "keyword": "공공기관+지침",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "근로복지공단 노조가 정부 임금인상 지침 이행이 어려워지며 총액인건비 제도를 둘러싼 갈등이 커져 총파업에 나선다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "코레일 청소 노동자들도 5일부터 파업, 이용객 불편 더 커질 듯",
+       "source": "조선일보",
+       "link": "https://www.chosun.com/national/labor/2026/12/01/QZRG7IMGJZDLNCV3XU4VPJHLBQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
+      }
+     ]
+    },
+    {
+     "title": "Regional flagship universities see brain drain as local jobs fall short",
+     "desc": "6 percent in 2024, according to a report by the Science and Technology Policy Institute (STEPI)... Despite increased investment in regional flagship national universities in recent years, STEPI...",
+     "link": "https://www.koreatimes.co.kr/path/A2026113017040002059",
+     "naver_link": "https://www.koreatimes.co.kr/path/A2026113017040002059",
+     "source": "코리아타임스",
+     "pub": "2026-12-01T12:00+09:00",
+     "keyword": "STEPI",
+     "section": "참고보도",
+     "sub": "기타 동향",
+     "alt_sections": {},
+     "summary": "STEPI 보고서를 인용해 지역 거점대학의 두뇌 유출 문제를 다뤘으며, 2024년 수치가 포함됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "참고보도",
+     "related": [],
+     "moved_from": "유관기관동향"
+    }
+   ],
+   "note": null,
+   "candidates": 42
+  },
+  "기고칼럼": {
+   "items": [
+    {
+     "title": "대한민국, 수출 1조달러 시대 … 다음 성장엔진은 어디에 있나 [기고]",
+     "desc": "이러한 환경에서는 장기 연구개발(R&D)에 나서는 기업보다 단기간에 성과를 증명할 수 있는 기업이 유리해진다. 정부의 역할은 이러한 시장의 한계를 보완하는 데 있다. 개발 초기에는 과감한 R&D 지원과 위험 분담이...",
+     "link": "https://www.mk.co.kr/article/12222888",
+     "naver_link": "https://n.news.naver.com/mnews/article/009/0005771658?sid=103",
+     "source": "매일경제",
+     "pub": "2026-12-01T16:04+09:00",
+     "keyword": "기고+연구개발",
+     "section": "기고칼럼",
+     "sub": "과학기술 칼럼·기고",
+     "alt_sections": {},
+     "summary": "수출 1조달러 시대에 장기 R&D 대신 단기간 성과를 증명할 수 있는 기업이 유리해진다고 보고, 시장의 한계를 보완하는 정부의 R&D 역할을 강조했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "[기고] 수출 1조달러 시대, '내일의 소득'을 묻다",
+       "source": "한국경제",
+       "link": "https://www.hankyung.com/article/2026120127771"
+      }
+     ]
+    }
+   ],
+   "note": null,
+   "candidates": 5
+  }
+ }
+}
