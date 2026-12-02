@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-03T06:54:51.106087+09:00",
- "start": "2026-12-03T03:20:11+09:00",
- "end": "2026-12-03T06:54:51.106087+09:00",
- "window_label": "12/3(목) 03:20 ~ 12/3(목) 06:54",
+ "generated": "2026-12-03T08:42:11.905106+09:00",
+ "start": "2026-12-03T06:54:51+09:00",
+ "end": "2026-12-03T08:42:11.905106+09:00",
+ "window_label": "12/3(목) 06:54 ~ 12/3(목) 08:42",
  "model": "claude-haiku-5-5",
  "usage": {
-  "input": 6798,
-  "output": 4102,
+  "input": 8226,
+  "output": 5705,
   "cache_read": 18783,
   "cache_write": 6261,
   "calls": 4,
-  "max_prompt": 10072,
-  "cost": 0.003701255,
-  "cost_usd": 0.0037
+  "max_prompt": 11247,
+  "cost": 0.004645555,
+  "cost_usd": 0.00465
  },
  "sections": {
   "WISET 직접 언급": {
@@ -23,90 +23,127 @@
   "정부정책동향": {
    "items": [
     {
-     "title": "대국민 AI 서비스 명칭 ‘모두의 AI’로 통합",
-     "desc": "과학기술정보통신부는 국내 AI 모델을 기반으로 개발한 3개 기업의 대국민 AI 서비스를 모두의 AI라는 공동 브랜드로 선보인다고 2일 밝혔다. 정부와 참여 기업들은 기존 명칭 인지도와 의미를 고려해 공동 브랜드를...",
-     "link": "https://www.segye.com/newsView/20261202516953?OutUrl=naver",
-     "naver_link": "https://n.news.naver.com/mnews/article/022/0004180037?sid=101",
-     "source": "세계일보",
-     "pub": "2026-12-03T06:02+09:00",
-     "keyword": "과학기술정보통신부",
+     "title": "내년 노동부 예산 39조1401억…'AI 부정행위' 방지에 213억",
+     "desc": "내년도 고용노동부 예산이 역대 최대 규모인 39조1401억원으로 확정됐다. 올해 세무사 시험 부정행위... 육아휴직 등 일·가정 양립을 위한 모성보호육아지원 예산은 올해 4조728억원에서 내년 4조2710억원으로 늘었다....",
+     "link": "https://www.newsis.com/view/NISX20261203_0003893495",
+     "naver_link": "https://n.news.naver.com/mnews/article/003/0014360358?sid=102",
+     "source": "뉴시스",
+     "pub": "2026-12-03T08:36+09:00",
+     "keyword": "고용노동부+육아",
      "section": "정부정책동향",
-     "sub": "과학기술정보통신부",
+     "sub": "고용노동부",
      "alt_sections": {},
-     "summary": "과기정통부는 3개 기업의 대국민 AI 서비스를 '모두의 AI' 공동 브랜드로 선보인다고 밝혔다. 정부의 AI 대중화 정책 동향이다.",
+     "summary": "고용노동부 내년도 예산이 역대 최대인 39조1401억원으로 확정됐다. 육아휴직 등 일·가정 양립을 위한 모성보호육아지원 예산도 포함됐다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "[2027 예산] 노동부 내년 예산 39조…청년일자리·산재예방 재원↑",
+       "source": "아주경제",
+       "link": "https://www.ajunews.com/view/20261203081448156"
+      },
+      {
+       "title": "노동부 내년 예산 39.1조…AI 부정행위 예산 증액",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=01843366645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "내년 노동부 예산 39조1401억원 확정…올해 대비 3.9% 증액",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1722776/?sc=Naver"
+      },
+      {
+       "title": "노동부 내년 예산 39.1조…청년 AI 일자리·노동 안전망 강화",
+       "source": "전기신문",
+       "link": "https://www.electimes.com/news/articleView.html?idxno=375620"
+      }
+     ]
+    },
+    {
+     "title": "내년 교육부 예산 119.2조 확정…교부금 내국세 연동 55년 만에 폐지",
+     "desc": "내년 교육부 예산이 정부안보다 1조 6326억 원 늘어난 119조 2288억 원으로 확정됐다. 국회 심의에서 초·중... 사립대 이공계 실험·실습 시설 개선에는 6000억 원, 기초학문 연구 지원에는 1조 7648억 원을 쓴다. 평생...",
+     "link": "https://www.news1.kr/society/education/6374262",
+     "naver_link": "https://n.news.naver.com/mnews/article/421/0009323977?sid=102",
+     "source": "뉴스1",
+     "pub": "2026-12-03T08:29+09:00",
+     "keyword": "교육부+이공계",
+     "section": "정부정책동향",
+     "sub": "교육부",
+     "alt_sections": {
+      "참고보도": "인재·채용"
+     },
+     "summary": "내년 교육부 예산이 정부안보다 1조6326억원 늘어난 119조2288억원으로 확정됐다. 사립대 이공계 실험·실습 시설 개선에 6000억원이 투입된다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "[속보] 2027년 교육부 예산 확정… 대학혁신지원사업 동결, 앵커 사업 감...",
+       "source": "한국대학신문",
+       "link": "https://news.unn.net/news/articleView.html?idxno=601905"
+      },
+      {
+       "title": "[2027 예산] 교육부 119조2288억원 확정…올해 본예산보다 12.1% 증가",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261203000064"
+      }
+     ]
+    },
+    {
+     "title": "성평등가족부 내년 예산 2조1648억원…'안전·돌봄·여성일자리' 강화",
+     "desc": "성평등가족부의 내년도 예산이 2조1648억원으로 확정됐다. 올해보다 7.8% 늘어난 규모로, 스토킹·교제폭력 피해자 보호와 아이돌봄 서비스 강화, 위기청소년 자립 지원 등에 재정 투입을 확대한다. 3일 성평등가족부는...",
+     "link": "https://view.asiae.co.kr/article/2026120308321618138",
+     "naver_link": "https://n.news.naver.com/mnews/article/277/0005851225?sid=102",
+     "source": "아시아경제",
+     "pub": "2026-12-03T08:32+09:00",
+     "keyword": "성평등가족부",
+     "section": "정부정책동향",
+     "sub": "성평등가족부·여성가족부",
+     "alt_sections": {},
+     "summary": "성평등가족부의 내년도 예산이 2조1648억원으로 확정됐다. 올해보다 7.8% 늘어난 규모로 스토킹·교제폭력 피해자 보호와 아이돌봄 서비스 강화에 쓰인다.",
      "importance": "★☆☆",
      "author": "",
      "move_to": "",
      "related": [
       {
-       "title": "전국민 AI 서비스 ‘모두의 AI’ 15일 출시… 코레일 예매 기능도 연동",
-       "source": "조선일보",
-       "link": "https://www.chosun.com/economy/tech_it/2026/12/03/47YNX4VZFRELNAACNPTDV2MJKA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
-      },
-      {
-       "title": "배경훈 \"모두의 AI 전 국민 무료…15일 출시\"",
-       "source": "연합뉴스TV",
-       "link": "http://www.yonhapnewstv.co.kr/news/MYH20261203055146uOE"
-      },
-      {
-       "title": "전 국민이 쓸 수 있는 무료 AI, 드디어 나온다…성능 따져봤더니",
-       "source": "매일경제",
-       "link": "https://www.mk.co.kr/article/12224570"
+       "title": "성평등부, 내년 예산 2조1648억 확정…스토킹 피해자 안전장비 지원",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/policy/2026/12/03/2026120308220094617"
       }
      ]
     },
     {
-     "title": "[출근길 브리핑-12월 3일] 825조 슈퍼예산 국회 통과·시진핑-김정은 이...",
-     "desc": "과학기술정보통신부와 한국철도공사(코레일)는 지난 2일 SK텔레콤·카카오·KT와 대국민 AI 서비스인 '모두의 AI'에 철도 승차권 예매 기능을 도입하기 위한 업무협약을 체결했습니다. 코레일이 철도 예매 시스템과...",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905350",
-     "naver_link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905350",
-     "source": "뉴스웍스",
-     "pub": "2026-12-03T06:00+09:00",
+     "title": "AI 기본법 계도기간 연장 검토…고영향 AI·후속 입법 변수로",
+     "desc": "3일 정부 및 AI 업계에 따르면 과학기술정보통신부는 지난달 25일 AI 기본법 계도기간 연장 등을 논의하기 위한 비공개 회의를 개최했다. 현행 계도기간 유지 가능성도 열어둔 상태로 추가 연장 여부와 기간 등은...",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720018",
+     "naver_link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720018",
+     "source": "디지털투데이",
+     "pub": "2026-12-03T07:30+09:00",
      "keyword": "과학기술정보통신부",
      "section": "정부정책동향",
      "sub": "과학기술정보통신부",
      "alt_sections": {},
-     "summary": "과기정통부와 코레일이 '모두의 AI'에 철도 승차권 예매 기능을 도입하는 업무협약을 체결했다는 내용이다.",
+     "summary": "과기정통부가 AI 기본법 계도기간 연장 등을 논의하기 위한 비공개 회의를 지난달 25일 열었다고 보도됐다. 현행 계도기간 유지 가능성도 열어뒀다.",
      "importance": "★☆☆",
      "author": "",
      "move_to": "",
      "related": []
     },
     {
-     "title": "5G 상용화 7년 만에 SA 본격화…통신3사 지금 움직이는 이유",
-     "desc": "3일 통신업계에 따르면 과학기술정보통신부는 최근 SK텔레콤(017670)·KT(030200)·LG유플러스(032640) 등 이동통신 3사와 'AI 시대 통신망 투자 촉진 민관협의체'를 가동하고 5G SA와 AI-RAN, 6G 등 차세대 통신망 투자 활성화...",
-     "link": "https://www.news1.kr/it-science/cc-newmedia/6275131",
-     "naver_link": "https://n.news.naver.com/mnews/article/421/0009323819?sid=105",
-     "source": "뉴스1",
-     "pub": "2026-12-03T05:50+09:00",
-     "keyword": "과학기술정보통신부",
+     "title": "중기부 내년 예산 18조3천억원…국가 프로젝트 中企 참여 강화",
+     "desc": "온누리상품권 5조원 발행·소상공인 융자 4조5천500억원 공급 중소벤처기업부의 내년도 예산이 국가... 한국과학기술원(KAIST) 등 4대 과학기술원과 협력해 제조 AI 전문인력을 양성하고 중소 제조기업에 연결하는...",
+     "link": "https://www.yna.co.kr/view/AKR20261203001400030?input=1195m",
+     "naver_link": "https://n.news.naver.com/mnews/article/001/0016477638?sid=100",
+     "source": "연합뉴스",
+     "pub": "2026-12-03T07:18+09:00",
+     "keyword": "중소벤처기업부+과학",
      "section": "정부정책동향",
-     "sub": "과학기술정보통신부",
-     "alt_sections": {},
-     "summary": "과기정통부가 통신 3사와 AI 시대 통신망 투자 촉진 민관협의체를 운영하며 5G SA 확산을 추진하고 있다고 전했다.",
-     "importance": "★☆☆",
-     "author": "",
-     "move_to": "",
-     "related": [
-      {
-       "title": "[5G, 잃어버린 7년] ② 20배 빠르다던 5G…비싼 요금만 5년 강요?",
-       "source": "IT조선",
-       "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002294"
-      }
-     ]
-    },
-    {
-     "title": "“업무특성 따라 AI-사람 역할 나누고, 효율성 따져 조직 바꿔야”",
-     "desc": "이날 동아일보와 채널A가 공동 개최한 ‘동아비즈니스포럼 2026’에는 배경훈 부총리 겸 과학기술정보통신부 장관, 김성원 국민의힘 의원(국회 산업통상자원중소벤처기업위원장), 이언주 더불어민주당 의원, 박승희...",
-     "link": "https://www.donga.com/news/Economy/article/all/20261203/135133806/2",
-     "naver_link": "https://n.news.naver.com/mnews/article/020/0003767101?sid=101",
-     "source": "동아일보",
-     "pub": "2026-12-03T04:33+09:00",
-     "keyword": "과학기술정보통신부",
-     "section": "정부정책동향",
-     "sub": "과학기술정보통신부",
-     "alt_sections": {},
-     "summary": "배경훈 부총리 겸 과기정통부 장관이 동아비즈니스포럼에서 AI와 사람의 역할 분담과 조직 변화를 언급했다.",
+     "sub": "중소벤처기업부",
+     "alt_sections": {
+      "유관기관동향": "4대 과학기술원"
+     },
+     "summary": "중소벤처기업부의 내년도 예산이 18조3000억원으로 확정됐다. 국가 프로젝트에 중소기업 참여를 강화하는 방안이 담겼다.",
      "importance": "★☆☆",
      "author": "",
      "move_to": "",
@@ -114,43 +151,49 @@
     }
    ],
    "note": null,
-   "candidates": 21
+   "candidates": 28
   },
   "유관기관동향": {
    "items": [
     {
-     "title": "\"혈관 못 찾아 몇 번씩 찔렀는데\"…AI가 찾고 로봇이 바늘 넣는다 [헬스...",
-     "desc": "3일 한국기계연구원에 따르면 연구원 대경권융합연구본부 로봇응용연구실 심성보 선임연구원 연구팀은 근적외선(NIR) 영상에서 정맥 영역과 채혈 위치, 바늘 삽입 방향을 동시에 판단하는 멀티태스크 AI 기술과 바늘의...",
-     "link": "https://www.fnnews.com/news/202612021611185482",
-     "naver_link": "https://n.news.naver.com/mnews/article/014/0005613483?sid=105",
-     "source": "파이낸셜뉴스",
-     "pub": "2026-12-03T05:01+09:00",
-     "keyword": "한국기계연구원",
+     "title": "울산과학기술원, 망막 모방 기술로 뇌세포 영상 선명도 개선",
+     "desc": "사진/UNIST 울산과학기술원(UNIST)은 바이오메디컬공학과 박정훈 교수 연구팀이 사람의 망막 구조를 모방해 살아 있는 뇌 조직 속 신경세포를 더 선명하게 촬영하는 기술을 개발했다고 2일 밝혔다. 연구팀은 이광자...",
+     "link": "http://www.metroseoul.co.kr/article/20261202500690",
+     "naver_link": "http://www.metroseoul.co.kr/article/20261202500690",
+     "source": "메트로신문",
+     "pub": "2026-12-03T08:26+09:00",
+     "keyword": "UNIST",
      "section": "유관기관동향",
-     "sub": "정부출연연구기관",
+     "sub": "4대 과학기술원",
      "alt_sections": {},
-     "summary": "한국기계연구원 로봇응용연구실 연구팀이 근적외선 영상으로 정맥과 채혈 위치, 바늘 삽입 방향을 AI로 판단해 로봇이 채혈하는 기술을 개발했다고 밝혔다.",
+     "summary": "UNIST 바이오메디컬공학과 박정훈 교수 연구팀이 망막 구조를 모방해 살아 있는 뇌 조직의 신경세포를 더 선명하게 촬영하는 기술을 개발했다.",
      "importance": "★☆☆",
      "author": "",
      "move_to": "",
      "related": []
     },
     {
-     "title": "대구-경북 산학연 협력해 로봇-반도체 인재 키운다",
-     "desc": "교육부와 한국연구재단, 참여 대학과 기업·연구기관 관계자, 학생 등 200여 명이 참석해 사업계획을 공유하고 공동 비전을 발표했다. 5극3특 공유대학은 교육부가 거점국립대를 중심으로 지방자치단체와 대학, 기업...",
-     "link": "https://www.donga.com/news/Society/article/all/20261202/135132704/2",
-     "naver_link": "https://n.news.naver.com/mnews/article/020/0003767073?sid=102",
-     "source": "동아일보",
-     "pub": "2026-12-03T04:32+09:00",
-     "keyword": "한국연구재단",
+     "title": "KAIST \"사기·허위정보 등 위험 탐지해 대응 'AI' 개발\"",
+     "desc": "KAIST는 산업 및 시스템공학과 박찬영 교수 연구팀이 AI 모델 '체이스(CHASE)'를 개발했다고 3일 밝혔다.... 한편 이번 연구에는 KAIST 데이터사이언스대학원 김정훈 학생이 제1 저자, 박 교수가 교신저자로 참여했다. 연구...",
+     "link": "https://view.asiae.co.kr/article/2026120308242947802",
+     "naver_link": "https://n.news.naver.com/mnews/article/277/0005851208?sid=102",
+     "source": "아시아경제",
+     "pub": "2026-12-03T08:24+09:00",
+     "keyword": "KAIST",
      "section": "유관기관동향",
-     "sub": "기타 유관기관",
+     "sub": "4대 과학기술원",
      "alt_sections": {},
-     "summary": "교육부와 한국연구재단이 대구·경북 산학연 참여 대학·기업과 함께 로봇·반도체 인재 양성 사업계획을 공유하고 공동 비전을 발표했다.",
+     "summary": "KAIST 산업 및 시스템공학과 박찬영 교수 연구팀이 시간에 따라 상태가 변하는 위험 대상을 탐지하는 AI 모델 '체이스(CHASE)'를 개발했다고 밝혔다.",
      "importance": "★☆☆",
      "author": "",
-     "move_to": "정부정책동향",
-     "related": []
+     "move_to": "",
+     "related": [
+      {
+       "title": "“멀쩡했던 계정이 사기 계정으로”…AI가 위험신호 콕 잡아낸다",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10957439?ref=naver"
+      }
+     ]
     }
    ],
    "note": null,
@@ -159,39 +202,39 @@
   "여성과학기술인": {
    "items": [],
    "note": null,
-   "candidates": 0
+   "candidates": 1
   },
   "참고보도": {
    "items": [
     {
-     "title": "[여성신문 창간 38주년] 시대의 파고 넘어 성평등 다음 장 향해",
-     "desc": "1996년 경제협력개발기구(OECD) 가입 이래 28년 연속 성별임금격차 1위(약 29~30%대)와 돌봄·플랫폼 저임금 구조가 고착화한 가운데, 여성신문은 \"구조적 성차별은 없다\"는 백래시 담론에 맞서 통계와 채용 성차별 판례...",
-     "link": "https://www.womennews.co.kr/news/articleView.html?idxno=284831",
-     "naver_link": "https://n.news.naver.com/mnews/article/310/0000142308?sid=102",
-     "source": "여성신문",
-     "pub": "2026-12-03T06:00+09:00",
-     "keyword": "성별 임금격차",
+     "title": "[대일논단] AI 시대, 우리는 어떻게 가르쳐야 하는가",
+     "desc": "의학교육에서 임상실습이 중요하듯 과학기술 인재 양성에서도 현장연구가 중요하다. UST 학생들은 현장연구라는 교과목을 최소 12학점 이수해야 한다. 정부출연연구기관에서 교수와 학생이 연구동료로서 실제 문제를...",
+     "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2318012",
+     "naver_link": "https://n.news.naver.com/mnews/article/656/0000194348?sid=110",
+     "source": "대전일보",
+     "pub": "2026-12-03T07:01+09:00",
+     "keyword": "과학기술인재",
      "section": "참고보도",
-     "sub": "다양성·포용",
+     "sub": "인재·채용",
      "alt_sections": {},
-     "summary": "여성신문이 창간 38주년을 맞아 성평등의 다음 단계를 제시했다. 기사는 OECD 가입 이후 28년 연속 성별임금격차 1위와 돌봄·플랫폼 저임금 구조가 고착화된 현실을 짚었다.",
+     "summary": "대전일보 논단은 AI 시대 과학기술 인재 양성에서 현장연구의 중요성을 짚었다. UST 학생이 현장연구 교과목을 최소 12학점 이수해야 한다는 점을 언급했다.",
      "importance": "★☆☆",
      "author": "",
      "move_to": "",
      "related": []
     },
     {
-     "title": "서초구, 여성친화도시 3회 연속 지정…2031년까지 지위 유지",
-     "desc": "서울 서초구는 성평등가족부가 주관한 ‘2026년 여성친화도시’ 지정심사를 통과해 3회 연속 여성친화도시로 지정됐다고 3일 밝혔다. 지난 2016년 최초 지정과 2021년 재지정에 이어 세 번째로, 구는 오는 2031년까지...",
-     "link": "https://www.munhwa.com/article/11635856?ref=naver",
-     "naver_link": "https://n.news.naver.com/mnews/article/021/0002837240?sid=102",
-     "source": "문화일보",
-     "pub": "2026-12-03T06:48+09:00",
-     "keyword": "성평등가족부",
+     "title": "엔비디아, 해외 GPU 위치 추적 의무화…네이버·삼성SDS도 영향권?",
+     "desc": "과학기술정보통신부는 지난 6월 2조800억원 규모의 첨단 GPU 확보·구축·운용지원 사업자로 네이버클라우드와 삼성SDS, 엘리스그룹을 선정했다. 이들 기업을 통해 엔비디아 B300과 베라루빈 등 첨단 GPU 9704장을 확보할...",
+     "link": "https://www.newspim.com/news/view/20261202000683",
+     "naver_link": "https://www.newspim.com/news/view/20261202000683",
+     "source": "뉴스핌",
+     "pub": "2026-12-03T08:01+09:00",
+     "keyword": "과학기술정보통신부",
      "section": "참고보도",
      "sub": "기타 동향",
      "alt_sections": {},
-     "summary": "성평등가족부 주관 2026년 여성친화도시 지정심사를 통과해 서초구가 3회 연속 지정됐다.",
+     "summary": "엔비디아가 해외 GPU 위치 추적을 의무화하는 방안이 제기됐다. 과기정통부가 선정한 네이버클라우드·삼성SDS 등 GPU 사업자가 영향을 받을 수 있다는 내용이다.",
      "importance": "★☆☆",
      "author": "",
      "move_to": "참고보도",
@@ -199,31 +242,31 @@
      "moved_from": "정부정책동향"
     },
     {
-     "title": "[정년 65세 시대] ② 정년, 5년 더 는다…청년ㆍ비정규직ㆍ실업자 대책...",
-     "desc": "재고용을 병행하는 방식이다. 고용노동부도 특위 논의에 참여해 온 만큼 향후 정책 방향은 특위 중재안을... 청년층 고용에 미칠 영향도 변수다. 특히 인건비와 정원이 제한된 공공기관이나 연공형 임금체계를 유지하는...",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612021433201940688",
-     "naver_link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612021433201940688",
-     "source": "대한경제",
-     "pub": "2026-12-03T06:40+09:00",
-     "keyword": "고용노동부+공공기관",
+     "title": "경남TP, 中企 20곳 기술 애로 해결·R&D 재도전 지원",
+     "desc": "경남지방중소벤처기업청과 경남도가 총괄하고 경남TP가 운영한다. 한국전기연구원, 한국재료연구원, 한국전자기술연구원 등 도내 12개 연구 기관이 기술 애로를 검토하고 연구 기관과 지역 대학 전문가를 연결한다.",
+     "link": "http://www.metroseoul.co.kr/article/20261202500672",
+     "naver_link": "http://www.metroseoul.co.kr/article/20261202500672",
+     "source": "메트로신문",
+     "pub": "2026-12-03T08:24+09:00",
+     "keyword": "한국전기연구원",
      "section": "참고보도",
      "sub": "기타 동향",
      "alt_sections": {},
-     "summary": "정년 연장 논의 속에서 고용노동부 특위 논의와 공공기관 인건비·정원 제한이 변수로 거론된다.",
+     "summary": "경남지방중소벤처기업청과 경남도가 총괄하고 경남TP가 운영하는 중소기업 기술 애로 해결 및 R&D 재도전 지원 사업이다. 도내 연구기관들이 참여해 기술 애로를 검토한다.",
      "importance": "★☆☆",
      "author": "",
      "move_to": "참고보도",
      "related": [],
-     "moved_from": "정부정책동향"
+     "moved_from": "유관기관동향"
     }
    ],
    "note": null,
-   "candidates": 3
+   "candidates": 5
   },
   "기고칼럼": {
    "items": [],
    "note": null,
-   "candidates": 1
+   "candidates": 0
   }
  }
 }
