@@ -1,0 +1,763 @@
+{
+ "generated": "2026-12-03T02:42:18.501273+09:00",
+ "start": "2026-12-02T07:30:37+09:00",
+ "end": "2026-12-03T02:42:18.501273+09:00",
+ "window_label": "12/2(수) 07:30 ~ 12/3(목) 02:42",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input": 150075,
+  "output": 12512,
+  "cache_read": 43827,
+  "cache_write": 6261,
+  "calls": 8,
+  "max_prompt": 74041,
+  "cost": 0.022484395000000004,
+  "cost_usd": 0.02248
+ },
+ "sections": {
+  "WISET 직접 언급": {
+   "items": [
+    {
+     "title": "\"여성 과학기술인 취업률 남성보다 낮아…지역별 편차도\"(종합)",
+     "desc": "윤혜온 한국여성과학기술인육성재단(위셋) 이사장은 \"젊은 여성과학기술인은 출산과 육아를 겪으며 경력 초기에 단절을 겪을 수 있다\"며 \"단순히 연구 참여 기회를 늘리는 데 그칠 게 아니라 안정적으로 연구를 지속하고...",
+     "link": "https://www.yna.co.kr/view/AKR20261202158200017?input=1195m",
+     "naver_link": "https://n.news.naver.com/mnews/article/001/0016477262?sid=105",
+     "source": "연합뉴스",
+     "pub": "2026-12-02T17:39+09:00",
+     "keyword": "여성과학기술인육성재단",
+     "section": "WISET 직접 언급",
+     "sub": "WISET 관련",
+     "alt_sections": {
+      "정부정책동향": "과학기술정보통신부",
+      "유관기관동향": "정부출연연구기관",
+      "여성과학기술인": "이공계 여성 현황·정책",
+      "참고보도": "인재·채용"
+     },
+     "summary": "윤혜온 이사장은 젊은 여성과학기술인이 출산과 육아로 경력 초기에 단절을 겪을 수 있다고 지적했다. 여성 과학기술인 취업률은 남성보다 낮고 지역별 편차도 있다고 보도됐다.",
+     "importance": "★★★",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "올해의 여성과학기술인에 조윤경 UNIST 교수 등 3명",
+     "desc": "2026 여성과학기술인대회 개최…위셋 앰배서더 7인 위촉 과학기술정보통신부와 한국여성과학기술인육성재단(위셋)은 2일 서울 강남구 한국과학기술회관에서 '2026 대한민국 여성과학기술인대회'를 개최했다고 밝혔다....",
+     "link": "https://www.yna.co.kr/view/AKR20261202079700017?input=1195m",
+     "naver_link": "https://n.news.naver.com/mnews/article/001/0016476232?sid=105",
+     "source": "연합뉴스",
+     "pub": "2026-12-02T13:00+09:00",
+     "keyword": "여성과학기술인육성재단",
+     "section": "WISET 직접 언급",
+     "sub": "WISET 관련",
+     "alt_sections": {
+      "정부정책동향": "과학기술정보통신부",
+      "유관기관동향": "4대 과학기술원"
+     },
+     "summary": "과학기술정보통신부와 WISET은 2일 '2026 대한민국 여성과학기술인대회'를 열고 올해의 여성과학기술인상 수상자 3명과 위셋 앰배서더 7인을 발표했다.",
+     "importance": "★★★",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "조윤경 UNIST 교수 '올해의 여성과학기술인'",
+       "source": "경상일보",
+       "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074201"
+      },
+      {
+       "title": "내년부터 지역이 R&D 주도...여성인재 키워야 지역이 산다",
+       "source": "여성신문",
+       "link": "https://www.womennews.co.kr/news/articleView.html?idxno=285223"
+      },
+      {
+       "title": "여성 과기인, ‘지원 대상’ 넘어 ‘지역 혁신’ 주역으로",
+       "source": "여성신문",
+       "link": "https://www.womennews.co.kr/news/articleView.html?idxno=285221"
+      },
+      {
+       "title": "여성과학기술인, 지역 과학기술 혁신 주체로 육성",
+       "source": "BBS",
+       "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122557"
+      },
+      {
+       "title": "환영사 하는 구혁채 1차관",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/photos/8244194"
+      },
+      {
+       "title": "'대한민국 여성과학기술인대회' 환영사",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/photos/8244195"
+      },
+      {
+       "title": "'2026 대한민국 여성과학기술인대회' 기념촬영",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/photos/8244199"
+      },
+      {
+       "title": "여성 과기인, 과학기술 생태계 혁신 주체로…2026 대한민국 여성 과학기...",
+       "source": "hellot.net",
+       "link": "https://www.hellot.net/news/article.html?no=116831"
+      },
+      {
+       "title": "올해의 여성과학기술인상에 조윤경·이광주·최선",
+       "source": "조선일보",
+       "link": "https://www.chosun.com/economy/science/2026/12/02/MJUU4TVXG5BCLLFDMU62CTSVWY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
+      },
+      {
+       "title": "한국 대표할 여성과학기술인 300명 한 자리에…'2026 여성과기인대회'",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/02/2026120213461899870"
+      },
+      {
+       "title": "2026 여성과학기술인상에 정밀의료·반도체 소재·AI 인재양성 이끈 조윤...",
+       "source": "동아사이언스",
+       "link": "https://www.dongascience.com/news/view/81183"
+      },
+      {
+       "title": "조윤경 교수·이광주 연구위원·최선 교수, '올해의 여성과학기술인상'...",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261202000117"
+      }
+     ]
+    }
+   ],
+   "note": null,
+   "candidates": 15
+  },
+  "정부정책동향": {
+   "items": [
+    {
+     "title": "[2027 예산] 李 정부 핵심사업 국회서 손질...청년주택 줄이고 지역 AI에...",
+     "desc": "과학기술정보통신부는 모델 개발에 필요한 인력을 확보하려면 정부안을 유지해야 한다고 설명했다. 반도체 특별회계는 정부안 기준 2조6000억원이다. 여기에는 서남권 반도체클러스터 조성을 위해...",
+     "link": "https://www.newspim.com/news/view/20261202001373",
+     "naver_link": "https://www.newspim.com/news/view/20261202001373",
+     "source": "뉴스핌",
+     "pub": "2026-12-02T23:47+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부는 국회 예산 심의에서 AI 모델 개발 인력 확보를 위해 정부안 유지가 필요하다고 설명했으며, 반도체 특별회계는 정부안 기준 2조6000억원이라고 밝혔다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "2026 대한민국 여성과학기술인대회",
+     "desc": "구혁채 과학기술정보통신부 제1차관이 2일 서울 강남구 한국과학기술회관에서 열린 '2026 대한민국 여성과학기술인대회'에서 참석자들과 기념 촬영하고 있다. 2026.12.2 [과학기술정보통신부 제공. 재판매 및 DB 금지]",
+     "link": "https://www.yna.co.kr/view/PYH20261202165900013?input=1196m",
+     "naver_link": "https://n.news.naver.com/mnews/article/001/0016476910?sid=105",
+     "source": "연합뉴스",
+     "pub": "2026-12-02T15:50+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "구혁채 과기정통부 제1차관이 2일 서울 한국과학기술회관에서 열린 2026 대한민국 여성과학기술인대회에 참석했다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "구혁채 차관, 2026 대한민국 여성과학기술인대회",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/PYH20261202166200013?input=1196m"
+      },
+      {
+       "title": "환영사 하는 구혁채 과학기술정보통신부 제1차관",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/PYH20261202165800013?input=1196m"
+      }
+     ]
+    },
+    {
+     "title": "대국민 서비스 '모두의 AI' 15일 출시…대화로 열차 승차권 예매도",
+     "desc": "과학기술정보통신부는 SKT·카카오·KT 컨소시엄이 우리 AI 모델을 바탕으로 개발해 선보이는 대국민 AI 서비스를 오는 15일 '모두의 AI'라는 공동 브랜드로 출시한다고 밝혔다. 이와 함께 과기정통부와 코레일은 이날...",
+     "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148977036&call_from=naver_news",
+     "naver_link": "https://www.korea.kr/news/policyNewsView.do?newsId=148977036&call_from=naver_news",
+     "source": "정책브리핑",
+     "pub": "2026-12-02T17:26+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부는 SKT·카카오·KT 컨소시엄의 대국민 AI 서비스를 '모두의 AI'라는 공동 브랜드로 15일 출시하며 열차 승차권 대화형 예매도 추진한다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "국민 비서 ‘모두의 AI’ 15일 나온다",
+       "source": "조선일보",
+       "link": "https://www.chosun.com/economy/tech_it/2026/12/03/PATM7SO5IZHKLD36ZSKLH6DW2Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
+      },
+      {
+       "title": "“내일 부산행 기차표 끊어줘”… 모두의 AI로 예매",
+       "source": "동아일보",
+       "link": "https://www.donga.com/news/Economy/article/all/20261202/135133010/2"
+      },
+      {
+       "title": "KTX 예매도 ‘모두의 AI’로",
+       "source": "경향신문",
+       "link": "https://www.khan.co.kr/article/202612022045055"
+      },
+      {
+       "title": "“서울행 KTX 두 자리 예매해줘”… 말로 표 끊는 ‘모두의 AI’ 출격",
+       "source": "서울신문",
+       "link": "https://www.seoul.co.kr/news/economy/2026/12/03/20261203031002?wlog_tag3=naver"
+      },
+      {
+       "title": "'모두의 AI' 통해 코레일 열차 승차권 예매 가능해진다",
+       "source": "한국일보",
+       "link": "https://daily.hankooki.com/news/articleView.html?idxno=1431557"
+      },
+      {
+       "title": "기차표 예매·쇼핑 대행…'국민 AI 비서' 시대 연다",
+       "source": "한국경제",
+       "link": "https://www.hankyung.com/article/2026120253961"
+      },
+      {
+       "title": "\"부산 가는 KTX 예매해줘\" AI에 맡긴다",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612021830225188"
+      },
+      {
+       "title": "전화·TV·메신저 어디서든 호출… 국민 AI비서 시대 열린다",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612021814436102"
+      },
+      {
+       "title": "출격 앞둔 모두의 AI…SKT·KT·카카오, 외산 공세 속 전략 시험대",
+       "source": "블로터",
+       "link": "https://www.bloter.net/news/articleView.html?idxno=680264"
+      },
+      {
+       "title": "전 국민 무료 '모두의 AI' 15일 출시",
+       "source": "매일경제",
+       "link": "https://www.mk.co.kr/article/12224184"
+      },
+      {
+       "title": "15일 출시 대국민 AI서비스, '모두의 AI'로 통일…전화·카톡·TV로도 이...",
+       "source": "부산일보",
+       "link": "https://www.busan.com/view/busan/view.php?code=2026120216492450321"
+      },
+      {
+       "title": "논란 속 전국민 AI 비서 '모두의 AI' 15일 온다",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/02/2026120215321469418"
+      },
+      {
+       "title": "전 국민 AI 서비스 이름 '모두의 AI' 확정…15일 3종 동시 출시",
+       "source": "EBN",
+       "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733734"
+      },
+      {
+       "title": "'모두의 AI' 15일 출시…KTX 예매 서비스도 추진",
+       "source": "한국경제TV",
+       "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612020139&t=NN"
+      },
+      {
+       "title": "SK·KT·카카오 만든 AI 무료로 푼다…‘모두의 AI’ 15일 공개",
+       "source": "쿠키뉴스",
+       "link": "https://www.kukinews.com/article/view/kuk202612020147"
+      },
+      {
+       "title": "대국민 AI 서비스 명칭은 '모두의 AI'…기업별 개별 서비스명 병기",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2655885"
+      },
+      {
+       "title": "'모두의 AI' 15일 출격…SKT 전화·KT TV·카카오 카톡으로 공략",
+       "source": "뉴스토마토",
+       "link": "http://www.newstomato.com/ReadNews.aspx?no=1322677&inflow=N"
+      },
+      {
+       "title": "정부 대국민 AI 서비스 '모두의 AI'로 명칭 확정, 15일 SKT·카카오·KT 서...",
+       "source": "비즈니스포스트",
+       "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453481"
+      },
+      {
+       "title": "국민AI비서 '모두의 AI' 15일 출격…전화·TV·카톡으로 K-AI 대중화",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612021113451821"
+      },
+      {
+       "title": "“유료 AI 성능의 90%”…‘모두의 AI’ 살펴보니",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10956479?ref=naver"
+      },
+      {
+       "title": "과기부, 대국민 AI 브랜드 확정…15일 동시 출시",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261202000610"
+      },
+      {
+       "title": "대국민 AI 서비스 ‘모두의 AI’로 확정... 15일부터 전화·카톡·TV로 이...",
+       "source": "조선일보",
+       "link": "https://www.chosun.com/economy/tech_it/2026/12/02/AJ3IUEY2TBGTNLYJQDWHA7ZDOY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
+      },
+      {
+       "title": "전화·문자부터 카카오톡·TV까지…'모두의 AI' 15일 출격",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/it-science/internet-platform/6373080"
+      },
+      {
+       "title": "과기정통부 \"전국민 AI 서비스 '모두의 AI'로 확정\"",
+       "source": "아이뉴스24",
+       "link": "http://www.inews24.com/view/2032784"
+      },
+      {
+       "title": "대국민 AI서비스, '모두의 AI'로 통일…전화·카톡·TV로도 이용",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261202047600017?input=1195m"
+      },
+      {
+       "title": "전 국민 대상 ‘모두의 AI’ 오는 15일 출시…SKT·카카오·KT 참여",
+       "source": "KBS",
+       "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727957&ref=A"
+      },
+      {
+       "title": "과기정통부 ‘모두의 AI’ 15일 출시…전화·카톡·TV로 만난다",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1722351/?sc=Naver"
+      },
+      {
+       "title": "“해외 AI 성능의 90%”…15일 출시하는 ‘모두의 AI’, 기능 살펴보니",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10956239?ref=naver"
+      },
+      {
+       "title": "전 국민 무료 AI 서비스 '모두의 AI'로 확정...15일 출시",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026120209433814168"
+      },
+      {
+       "title": "전국민 AI 서비스 명칭 '모두의 AI' 확정…15일 동시 출시",
+       "source": "디지털투데이",
+       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719874"
+      },
+      {
+       "title": "국민 AI 서비스 브랜드 '모두의 AI' 확정…SKT·카카오·KT 15일 출시",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/02/2026120209250236503"
+      },
+      {
+       "title": "전화·카톡·TV로 국산 AI 쓴다…'모두의 AI', 이달 15일 출시 확정",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=02233686645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "전화로 쓰고, 복심이와 묻고, TV로 만난다…'모두의 AI' 15일 동시 출격",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261202_0003891880"
+      },
+      {
+       "title": "국가AI전략위, 글로벌 협력 TF 출범...K-AI 시그니처 발굴",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20121639?ref=naver"
+      },
+      {
+       "title": "국가AI전략위, 글로벌 AI 협력 TF 출범…해외시장·기술주권 확보 추진",
+       "source": "지디넷코리아",
+       "link": "https://zdnet.co.kr/view/?no=20261202181443"
+      },
+      {
+       "title": "국가AI전략위, 한국형 AI 브랜딩 시동…글로벌 의제 리딩한다",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261202000478"
+      },
+      {
+       "title": "국가AI위, 글로벌 AI 전략협력 TF 출범…하정우 부위원장 리더 맡아 대외...",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261202000595"
+      },
+      {
+       "title": "국가AI전략위, '글로벌 AI 협력 TF' 출범…K-AI 확산 나서",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/it-science/internet-platform/6372913"
+      },
+      {
+       "title": "정부, 글로벌 AI 협력 전담조직 출범…해외시장 공략 강화 노린다",
+       "source": "매일경제",
+       "link": "https://www.mk.co.kr/article/12222929"
+      },
+      {
+       "title": "정부, 국가별 'AI 협력 메뉴판' 만든다",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=02076246645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "AI전략위, 글로벌 AI 협력 TF 출범…부처별 역량 결집",
+       "source": "디지털투데이",
+       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719729"
+      },
+      {
+       "title": "국가AI전략위, '글로벌 AI 전략적 협력' TF 출범…협력국·사업 선정",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/02/2026120116113757076"
+      },
+      {
+       "title": "K-AI 시그니처 사업 찾는다…국가AI전략위, 글로벌 협력 TF 출범",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261201166900017?input=1195m"
+      },
+      {
+       "title": "AI전략위 ‘글로벌 협력 TF’ 출범 “국가별 맞춤 공동사업 발굴”",
+       "source": "디지털데일리",
+       "link": "https://www.ddaily.co.kr/page/view/2026120116554230855"
+      }
+     ]
+    },
+    {
+     "title": "교육부, 오스트리아 등과 AI·직업교육·한국어교육 협력",
+     "desc": "파들리나 시덱 말레이시아 교육부 장관과는 교육과정 개발 및 교육평가, 기술·직업교육, 교원 교육·연수, 한국어교육 분야의 협력을 강화하기로 했다. 기비 미카나제 조지아 교육·과학·청소년부 장관과는 교수·학습...",
+     "link": "https://www.newsis.com/view/NISX20261202_0003892902",
+     "naver_link": "https://n.news.naver.com/mnews/article/003/0014359534?sid=102",
+     "source": "뉴시스",
+     "pub": "2026-12-02T16:28+09:00",
+     "keyword": "교육부+과학",
+     "section": "정부정책동향",
+     "sub": "교육부",
+     "alt_sections": {},
+     "summary": "교육부가 오스트리아, 말레이시아, 조지아와 AI·직업교육·한국어교육 분야 교육협력을 강화하기로 했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "최은옥 교육장관 대행, 유럽·아시아 4개국과 교육협력 확대",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/society/education/6373739"
+      },
+      {
+       "title": "최은옥, 오스트리아·말레이시아·조지아와 3일 교육협력 MOU 체결",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261202001073"
+      },
+      {
+       "title": "교육부, AI 시대 미래인재 양성 논의…글로벌 교육 전문가 150여 명 한자...",
+       "source": "조선일보",
+       "link": "https://edu.chosun.com/site/data/html_dir/2026/12/02/2026120280136.html"
+      },
+      {
+       "title": "교육부, AI 시대 미래인재 교육 방향 논의…3일 국제포럼 개최",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/policy/2026/12/02/2026120214350095724"
+      },
+      {
+       "title": "AI 시대, 학교는 무엇을 가르쳐야 하나…교육부 이달 3일 국제포럼",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261202000202"
+      }
+     ]
+    },
+    {
+     "title": "5년짜리 연구인데 예산은 1년 단타…과학계 “R&D 예산 예측 가능해야”",
+     "desc": "과학기술정보통신부는 지난 5월 정부 출범 1년의 핵심 성과 중 하나로 ‘R&D 생태계 회복과 정상화’를 제시한 바 있다. 국내 한 대학 교수는 “정부와 연구 현장의 시각에 괴리가 있다는 게 이번 조사에서 드러난 것”...",
+     "link": "https://www.mk.co.kr/article/12224086",
+     "naver_link": "https://n.news.naver.com/mnews/article/009/0005772289?sid=105",
+     "source": "매일경제",
+     "pub": "2026-12-02T16:19+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {
+      "참고보도": "인재·채용"
+     },
+     "summary": "과기정통부가 R&D 생태계 회복을 핵심 성과로 내세웠으나, 과학계는 5년 연구에 1년 단위 예산이 배정돼 R&D 예산의 예측 가능성이 낮다고 지적했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "배 부총리 \"정부 차원 자산조사 등 사이버안보 대책 곧 발표\"",
+     "desc": "배경훈 부총리 겸 과학기술정보통신부 장관이 2일 \"조만간 사이버안보 관련 정부 차원의 발표가 있을 것\"이라고 말했다. 최우혁 과기부 네트워크정책실장은 국가안보실이 추진하는 정보시스템 자산 전수조사와 관련해...",
+     "link": "https://zdnet.co.kr/view/?no=20261202144909",
+     "naver_link": "https://n.news.naver.com/mnews/article/092/0002447899?sid=105",
+     "source": "지디넷코리아",
+     "pub": "2026-12-02T14:53+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "배경훈 부총리는 2일 조만간 정부 차원의 사이버안보 관련 발표가 있을 것이라고 말했으며, 과기부 최우혁 네트워크정책실장이 관련 추진 상황을 설명했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 573
+  },
+  "유관기관동향": {
+   "items": [
+    {
+     "title": "기계연, AI로 정맥 찾는 채혈 로봇 개발…RCM 메커니즘 세계 최초 적용",
+     "desc": "한국기계연구원(기계연)은 대경권융합연구본부 로봇응용연구실 심성보 선임연구원 연구팀이 인공지능(AI)으로 정맥 위치와 바늘 삽입 방향을 판단하고 로봇이 이에 맞춰 바늘을 정밀 제어하는 AI 기반 채혈 로봇...",
+     "link": "https://www.newspim.com/news/view/20261202000598",
+     "naver_link": "https://www.newspim.com/news/view/20261202000598",
+     "source": "뉴스핌",
+     "pub": "2026-12-02T20:58+09:00",
+     "keyword": "한국기계연구원",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "한국기계연구원(기계연)은 대경권융합연구본부 로봇응용연구실 심성보 선임연구원 연구팀이 인공지능(AI)으로 정맥 위치와 바늘 삽입 방향을 판단하고 로봇이 이에 맞춰…",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 233
+  },
+  "여성과학기술인": {
+   "items": [],
+   "note": null,
+   "candidates": 7
+  },
+  "참고보도": {
+   "items": [
+    {
+     "title": "이공계 연구자 10명 중 8명 “예산삭감 여파 회복 안 돼”",
+     "desc": "이공계 연구자 10명 중 8명은 2024년 정부 연구개발(R&D) 예산 삭감 여파가 여전히 연구 현장에 이어지고... 이번 조사는 지난달 9일부터 18일까지 국내 이공계 대학원생(237명)과 박사후연구원(200명), 교수(407명), 연구원...",
+     "link": "https://www.dt.co.kr/article/12098585?ref=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/029/0003062473?sid=105",
+     "source": "디지털타임스",
+     "pub": "2026-12-02T17:40+09:00",
+     "keyword": "이공계",
+     "section": "참고보도",
+     "sub": "인재·채용",
+     "alt_sections": {},
+     "summary": "이공계 연구자 10명 중 8명이 2024년 R&D 예산 삭감 여파가 아직 연구 현장에 남아 있다고 응답했다. 지난달 9~18일 대학원생과 박사후연구원 대상 조사 결과다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "“R&D 예산 늘었지만” 청년과학자는 불안…‘삭감 후유증’ 여전",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10956928?ref=naver"
+      },
+      {
+       "title": "이공계 연구자 85.9% \"2024년 R&D 삭감 여파 아직 남아 있어\"",
+       "source": "동아사이언스",
+       "link": "https://www.dongascience.com/news/view/81177"
+      },
+      {
+       "title": "R&D 예산 늘었는데…\"연구비 삭감 전 수준 회복\" 4명 중 1명",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026120208581811042"
+      },
+      {
+       "title": "연구자 10명 중 8명 \"R&D 증액에도 예산삭감 여파 여전히 남아\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261201173900017?input=1195m"
+      }
+     ]
+    },
+    {
+     "title": "사랑과 안정의 다른 결말은 없을까 [이슬기의 무기가 되는 글들]",
+     "desc": "저자인 문화인류학 연구자 안희제는 결혼하는 사람들, 혹은 결혼을 희구하는 사람들이 바라는 안정을 보다... 2024년 합계출산율은 9년 만에 반등한 0.75명을 기록했다. 설문 결과 '결혼을 반드시 해야 한다'거나 '하는 것이...",
+     "link": "https://www.womennews.co.kr/news/articleView.html?idxno=285229",
+     "naver_link": "https://n.news.naver.com/mnews/article/310/0000142302?sid=103",
+     "source": "여성신문",
+     "pub": "2026-12-02T21:37+09:00",
+     "keyword": "출산+연구자",
+     "section": "참고보도",
+     "sub": "일·가정양립",
+     "alt_sections": {},
+     "summary": "저자인 문화인류학 연구자 안희제는 결혼하는 사람들, 혹은 결혼을 희구하는 사람들이 바라는 안정을 보다... 2024년 합계출산율은 9년 만에 반등한 0.75명을…",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "근로복지공단 노조, 다음 주 전면파업 강행 예고...인건비 예산증액 요...",
+     "desc": "전 조합원 대상으로, 전면파업에 동참하라는 투쟁 지침도 제시했다. 노조 관계자는 \"이미 조합원을... 노조는 정부의 획일적인 총인건비 관리체계와 증원 인력에 대한 인건비 미반영 등으로, 유사 공공기관과의 임금...",
+     "link": "http://www.metroseoul.co.kr/article/20261202500383",
+     "naver_link": "http://www.metroseoul.co.kr/article/20261202500383",
+     "source": "메트로신문",
+     "pub": "2026-12-02T15:02+09:00",
+     "keyword": "공공기관+지침",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "근로복지공단 노조가 인건비 예산 증액 등을 요구하며 다음 주 전면파업을 예고했다. 정부의 총인건비 관리체계가 쟁점이다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "근로복지공단 노조, 8일부터 전면파업…\"예산 반영 여지 없어\"",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261202_0003891697"
+      }
+     ]
+    },
+    {
+     "title": "李 “재외공관 장기적 통합…캄보디아 대사에 경찰 보내니 보람”",
+     "desc": "이재명 대통령이 2일 “장기적으로는 재외공관을 통합하는 방향으로 가려고 한다”며 외국에 주재하는 정부·공공기관 공관의 통폐합 구상을 밝혔다. 이 대통령은 이날 청와대 영빈관에서 주재한 재외공관장 업무보고에서...",
+     "link": "https://www.joongang.co.kr/article/25483913",
+     "naver_link": "https://n.news.naver.com/mnews/article/025/0003569550?sid=100",
+     "source": "중앙일보",
+     "pub": "2026-12-02T14:33+09:00",
+     "keyword": "공공기관+통폐합",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "이재명 대통령이 재외공관의 장기적 통합과 통폐합 구상을 밝혔다. 공공기관 해외 공관 운영 방향과 관련된 발언이다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "李대통령 \"지금은 국가경쟁시대\"…재외공관장들에 '韓 문화·기업 전초...",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/politics/2026/12/02/2026120210531377216"
+      }
+     ]
+    },
+    {
+     "title": "한전·조폐공사 '숭숭'…공공기관 경영평가 '개인정보보호' 손본다",
+     "desc": "공공기관 경영평가 편람이란 재경부가 매년 공기업과 준정부기관을 대상으로 실시하는 공공기관 경영평가의 기준과 배점, 평가방법 등을 종합적으로 규정한 공식 지침서인데요. 재경부는 \"개인정보보호 관련 전체적인...",
+     "link": "https://biz.sbs.co.kr/article_hub/20000350299?division=NAVER",
+     "naver_link": "https://n.news.naver.com/mnews/article/374/0000547175?sid=101",
+     "source": "SBS",
+     "pub": "2026-12-02T11:55+09:00",
+     "keyword": "공공기관+지침",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "재정경제부가 공공기관 경영평가 편람에서 개인정보보호 지표를 손보기로 했다. 평가 기준과 배점 변화가 공공기관 전반에 영향을 줄 수 있다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "김승주 교수 \"한국, 자산·데이터·위협모델링 기초 부실…미국 2002년 수...",
+     "desc": "공공기관은 2006년부터 내부 업무망 PC를 인터넷과 끊는 획일적 망분리를 운영했지만 스마트폰과 클라우드, AI가 도입되며 효과가 떨어졌다. 정부는 올해 5월 1일 국가 사이버보안 기본지침을 개정해 획일적 망분리...",
+     "link": "https://zdnet.co.kr/view/?no=20261202112956",
+     "naver_link": "https://n.news.naver.com/mnews/article/092/0002447868?sid=105",
+     "source": "지디넷코리아",
+     "pub": "2026-12-02T11:44+09:00",
+     "keyword": "공공기관+지침",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "김승주 교수는 한국의 자산·데이터·위협모델링 기초가 부실하다고 지적했다. 공공기관 망분리 정책의 한계와 정부 사이버보안 대응 변화도 다뤄졌다.",
+     "importance": "★☆☆",
+     "author": "김승주 교수",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "韓·中 과학기술 협력 결실…재료硏 배창준 박사 ‘중관춘 국제협력상’",
+     "desc": "배 박사는 국제공동연구를 통해 공동논문 3편을 발표했으며 박사과정 학생의 중국 현지 실험을 추진하는 등 양국 간 연구인력 교류와 차세대 과학기술 인재 양성에도 기여했다. 배창준 박사는 “앞으로도 글로벌...",
+     "link": "https://biz.heraldcorp.com/article/10956317?ref=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/016/0002731381?sid=105",
+     "source": "헤럴드경제",
+     "pub": "2026-12-02T10:15+09:00",
+     "keyword": "과학기술인재",
+     "section": "참고보도",
+     "sub": "인재·채용",
+     "alt_sections": {},
+     "summary": "재료연구소 배창준 박사가 국제공동연구와 연구인력 교류, 차세대 인재 양성 기여로 중관춘 국제협력상을 받았다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "여성과학기술인",
+     "related": []
+    },
+    {
+     "title": "전남광주통합시, ‘균형인사 우수기관’ 선정…인사혁신처장 표창",
+     "desc": "지자체 부문은 2026년 지방자치단체 합동평가(2025년 실적)의 균형인사 지표 결과를 토대로 ▲양성평등 인사운영 ▲장애인·저소득층·이공계 인재 채용 ▲일·가정...",
+     "link": "http://www.breaknews.com/1255884",
+     "naver_link": "http://www.breaknews.com/1255884",
+     "source": "브레이크뉴스",
+     "pub": "2026-12-02T09:12+09:00",
+     "keyword": "이공계",
+     "section": "참고보도",
+     "sub": "인재·채용",
+     "alt_sections": {},
+     "summary": "전남광주통합시가 인사혁신처 균형인사 평가에서 우수기관으로 선정됐다. 평가에는 양성평등 인사운영과 이공계 인재 채용, 일·가정 양립 지표가 포함됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "성평등부 내년 예산 2.3조 역대 최대…스토킹 피해자 보호 강화",
+     "desc": "내년도 성평등가족부 예산이 2조 3000억원을 넘어설 것으로 추산됐다. 역대 최대 규모다. 국회 심의 과정에서 스토킹·교제폭력 등 관계성 범죄 피해자 보호와 아이돌봄, 여성 경제활동 지원 예산이 대폭 늘었다. 3일...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01092246645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "naver_link": "https://n.news.naver.com/mnews/article/018/0006419287?sid=102",
+     "source": "이데일리",
+     "pub": "2026-12-03T00:52+09:00",
+     "keyword": "성평등가족부",
+     "section": "참고보도",
+     "sub": "기타 동향",
+     "alt_sections": {},
+     "summary": "내년도 성평등가족부 예산이 2조 3000억원을 넘어설 것으로 추산되며 역대 최대 규모라고 전해졌다. 국회 심의 과정에서 스토킹·교제폭력 피해자 보호 등이 포함됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "참고보도",
+     "related": [
+      {
+       "title": "2026년 여성친화도시 정부포상 수여식 및 지정 협약식",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/PYH20261202186300013?input=1196m"
+      },
+      {
+       "title": "전국 여성친화도시 108곳… 올해 30곳 지정",
+       "source": "여성신문",
+       "link": "https://www.womennews.co.kr/news/articleView.html?idxno=285213"
+      },
+      {
+       "title": "원민경 장관, 이주노동자 인신매매 피해예방 국제포럼",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/PYH20261202145700013?input=1196m"
+      },
+      {
+       "title": "[영상] 인신매매 피해자 112명…\"노예제, 과거 문제 아냐\"",
+       "source": "SBS",
+       "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874715&plink=ORI&cooper=NAVER"
+      },
+      {
+       "title": "이주어선원 72%가 신분증 압류…\"모집부터 피해자 보호까지 양국 협력해...",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261202001166"
+      },
+      {
+       "title": "與 관계성범죄 특위, 내일 당정간담회…교제폭력 등 근절 대책 논의",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/politics/assembly/6373872"
+      },
+      {
+       "title": "[단독]與, 3일 관계성 범죄대응 당정협의…가정폭력 처벌강화 등 논의",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/politics/2026/12/02/2026120215365253336"
+      },
+      {
+       "title": "여성 죽을 때마다 ‘땜질 대책’…50건 중 2건 통과된 ‘관계성 범죄’...",
+       "source": "경향신문",
+       "link": "https://www.khan.co.kr/article/202612021053001"
+      }
+     ],
+     "moved_from": "정부정책동향"
+    }
+   ],
+   "note": null,
+   "candidates": 48
+  },
+  "기고칼럼": {
+   "items": [],
+   "note": null,
+   "candidates": 2
+  }
+ }
+}
