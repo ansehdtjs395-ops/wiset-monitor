@@ -1,0 +1,1432 @@
+{
+ "generated": "2026-12-04T06:41:26.939293+09:00",
+ "start": "2026-12-03T08:42:11+09:00",
+ "end": "2026-12-04T06:41:26.939293+09:00",
+ "window_label": "12/3(목) 08:42 ~ 12/4(금) 06:41",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input": 147448,
+  "output": 26501,
+  "cache_read": 43827,
+  "cache_write": 6261,
+  "calls": 8,
+  "max_prompt": 73817,
+  "cost": 0.029216195000000004,
+  "cost_usd": 0.02922
+ },
+ "sections": {
+  "WISET 직접 언급": {
+   "items": [
+    {
+     "title": "韓 여성과학기술인 33년 역사, 디지털로 되살린다",
+     "desc": "이번 행사에는 임채덕 대한여성과학기술인회 회장, 박장현 한국천문연구원장, 황정아 국회의원, 김영식 국가과학기술연구회 이사장, 윤혜온 한국여성과학기술인육성재단 이사장 등이 참석할 예정이다. 특히 이번...",
+     "link": "https://biz.heraldcorp.com/article/10958415?ref=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/016/0002732262?sid=105",
+     "source": "헤럴드경제",
+     "pub": "2026-12-03T16:20+09:00",
+     "keyword": "여성과학기술인육성재단",
+     "section": "WISET 직접 언급",
+     "sub": "WISET 관련",
+     "alt_sections": {
+      "유관기관동향": "과총·단체"
+     },
+     "summary": "대한여성과학기술인회가 여성과학기술인 33년 활동을 담은 디지털 아카이브를 처음 선보이는 행사를 연다. 윤혜온 WISET 이사장이 축사를 한다.",
+     "importance": "★★★",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "여성과학자 33년 활동 담은 디지털 아카이브 첫선",
+       "source": "대전일보",
+       "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2318474"
+      },
+      {
+       "title": "KWSE, 33년 활동 모은 디지털 아카이브 시연",
+       "source": "지디넷코리아",
+       "link": "https://zdnet.co.kr/view/?no=20261203153542"
+      }
+     ]
+    },
+    {
+     "title": "\"약도 AI도 남녀 차이 따져야\"...'2026 과학기술 젠더혁신 펠로우 성과포...",
+     "desc": "주제는 '데이터와 바이오로 그리는 포용적 과학기술'이며, 한국여성과학기술인육성재단(WISET)이 주최했다. 과학기술 젠더혁신 펠로우십은 신진연구자가 자기 전공 분야에서 성별에 따른 차이를 고려한 연구 질문을 찾고...",
+     "link": "https://www.kyosu.net/news/articleView.html?idxno=213147",
+     "naver_link": "https://www.kyosu.net/news/articleView.html?idxno=213147",
+     "source": "교수신문",
+     "pub": "2026-12-03T11:24+09:00",
+     "keyword": "WISET",
+     "section": "WISET 직접 언급",
+     "sub": "WISET 관련",
+     "alt_sections": {
+      "여성과학기술인": "경력단절·젠더"
+     },
+     "summary": "과학기술 젠더혁신 펠로우 성과포럼이 '데이터와 바이오로 그리는 포용적 과학기술'을 주제로 열린다. 신진연구자의 성별 차이 연구 성과를 공유하며 WISET이 주최했다.",
+     "importance": "★★★",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "'2026 대한민국 여성과학기술인대회' 개최…청년·여성 과학자 키우고 ...",
+     "desc": "과학기술정보통신부(이하 과기정통부)와 한국여성과학기술인육성재단(이하 위셋)이 지난 2일 서울 한국과학기술회관에서 '2026 대한민국 여성과학기술인대회'를 열었다. 올해 주제는 '지역을 혁신하는 과학기술, 미래를...",
+     "link": "https://www.kyosu.net/news/articleView.html?idxno=213121",
+     "naver_link": "https://www.kyosu.net/news/articleView.html?idxno=213121",
+     "source": "교수신문",
+     "pub": "2026-12-03T10:24+09:00",
+     "keyword": "여성과학기술인육성재단",
+     "section": "WISET 직접 언급",
+     "sub": "WISET 관련",
+     "alt_sections": {
+      "정부정책동향": "과학기술정보통신부",
+      "유관기관동향": "정부출연연구기관",
+      "여성과학기술인": "여성 과학자·연구자",
+      "참고보도": "인재·채용"
+     },
+     "summary": "과기정통부와 WISET이 지난 2일 서울 한국과학기술회관에서 '2026 대한민국 여성과학기술인대회'를 열어 청년·여성 과학자 육성을 논의했다.",
+     "importance": "★★★",
+     "author": "",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 5
+  },
+  "정부정책동향": {
+   "items": [
+    {
+     "title": "교육부 내년 예산 119조 2288억…거점국립대 혁신 사업 8498억 투자",
+     "desc": "교육부는 첨단분야와 이공계·인공지능(AI) 미래인재 양성에는 3조 526억을 투자한다. 대학생 AI 공동구독 지원사업에 200억, 지역 전략산업 발전을 뒷받침할 사립대 이공계 기반 구축 지원 사업에 6000억등이 신규...",
+     "link": "https://www.busan.com/view/busan/view.php?code=2026120314011329301",
+     "naver_link": "https://n.news.naver.com/mnews/article/082/0001410276?sid=102",
+     "source": "부산일보",
+     "pub": "2026-12-03T15:36+09:00",
+     "keyword": "교육부+이공계",
+     "section": "정부정책동향",
+     "sub": "교육부",
+     "alt_sections": {
+      "참고보도": "인재·채용"
+     },
+     "summary": "교육부 내년 예산 119조2288억원 중 첨단분야·이공계·AI 미래인재 양성에 3조526억원이 투입된다고 밝혔다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "내년 전문대 예산 58% 증액 확정… 교육부 \"2028년엔 더욱 확대\"",
+       "source": "한국대학신문",
+       "link": "https://news.unn.net/news/articleView.html?idxno=601995"
+      },
+      {
+       "title": "교육부, 영유아부터 평생교육까지 전 생애주기 교육 지원 강화…2027년도...",
+       "source": "한국강사신문",
+       "link": "https://www.lecturernews.com/news/articleView.html?idxno=214891"
+      },
+      {
+       "title": "[2027 정시/한양대학교] 정시 1467명 선발… 첨단학과 정원 확대·나군 최...",
+       "source": "한국대학신문",
+       "link": "https://news.unn.net/news/articleView.html?idxno=601833"
+      },
+      {
+       "title": "교육부 예산 119조2288억원…유아 무상교육 3세까지 확대",
+       "source": "조선일보",
+       "link": "https://edu.chosun.com/site/data/html_dir/2026/12/03/2026120380158.html"
+      },
+      {
+       "title": "교육부 예산 119.2조 확정…내국세 연동 55년 만에 폐지",
+       "source": "금강일보",
+       "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197386"
+      },
+      {
+       "title": "교육예산 119조원…“아이 몫 뺏는 개악”",
+       "source": "내일신문",
+       "link": "https://www.naeil.com/news/read/611047?ref=naver"
+      },
+      {
+       "title": "지방국립대 신입생 6만명 '등록금 0원' 현실화…2130억원 투입, 지방사립...",
+       "source": "매일신문",
+       "link": "https://www.imaeil.com/page/view/2026120312350744900"
+      },
+      {
+       "title": "교육부 내년 예산 119조 확정…지방국립대 신입생 6만명 등록금 전액 지...",
+       "source": "서울신문",
+       "link": "https://www.seoul.co.kr/news/society/education-news/2026/12/03/20261203500102?wlog_tag3=naver"
+      },
+      {
+       "title": "내년 교육부 예산 119조 2288억 확정…'서울대 10개' 1곳 추가(종합)",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/society/education/6374844"
+      },
+      {
+       "title": "미래대응기금이 대학재정 판 바꿨다…국회서 고등교육 3,579억 증액",
+       "source": "교수신문",
+       "link": "https://www.kyosu.net/news/articleView.html?idxno=213122"
+      },
+      {
+       "title": "교육부 내년 예산 119조 2288억원…12조 8681억원 증가",
+       "source": "노컷뉴스",
+       "link": "https://www.nocutnews.co.kr/news/6616415?utm_source=naver&utm_medium=article&utm_campaign=20261203104648"
+      },
+      {
+       "title": "내년 일반대 혁신지원 '동결' 앵커는 '감액'… 고등교육 예산 19조 3240억...",
+       "source": "한국대학신문",
+       "link": "https://news.unn.net/news/articleView.html?idxno=601926"
+      },
+      {
+       "title": "내년 교육부 예산 119.2조원 규모…'내국세 연동 폐지' 지방교부금 78조...",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1722917/?sc=Naver"
+      },
+      {
+       "title": "2027년 교육부 예산 119조 확정…노후 학교 개선에 1조원",
+       "source": "메트로신문",
+       "link": "http://www.metroseoul.co.kr/article/20261203500150"
+      },
+      {
+       "title": "미래기금 '교육부 몫' 6조4천억…'서울대 10개 만들기' 1곳 추가(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261203042351530?input=1195m"
+      },
+      {
+       "title": "[825조 슈퍼예산]교육부 내년 예산 119조 확정…AI·첨단분야 인재 양성...",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261203000084"
+      },
+      {
+       "title": "[2027 예산] 교육부, 119조 2288억 원 확정…고등교육·AI·민생 '전 주기...",
+       "source": "아주경제",
+       "link": "https://www.ajunews.com/view/20261203094940634"
+      },
+      {
+       "title": "내년 교육부 예산 119조…‘서울대 10개 만들기’에 경북대 포함",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/society/schooling/1290306.html"
+      },
+      {
+       "title": "무료 지방국립대 5000억, 3세 무상교육 6400억…교육부 내년 예산 119조원...",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10957661?ref=naver"
+      },
+      {
+       "title": "내년 교육부 예산 119조 2천억 원…전 생애주기·AI 인재 양성 집중",
+       "source": "KBS",
+       "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8729045&ref=A"
+      },
+      {
+       "title": "내년 교육예산 119.2조 확정… AI 인재 키우고 급식·장학금 늘린다 [202...",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612030925101100"
+      },
+      {
+       "title": "미래대응기금 '교육부 몫' 6조4천억…초중고 노후시설 개선에 1조",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261203042300530?input=1195m"
+      },
+      {
+       "title": "교육부 내년 예산 119.2조…지역대학·AI 인재양성 집중 투자, 교부금 '...",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026120309142279849"
+      },
+      {
+       "title": "내년 교육예산 119조 .. 교육교부금 78조 편성",
+       "source": "에듀프레스",
+       "link": "https://www.edupress.kr/news/articleView.html?idxno=30710"
+      },
+      {
+       "title": "교육부 예산 119조 확정…55년 만에 내국세 연동 폐지",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261203_0003893566"
+      },
+      {
+       "title": "내년 교육 예산 119.2조… 교부금 ‘내국세 연동’ 55년 만에 폐지",
+       "source": "조선일보",
+       "link": "https://www.chosun.com/national/education/2026/12/03/H3VT7XCGJVFK3OZOFANDASOPJU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
+      },
+      {
+       "title": "내년 교육예산 119조…지방국립대 무상교육, 학교 보안관 배치 ‘특교’...",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=01918806645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "내년 교육부 예산 119조 확정…거점국립대 집중 육성 3곳서 4곳으로 확대",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20122093?ref=naver"
+      }
+     ]
+    },
+    {
+     "title": "정부, 제조현장 AI 전문인력 2만명 육성…2030년까지 1만명 배치",
+     "desc": "산업통상부는 3일 오후 대한상공회의소에서 과학기술정보통신부·교육부·행정안전부·고용노동부 등 관계부처와 학계·산업계 민간위원 등이 참석한 가운데 '제4차 산업디지털전환 및 인공지능활용위원회'를 열고...",
+     "link": "https://www.newsis.com/view/NISX20261203_0003893641",
+     "naver_link": "https://n.news.naver.com/mnews/article/003/0014361857?sid=101",
+     "source": "뉴시스",
+     "pub": "2026-12-03T14:30+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "산업통상부가 제조현장 AI 전문인력 2만 명을 2030년까지 육성하고 1만 명을 현장에 배치하겠다고 밝혔다. 과기정통부 등 관계부처가 참여했다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "정부, 제조현장에 AI 심는 ‘현장 주치의’ 2만 명 키운다…2030년까지 ...",
+       "source": "부산일보",
+       "link": "https://www.busan.com/view/busan/view.php?code=2026120316543043077"
+      },
+      {
+       "title": "제조업 맞춤형 AI 인재 2030년까지 2만 명 키운다",
+       "source": "한국일보",
+       "link": "https://www.hankookilbo.com/news/article/A2026120314020001277?did=NA"
+      },
+      {
+       "title": "정부, 공장 AI주치의 ‘K-FDE’ 2만명 육성… “3년뒤 1만명 현장배치”",
+       "source": "디지털타임스",
+       "link": "https://www.dt.co.kr/article/12098791?ref=naver"
+      },
+      {
+       "title": "공장에 AI 심는 '현장 주치의(K-FDE)' 2만명 키운다…2030년까지 1만명 배...",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261203000215"
+      },
+      {
+       "title": "정부, 현장 밀착형 ‘AI 주치의’ 2만명 육성⋯제조혁신·청년취업 잡는...",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2656393"
+      }
+     ]
+    },
+    {
+     "title": "노동부 내년 예산 39.1조 확정…청년 일자리·산재 예방 지원 확대",
+     "desc": "청년 첫 취업지원제도에 3793억원 신규 편성 대기업 주도 직업훈련 ‘K-뉴딜 아카데미’ 신설 자영업자·특고 등에 육아수당 150만원 지급 [대한경제=신보훈 기자] 고용노동부의 내년도 예산이 39조1401억원으로...",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612031102418630812",
+     "naver_link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612031102418630812",
+     "source": "대한경제",
+     "pub": "2026-12-03T11:22+09:00",
+     "keyword": "고용노동부+육아",
+     "section": "정부정책동향",
+     "sub": "고용노동부",
+     "alt_sections": {},
+     "summary": "고용노동부 내년도 예산이 39조1401억원으로 확정됐다. 자영업자·특수고용직 등 고용보험 미적용자에게 육아수당 150만원을 지급하는 내용이 포함됐다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "노동부 예산 39조4901억원... AI 부정행위 방지 예산 213억원으로 급증",
+       "source": "매일경제",
+       "link": "https://www.mk.co.kr/article/12225531"
+      },
+      {
+       "title": "내년 노동부 예산 39.1조…AI 부정행위 감독에 213억원 추가",
+       "source": "경기일보",
+       "link": "https://www.kyeonggi.com/article/20261203580365"
+      },
+      {
+       "title": "노동부 내년 예산 39.1조원…AI 부정행위 대응 등에 증액",
+       "source": "TV조선",
+       "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/03/2026120390205.html"
+      },
+      {
+       "title": "내년 노동부 예산 ‘AI 부정행위 방지’에 213억…청년 취업 지원 확대",
+       "source": "경향신문",
+       "link": "https://www.khan.co.kr/article/202612031511001"
+      },
+      {
+       "title": "내년 노동부 예산 39.1조…'AI 부정행위' 대응에 213억",
+       "source": "더팩트",
+       "link": "https://news.tf.co.kr/read/life/2396438.htm"
+      },
+      {
+       "title": "노동부 예산 39조원 '역대 최대'…'AI 부정행위' 대응에 213억 쏟는다",
+       "source": "JTBC",
+       "link": "https://news.jtbc.co.kr/article/NB12331131?influxDiv=NAVER"
+      },
+      {
+       "title": "노동부 예산, AI 커닝 등 반영해 정부안 대비 1864억원 늘어난 39조원",
+       "source": "세계일보",
+       "link": "https://www.segye.com/newsView/20261203506491?OutUrl=naver"
+      },
+      {
+       "title": "노동부 내년 예산 39조원…AI 부정행위 대응 등 증액",
+       "source": "SBS",
+       "link": "https://biz.sbs.co.kr/article_hub/20000350529?division=NAVER"
+      },
+      {
+       "title": "내년 노동부 예산 39.1조 확정⋯청년 일자리 지원 대폭 확대[2027 예산]",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2656258"
+      },
+      {
+       "title": "노동부, 내년 예산 39.1조원 확정… AI 부정행위 대응에 213억원 증액",
+       "source": "조선비즈",
+       "link": "https://biz.chosun.com/topics/topics_social/2026/12/03/BCVTPAEM7BFH3JV7ZAE7VKYYCE/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+      },
+      {
+       "title": "내년 고용부 예산 39.1조 확정…'AI 커닝 방지·청년 일자리' 지원 증액",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/economy/trend/6374305"
+      },
+      {
+       "title": "[2027 예산] 고용노동부 39조1401억…AI 부정행위 방지 예산 증액",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261203000182"
+      },
+      {
+       "title": "[825조 슈퍼예산]노동부 39.1조 확정…청년 첫 취업에 3793억·AI 부정행...",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261203000011"
+      }
+     ]
+    },
+    {
+     "title": "과기부, 내년 예산 30조… AI전환에 9.4조",
+     "desc": "2027년도 과학기술정보통신부 예산이 29조7290억원으로 확정됐다. 정부가 올해 9월 제출한 예산안 대비 815억원 늘어난 규모다. 9조4000억원대 AI(인공지능) 전환 예산을 비롯해 주요 사업 예산 대부분이 정부안...",
+     "link": "https://www.mt.co.kr/tech/2026/12/04/2026120320085222805",
+     "naver_link": "https://n.news.naver.com/mnews/article/008/0005450627?sid=105",
+     "source": "머니투데이",
+     "pub": "2026-12-04T04:11+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "2027년도 과기정통부 예산이 29조7290억원으로 확정됐다. 정부안보다 815억원 늘었고 AI 전환에 9조4000억원대가 편성됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "과기정통부, 내년 세계 최고 수준 AI 확보에 9.4조 투입",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261203000513"
+      },
+      {
+       "title": "AI·성장동력 집중… ‘3대 메가’에 119%↑ 3.7조 [내년도 예산안 처리...",
+       "source": "세계일보",
+       "link": "https://www.segye.com/newsView/20261203517140?OutUrl=naver"
+      },
+      {
+       "title": "내년 정부 R&D 예산 39조 4천억… AI 분야에 4조 투입",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612031812527199"
+      },
+      {
+       "title": "내년 과기정통부 예산 29.7조…'AI 대전환' 확대",
+       "source": "SBS",
+       "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876743&plink=ORI&cooper=NAVER"
+      },
+      {
+       "title": "피지컬AI·반도체·AIDC '3대 메가' 본격 추진…미래기술 투자 확대",
+       "source": "정책브리핑",
+       "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148977134&call_from=naver_news"
+      },
+      {
+       "title": "AI 대전환에 9조, 첨단기술 확보에 12조… R&D 예산 11% 증가",
+       "source": "한국일보",
+       "link": "https://www.hankookilbo.com/news/article/A2026120315540004179?did=NA"
+      },
+      {
+       "title": "과기정통부 내년 예산 29.7조원 확정…AI에 9.4조원 투입",
+       "source": "IT조선",
+       "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002539"
+      },
+      {
+       "title": "내년 AI·미래기술에 29.7조 쓴다…정부 R&D 예산도 39.4조",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/04/2026120314134735588"
+      },
+      {
+       "title": "과기정통부 예산 29.7조…R&D는 2년 새 10조 늘려",
+       "source": "중앙일보",
+       "link": "https://www.joongang.co.kr/article/25484272"
+      },
+      {
+       "title": "과기정통부 내년 예산 29.7조 확정...AI에 9.4조 투입",
+       "source": "지디넷코리아",
+       "link": "https://zdnet.co.kr/view/?no=20261203102734"
+      },
+      {
+       "title": "내년 과기정통부 예산 29.7조 '역대 최대'…AI 대전환에 9.4조 투입",
+       "source": "EBN",
+       "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733830"
+      },
+      {
+       "title": "과기정통부 내년 예산 29.7조원 확정…AI 대전환에 9.4조원 투입",
+       "source": "디지털데일리",
+       "link": "https://www.ddaily.co.kr/page/view/2026120310554272584"
+      },
+      {
+       "title": "AI 투자 힘준 과기부, 내년 예산 30조 역대 최대…정부 R&D 예산도 40조",
+       "source": "조선일보",
+       "link": "https://www.chosun.com/economy/science/2026/12/03/4FNOKX4IMJFMFH7SQQGGHMK6IQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
+      },
+      {
+       "title": "과기정통부 2027년 예산 29.7조…정부 R&D 39.4조",
+       "source": "세계일보",
+       "link": "https://www.segye.com/newsView/20261203507589?OutUrl=naver"
+      },
+      {
+       "title": "과기정통부 내년 예산 29.7조원… AI·첨단기술 투자 확대",
+       "source": "조선비즈",
+       "link": "https://biz.chosun.com/science-chosun/science/2026/12/03/LKIZI7MRB5C33OTOCO5BCCHDFQ/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+      },
+      {
+       "title": "내년 과기정통부 예산 29.7조 확정…'AI 대전환' 확대 초점",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261203060800017?input=1195m"
+      },
+      {
+       "title": "과기정통부, 내년 예산 30조 육박…'AI 대전환'에 32% 투입",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261203_0003893779"
+      },
+      {
+       "title": "내년 과기부 예산 29.7조…AI·첨단기술 확보 계획대로 간다",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/03/2026120310225949758"
+      },
+      {
+       "title": "[2027 예산] 과기정통부 29.7조 확정…추경 대비 24.8%↑, AI·첨단기술에...",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261203000419"
+      },
+      {
+       "title": "과기정통부 내년 예산 29.7조 ‘역대 최대’…AI에 9.4조 투입",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20122163?ref=naver"
+      },
+      {
+       "title": "과기정통부 내년 예산 29.7조 '역대 최대'…AI 대전환에 9.4조",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/it-science/cc-newmedia/6374509"
+      },
+      {
+       "title": "과기정통부, 내년 예산 29.7兆…AI·첨단기술에 21.8兆 투입",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10957734?ref=naver"
+      },
+      {
+       "title": "과기정통부 예산 29조7290억원 확정…\"글로벌 최상위급 AI모델 개발 착수...",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026120310140098922"
+      },
+      {
+       "title": "과기정통부 내년 예산 29조7290억원 확정…AI에 9조4000억원[2027 예산]",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2656295"
+      },
+      {
+       "title": "과기정통부 2027년 예산 29.2조 확정…AI 대전환에 9.4조 투입",
+       "source": "뉴스웍스",
+       "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905411"
+      },
+      {
+       "title": "과기정통부, 내년 예산 29.7조 확정…“AX·첨단기술에 최대 재정 투입”",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261203000099"
+      },
+      {
+       "title": "과기정통부 내년 예산 29.7兆 '역대 최대'…AI·첨단기술 집중 투자",
+       "source": "디지털투데이",
+       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720226"
+      },
+      {
+       "title": "과기정통부, 내년 예산 29.7조 확정⋯AI 대전환에 9.4조 투입",
+       "source": "아이뉴스24",
+       "link": "http://www.inews24.com/view/2033272"
+      },
+      {
+       "title": "내년 과기정통부 예산 29.7조원...AI･첨단과학기술 본격 투자",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612030923359404"
+      }
+     ]
+    },
+    {
+     "title": "내년 연구개발 예산 39조 4천억…올해보다 11% 증가",
+     "desc": "과학기술정보통신부는 내년도 연구개발 예산 및 기금운용 계획안이 국회 본회의에서 의결됐다고 밝혔습니다. 이에 따라 인공지능과 로봇 등 10대 넥스트 국가전략기술에 13조 7천억 원 등이 투입되고, 지역과...",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8729707&ref=A",
+     "naver_link": "https://n.news.naver.com/mnews/article/056/0012306645?sid=101",
+     "source": "KBS",
+     "pub": "2026-12-03T21:57+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부는 2027년도 정부 R&D 예산 39조4000억원이 국회 본회의에서 의결됐다고 밝혔다. AI와 10대 국가전략기술에 대규모 투입된다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "내년 국가 R&D 39.4조·과기정통부 29.7조 확정···역대 최대",
+       "source": "대덕넷",
+       "link": "http://www.hellodd.com/news/articleView.html?idxno=114115"
+      },
+      {
+       "title": "내년 정부 R&D 예산 39.4조…올해보다 11%↑",
+       "source": "부산일보",
+       "link": "https://www.busan.com/view/busan/view.php?code=2026120312311474520"
+      },
+      {
+       "title": "내년 정부 R&D 예산 39.4조원…2년 새 10조 급증",
+       "source": "대한경제",
+       "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612031340515430854"
+      },
+      {
+       "title": "내년 정부 ‘R&D 예산’ 39조 4천억 원 확정…올해보다 11% 증가",
+       "source": "KBS",
+       "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8729244&ref=A"
+      },
+      {
+       "title": "내년 정부 R&D 예산 ‘역대 최대’ 39.4조원…AI에 4조원 집중 투입",
+       "source": "경향신문",
+       "link": "https://www.khan.co.kr/article/202612031129011"
+      },
+      {
+       "title": "내년 정부 R&D 예산 39.4조 확정…AI에 4조 투자한다",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/it-science/general-science/6374544"
+      },
+      {
+       "title": "2027년 정부 R&D 39.4조원 확정…AI 4조원·기초연구 3.6조원",
+       "source": "동아사이언스",
+       "link": "https://www.dongascience.com/news/view/81219"
+      },
+      {
+       "title": "내년 정부 R&D 39.4조원 확정…기초연구에 3.6조원",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026120310055943531"
+      },
+      {
+       "title": "내년 정부 R&D 예산 39.4조원...AX 미래성장 투자 확대",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612030936031386"
+      },
+      {
+       "title": "내년 R&D 예산 39.4兆 ‘역대 최대’…AI·양자·핵융합 미래기술 승부수",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10957680?ref=naver"
+      },
+      {
+       "title": "내년 정부 R&D 예산 39.4조 확정…2년새 10조 늘어",
+       "source": "디지털투데이",
+       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720241"
+      },
+      {
+       "title": "내년 정부 R&D예산 39조4000억원 확정…AI에 4조원 투입[2027 예산]",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2656254"
+      }
+     ]
+    },
+    {
+     "title": "SKT·카카오·KT ‘모두의 AI’ 15일 출시…코레일 대화형 예매 도입 추...",
+     "desc": "과학기술정보통신부는 SKT·카카오·KT 3개 컨소시엄이 개발한 대국민 AI 서비스를 ‘모두의 AI’라는 공동 브랜드로 선보인다고 2일 밝혔다. 모두의 AI는 국민 누구나 비용 부담 없이 국산 AI를 활용하도록 지원한다는...",
+     "link": "https://it.donga.com/110066/",
+     "naver_link": "https://it.donga.com/110066/",
+     "source": "동아일보",
+     "pub": "2026-12-03T18:02+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부는 SKT·카카오·KT 3개 컨소시엄이 개발한 대국민 AI 서비스 ‘모두의 AI’를 15일 출시한다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "[미디어 핫 토픽] AI 비서, 어디까지 맡길까",
+       "source": "영남일보",
+       "link": "https://www.yeongnam.com/web/view.php?key=20261203027134487"
+      },
+      {
+       "title": "제미나이 제친 AI 비서 ‘피클’ 질주… 플랫폼은 ‘빗장’ 확산",
+       "source": "국민일보",
+       "link": "https://www.kmib.co.kr/article/20261203501930"
+      },
+      {
+       "title": "AI 비서 ‘피클’, 제미나이 제치고 질주… 네이버·쿠팡·통신사는 ‘접...",
+       "source": "국민일보",
+       "link": "https://www.kmib.co.kr/article/20261203501427"
+      },
+      {
+       "title": "출시 앞둔 '모두의 AI'…서비스 경쟁력은 넘어야 할 과제",
+       "source": "아시아투데이",
+       "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261203010001515"
+      },
+      {
+       "title": "AI 에이전트 시대 본격화…'데이터 접근권' 쟁점 부상",
+       "source": "뉴스토마토",
+       "link": "http://www.newstomato.com/ReadNews.aspx?no=1322971&inflow=N"
+      },
+      {
+       "title": "코레일 ‘모두의 AI’에서 승차권 예매",
+       "source": "내일신문",
+       "link": "https://www.naeil.com/news/read/611044?ref=naver"
+      },
+      {
+       "title": "코레일, AI에 말하면 열차 예매까지…15일 서비스 출시",
+       "source": "프레시안",
+       "link": "https://www.pressian.com/pages/articles/2026120309162058096?utm_source=naver&utm_medium=search"
+      },
+      {
+       "title": "전 국민 AI 비서 시대 열린다…'모두의 AI' 15일 첫선",
+       "source": "메트로신문",
+       "link": "http://www.metroseoul.co.kr/article/20261203500241"
+      },
+      {
+       "title": "코레일, AI와 대화하며 기차표 예매…행동형 AI 시대 열린다",
+       "source": "e사이언스",
+       "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141399"
+      },
+      {
+       "title": "\"12시 서울→부산 표 끊어줘\"…'모두의 AI'에서 대화로 예매한다",
+       "source": "SBS",
+       "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008875476&plink=ORI&cooper=NAVER"
+      }
+     ]
+    },
+    {
+     "title": "중기부 내년 예산 18조3000억원… 국가프로젝트 中企 참여 강화",
+     "desc": "중소벤처기업부의 내년도 예산은 18조2869억원이다. 올해 본예산(16조5233억원)보다 1조7636억원 증가했다.... 한국과학기술원(KAIST) 등 4대 과학기술원과 협력해 제조 AI 전문인력을 양성하고 중소 제조기업에 연결하는...",
+     "link": "https://www.dt.co.kr/article/12098796?ref=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/029/0003062685?sid=105",
+     "source": "디지털타임스",
+     "pub": "2026-12-03T16:09+09:00",
+     "keyword": "중소벤처기업부+과학",
+     "section": "정부정책동향",
+     "sub": "중소벤처기업부",
+     "alt_sections": {
+      "유관기관동향": "4대 과학기술원"
+     },
+     "summary": "중소벤처기업부 내년 예산이 18조2869억원으로 확정됐고, 4대 과학기술원과 협력한 제조AI 전문인력 양성 등이 포함됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "중기부 \"3대 메가프로젝트 소외 해결\"...내년 예산 18.3조 국회 통과",
+       "source": "지디넷코리아",
+       "link": "https://zdnet.co.kr/view/?no=20261203162038"
+      },
+      {
+       "title": "내년 중기부 예산 18.3조원 확정... 메가프로젝트 중기 참여, 소상공인 ...",
+       "source": "아주경제",
+       "link": "https://www.ajunews.com/view/20261203141110678"
+      },
+      {
+       "title": "중기부, 내년 예산18조3천억원…메가프로젝트·K자형 양극화 해소 '방점...",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/economy/2026/12/03/2026120309272177585"
+      }
+     ]
+    },
+    {
+     "title": "과학정책, 과학적으로 짠다…정부, '메타사이언스' 기획위 착수",
+     "desc": "과학기술정보통신부는 3일 오후 국가과학자문회의 회의실에서 '메타사이언스 기획위원회' 착수회의를 개최했다고 밝혔다. 최근 과학연구에 AI가 빠르게 적용되면서 연구 문제 설정과 해결 속도, 연구 방식 등도 모두...",
+     "link": "https://www.newsis.com/view/NISX20261203_0003894074",
+     "naver_link": "https://n.news.naver.com/mnews/article/003/0014361715?sid=103",
+     "source": "뉴시스",
+     "pub": "2026-12-03T14:00+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부는 AI 시대 과학기술 정책을 데이터 기반으로 설계하기 위한 메타사이언스 기획위원회 착수회의를 열었다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "과학 정책도 AI·데이터 활용…과기정통부, 메타사이언스 기획위원회 착...",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/03/2026120315092211588"
+      },
+      {
+       "title": "과학기술 정책도 '과학적'으로…메타사이언스 기획위원회 착수",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261203129400017?input=1195m"
+      },
+      {
+       "title": "“AI시대, 과학기술정책도 과학적으로 수립”…과기정통부, 메타사이언...",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261203000204"
+      },
+      {
+       "title": "정부, AI로 과학기술 정책 설계…‘메타사이언스 기획위’ 출범",
+       "source": "디지털데일리",
+       "link": "https://www.ddaily.co.kr/page/view/2026120310423188936"
+      },
+      {
+       "title": "과기정통부, AI 기반 과학기술 정책 수립 추진",
+       "source": "디지털투데이",
+       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720218"
+      },
+      {
+       "title": "AI 시대 과학기술 정책, 과학적으로 설계한다",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/it-science/general-science/6374906"
+      }
+     ]
+    },
+    {
+     "title": "성평등부 내년 예산 2조1648억원... 스토킹·교제폭력 대응 강화",
+     "desc": "성평등가족부는 올해보다 7.8% 늘어난 2조1648억원을 내년도 예산으로 확정했다고 3일 밝혔다. 이번 예산은 국회 예산 심의과정에서 정부안(2조1191억원)보다 457억원이 증액됐다. 우선 스토킹·교제폭력 등 관계성 범죄...",
+     "link": "https://biz.chosun.com/topics/topics_social/2026/12/03/5QDKVFMRMVEQ7HAKBI2KUKZWZQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "naver_link": "https://n.news.naver.com/mnews/article/366/0001209154?sid=102",
+     "source": "조선비즈",
+     "pub": "2026-12-03T13:33+09:00",
+     "keyword": "성평등가족부",
+     "section": "정부정책동향",
+     "sub": "성평등가족부·여성가족부",
+     "alt_sections": {},
+     "summary": "성평등가족부 내년도 예산이 2조1648억원으로 확정됐다. 전년보다 7.8% 늘었으며 스토킹·교제폭력 피해자 보호 등에 증액됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "‘AI 부정행위 방지’ 예산 213억 추가… 스토킹 피해 상담 등 118억 신규...",
+       "source": "세계일보",
+       "link": "https://www.segye.com/newsView/20261203517137?OutUrl=naver"
+      },
+      {
+       "title": "성평등부 내년 예산 2.1조 원 확정‥공공생리대 확대·스토킹 피해 지원",
+       "source": "MBC",
+       "link": "https://imnews.imbc.com/news/2026/society/article/6870741_36918.html"
+      },
+      {
+       "title": "성평등부 내년 예산 2조1648억원 ‘역대 최대’…관계성 범죄 피해자 보...",
+       "source": "경향신문",
+       "link": "https://www.khan.co.kr/article/202612031628001"
+      },
+      {
+       "title": "성평등부 내년 예산 2조 1천648억 원…관계성 범죄 대응 등 강화",
+       "source": "SBS",
+       "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876490&plink=ORI&cooper=NAVER"
+      },
+      {
+       "title": "연일 터지는 스토킹범죄…관계성 범죄 피해자 보호에 118억 쓴다 [세상&...",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10958182?ref=naver"
+      },
+      {
+       "title": "성평등부 내년 예산 2.1조…교제폭력·스토킹 피해자 보호 '역점'(종합)",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261203_0003894247"
+      },
+      {
+       "title": "스토킹·교제폭력 피해자 보호 예산 늘어",
+       "source": "내일신문",
+       "link": "https://www.naeil.com/news/read/611052?ref=naver"
+      },
+      {
+       "title": "성평등가족부 내년 예산 2조1648억 확정…‘관계성 범죄’ 대응 강화",
+       "source": "여성신문",
+       "link": "https://www.womennews.co.kr/news/articleView.html?idxno=285233"
+      },
+      {
+       "title": "성평등가족부 내년 예산 2조 1648억…올해보다 7.8% ↑(종합)",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/society/women-family/6374717"
+      },
+      {
+       "title": "성평등가족부, 관계성 범죄 대응 예산 118억 원 신규 편성",
+       "source": "부산일보",
+       "link": "https://www.busan.com/view/busan/view.php?code=2026120308130182904"
+      },
+      {
+       "title": "성평등부 내년 예산 2조1648억…관계성 범죄 예산 118억 새로 편성",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/society/women/1290313.html"
+      },
+      {
+       "title": "성평등부 내년 예산 2조 1,648억 원…올해보다 7.8%↑",
+       "source": "KBS",
+       "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8729093&ref=A"
+      },
+      {
+       "title": "성평등부 내년 예산 2.1조 확정…스토킹·교제폭력 피해자 보호 강화",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20122155?ref=naver"
+      },
+      {
+       "title": "[2027 예산] 성평등부, 내년 예산 2.1조…관계성범죄 대응 강화",
+       "source": "아주경제",
+       "link": "https://www.ajunews.com/view/20261203085224327"
+      },
+      {
+       "title": "성평등가족부 내년 예산 2조1648억 확정..스토킹·교제폭력 보호 강화",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612030919554798"
+      },
+      {
+       "title": "성평등부 예산 2조 1648억원 확정…관계성 범죄·돌봄 대응 힘쓴다",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=01968006645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "성평등부 예산 2.1조 '역대 최대'…교제폭력·스토킹 피해 보호 '역점'",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261203_0003893503"
+      },
+      {
+       "title": "성평등부 내년 예산 2조1648억 확정⋯스토킹·교제폭력 대응 강화[2027 예...",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2656165"
+      },
+      {
+       "title": "성평등부 예산 '역대 최대' 2조 1648억…스토킹 피해자 보호 강화",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/society/women-family/6374285"
+      }
+     ]
+    }
+   ],
+   "note": null,
+   "candidates": 578
+  },
+  "유관기관동향": {
+   "items": [
+    {
+     "title": "대한여성과학기술인회, 4일 대전 한국천문연구원서 제34회 정기총회 및...",
+     "desc": "초청강연에서는 전 한국화학연구원 명예연구원이자 KWSE 제5대 회장을 지낸 정명희 박사가 ‘코기토 에르고 숨(Cogito, ergo sum)’을 주제로 후배 여성과학기술인에게 전하는 경험과 조언을 나눌 예정이다....",
+     "link": "https://www.hankyung.com/article/202612038098h",
+     "naver_link": "https://n.news.naver.com/mnews/article/015/0005361652?sid=102",
+     "source": "한국경제",
+     "pub": "2026-12-03T17:21+09:00",
+     "keyword": "한국화학연구원",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "대한여성과학기술인회가 4일 한국천문연구원에서 제34회 정기총회를 열고 초청강연을 진행했다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "KAIST, 범죄동원 SNS 계정 잡는 AI모델 개발",
+     "desc": "3일 KAIST에 따르면 박찬영 산업및시스템공학과 교수 연구팀은 정상적인 데이터에 가려진 새로운 위험 신호를 포착해내는 AI 모델 ‘체이스(CHASE)’를 개발했다. 기존 AI는 대상을 분석할 때 기존의 데이터에 의존하는...",
+     "link": "https://www.donga.com/news/People/article/all/20261204/135140770/2",
+     "naver_link": "https://n.news.naver.com/mnews/article/020/0003767379?sid=102",
+     "source": "동아일보",
+     "pub": "2026-12-04T04:35+09:00",
+     "keyword": "KAIST",
+     "section": "유관기관동향",
+     "sub": "4대 과학기술원",
+     "alt_sections": {},
+     "summary": "KAIST 박찬영 교수팀이 과거 정상 기록에 가려진 새로운 위험 신호를 찾아내는 AI 모델 '체이스'를 개발했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "“어제 정상이었는데 오늘 보니 사기 계정”…변화 잡아낼 AI 기술 개발",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20122574?ref=naver"
+      },
+      {
+       "title": "사용하는 계정이 돌변해 사기 쳐도 AI가 바로 잡는다… KAIST, 변화 감지...",
+       "source": "뉴데일리",
+       "link": "https://cc.newdaily.co.kr/site/data/html/2026/12/03/2026120350417.html"
+      },
+      {
+       "title": "KAIST, 범죄 악용된 SNS 계정 초기에 잡는 AI모델 ‘체이스’ 개발",
+       "source": "동아일보",
+       "link": "https://www.donga.com/news/Economy/article/all/20261203/135137952/1"
+      },
+      {
+       "title": "과거 정상 거래에 가려진 현재 위험…KAIST, 변화 감지 AI 개발",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261203_0003894766"
+      },
+      {
+       "title": "카이스트 박찬영 교수팀, 임베딩 관성 문제 개선해 상태 전환 대상 탐지...",
+       "source": "한국강사신문",
+       "link": "https://www.lecturernews.com/news/articleView.html?idxno=214890"
+      },
+      {
+       "title": "사기계정·허위정보 유포 ‘꼼짝마’… AI, 새 위험 탐지 성능 3배 높여",
+       "source": "디지털타임스",
+       "link": "https://www.dt.co.kr/article/12098763?ref=naver"
+      },
+      {
+       "title": "멀쩡하던 계정이 수상해졌다…KAIST, 변화 감지 AI 개발",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1723146/?sc=Naver"
+      },
+      {
+       "title": "KAIST, 범죄 악용된 계정 변화 바로 알아채는 AI모델 개발",
+       "source": "지디넷코리아",
+       "link": "https://zdnet.co.kr/view/?no=20261203140637"
+      },
+      {
+       "title": "KAIST, 과거 정상 기록에 가려진 '새로운 위험' 포착하는 AI 개발",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261203000272"
+      },
+      {
+       "title": "KAIST, 상태변화 포착 AI 개발…탐지 성능 202%↑",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261203000666"
+      },
+      {
+       "title": "교묘히 바뀐 사기 계정도 탐지…KAIST, '추적 AI' 개발",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261203060300063?input=1195m"
+      },
+      {
+       "title": "상태 전환도 포착···새로운 위험 알아채는 AI 개발",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=02076246645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "KAIST \"어제는 정상 계정, 오늘은 사기\"…새로운 위험 알아채는 AI 개발",
+       "source": "한국대학신문",
+       "link": "https://news.unn.net/news/articleView.html?idxno=601906"
+      },
+      {
+       "title": "KAIST, 과거 기록에 가려진 위험요소까지 잡는 AI 모델 개발",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/local/daejeon-chungnam/6374292"
+      }
+     ]
+    },
+    {
+     "title": "STEPI, 10일 기술규제 대응 의제 찾는 '2026 글로벌 기술규제 정책연구 ...",
+     "desc": "과학기술정책연구원(STEPI)은 오는 10일 오후 1시 30분 서울 양재 엘타워에서 '2026 글로벌 기술규제 정책연구 컨퍼런스'를 개최한다. '글로벌 기술규제 의제의 탐색'이 주제다. 글로벌 기술규제의 작동 방식과 국내기업의...",
+     "link": "https://www.etnews.com/20261203000497",
+     "naver_link": "https://n.news.naver.com/mnews/article/030/0003493139?sid=105",
+     "source": "전자신문",
+     "pub": "2026-12-03T19:55+09:00",
+     "keyword": "STEPI",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "STEPI가 10일 서울 양재 엘타워에서 '2026 글로벌 기술규제 정책연구 컨퍼런스'를 개최한다고 알렸다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "[과학스냅] STEPI, 글로벌 기술 규제 대응책 모색 콘퍼런스",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261203161200017?input=1195m"
+      }
+     ]
+    },
+    {
+     "title": "NST, 'AI 시대 과학 소통포럼' 개최… 출연연 맞춤형 홍보·미디어 역량...",
+     "desc": "'AI 시대, 질문하는 홍보'를 주제로 열린 행사에는 NST 소관 정부출연연구기관(출연연) 홍보 부서장과 실무자, 연구자 등 80여 명이 참석했다. 행사는 참석 대상에 맞춰 △출연연 홍보 담당자 대상 기조강연·좌담회...",
+     "link": "https://cc.newdaily.co.kr/site/data/html/2026/12/03/2026120350420.html",
+     "naver_link": "https://cc.newdaily.co.kr/site/data/html/2026/12/03/2026120350420.html",
+     "source": "뉴데일리",
+     "pub": "2026-12-03T19:48+09:00",
+     "keyword": "출연연",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "NST가 출연연 홍보 부서장과 실무자 80여 명이 참석한 'AI 시대 과학 소통포럼'을 열었다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "NST, ‘2026 NST 과학기술 소통포럼’ 열어",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20122214?ref=naver"
+      },
+      {
+       "title": "‘AI 시대, 신뢰와 소통’…NST 과학기술 소통포럼 대전서 개최",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/local/daejeon-chungnam/6374569"
+      }
+     ]
+    },
+    {
+     "title": "생명연, 미생물 세포공장서 '비사볼올' 만들어 독일에 이전",
+     "desc": "한국생명공학연구원(KRIBB)은 이대희 합성생물학연구센터장과 이승구 국가바이오파운드리사업단장 연구팀이 개발한 '비사볼올'을 독일 바이오 소재 기업 ‘인셈프라’에 이전했다고 3일 밝혔다. ‘비사볼올'은 캐모마일...",
+     "link": "https://zdnet.co.kr/view/?no=20261203175220",
+     "naver_link": "https://n.news.naver.com/mnews/article/092/0002448184?sid=105",
+     "source": "지디넷코리아",
+     "pub": "2026-12-03T17:53+09:00",
+     "keyword": "한국생명공학연구원",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "한국생명공학연구원이 비사볼올 생산 미생물 기술을 독일 바이오 소재 기업 인셈프라에 이전했다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "생명연, 미생물로 화장품 원료 만들어 독일 이전",
+       "source": "금강일보",
+       "link": "https://www.ggilbo.com/news/articleView.html?idxno=1197429"
+      },
+      {
+       "title": "“나무 대신 미생물 활용”…화장품 원료 물질, 獨 기술 이전",
+       "source": "디지털타임스",
+       "link": "https://www.dt.co.kr/article/12098827?ref=naver"
+      },
+      {
+       "title": "생명연, 친환경 화장품 원료 생산기술 독일 기업에 이전",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261203_0003894869"
+      },
+      {
+       "title": "생명연, 나무 대신 대장균서 피부진정 '비사볼올' 만든다…獨 기업 이전",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/future/2026/12/03/2026120307362593104"
+      },
+      {
+       "title": "“나무 대신 대장균으로” 화장품 원료 생산…‘K-합성생물학’ 독일 수...",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10958156?ref=naver"
+      },
+      {
+       "title": "생명연, 친환경 화장품 원료 생산 '합성생물학 기술' 독일 이전",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261203000181"
+      },
+      {
+       "title": "나무에서 얻던 화장품 원료, 대장균이 만든다[과학을읽다]",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026120310345600238"
+      }
+     ]
+    },
+    {
+     "title": "K-방산 수출 영토 넓혀라…방사청과 '수출 전문가' 키우는 KAIST",
+     "desc": "한국과학기술원(KAIST) 을지 연구소가 주최한 방산 수출 전문가 과정(DEDP·Defense Export Development Program) 6기가 지난달 26일 수료식을 끝으로 7주간의 교육 일정을 마무리했다. 지난 10월 15일부터 11월 26일까지 KAIST 서울 도곡...",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612030154&t=NN",
+     "naver_link": "https://n.news.naver.com/mnews/article/215/0001274921?sid=101",
+     "source": "한국경제TV",
+     "pub": "2026-12-03T17:26+09:00",
+     "keyword": "KAIST",
+     "section": "유관기관동향",
+     "sub": "4대 과학기술원",
+     "alt_sections": {},
+     "summary": "KAIST 을지 연구소가 주최한 방산 수출 전문가 과정 6기가 수료식을 가졌다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "식물의 '위험 신호' 감지 원리 최초 규명...IBS, 경희대와 공동 연구",
+     "desc": "기초과학연구원(IBS·원장 장석복)은 유전체 교정 연구단과 경희대 공동연구팀이 식물이 외부 위협에 대응해 스스로 만드는 면역 신호를 세포 표면에서 감지하는 원리를 분자 수준에서 규명했다고 3일 밝혔다. 'CTNIP4...",
+     "link": "https://www.etnews.com/20261203000300",
+     "naver_link": "https://n.news.naver.com/mnews/article/030/0003492927?sid=105",
+     "source": "전자신문",
+     "pub": "2026-12-03T14:17+09:00",
+     "keyword": "IBS",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "IBS가 경희대 공동연구팀과 식물이 면역 신호를 세포 표면에서 감지하는 원리를 분자 수준에서 규명했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "식물이 면역 신호 감지하는 원리 분자 수준에서 규명",
+       "source": "동아사이언스",
+       "link": "https://www.dongascience.com/news/view/81238"
+      },
+      {
+       "title": "“식물은 어떻게 위험 알아챌까”…韓 연구진, 면역 신호 감지 비밀 풀...",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10958362?ref=naver"
+      },
+      {
+       "title": "IBS, 식물 면역신호 인식원리 규명…\"당사슬이 돕는다\"",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261203_0003894655"
+      },
+      {
+       "title": "IBS-경희대, 식물 위험 감지 과정 규명…펩타이드+수용체 반응",
+       "source": "지디넷코리아",
+       "link": "https://zdnet.co.kr/view/?no=20261203114329"
+      },
+      {
+       "title": "IBS, 식물 면역수용체 결합구조 규명…당사슬 역할도 첫 확인",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261203000667"
+      },
+      {
+       "title": "식물은 위험 신호를 어떻게 읽나…수용체의 '당사슬'이 먼저 붙잡는다[...",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026120310592064499"
+      },
+      {
+       "title": "식물은 어떻게 위험을 알아차릴까…IBS·경희대, 면역 신호 감지 원리 규...",
+       "source": "e사이언스",
+       "link": "https://www.e-science.co.kr/news/articleView.html?idxno=141412"
+      }
+     ]
+    },
+    {
+     "title": "창업기업 손잡고 ODA까지…우주항공청 '자생적 우주 생태계' 시동",
+     "desc": "한국항공우주연구원이 주관하고 지오스토리 등이 참여하는 이 사업은 타지키스탄의 '국가발전전략 2030' 이행에 필요한 공간정보 데이터를 위성영상과 드론영상을 교차 활용해 구축하는 것이 목표다. 총사업비는 4억원...",
+     "link": "https://www.ddaily.co.kr/page/view/2026120310241307597",
+     "naver_link": "https://n.news.naver.com/mnews/article/138/0002250853?sid=105",
+     "source": "디지털데일리",
+     "pub": "2026-12-03T14:00+09:00",
+     "keyword": "한국항공우주연구원",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "항우연이 주관하는 우주 기업 네트워킹 데이로 타지키스탄 공간정보 데이터 구축 사업을 소개했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "우주청, 제주서 우주 기업 '네트워킹 데이'…\"자생적 생태계 키운다\"",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/future/2026/12/03/2026120315043313858"
+      }
+     ]
+    },
+    {
+     "title": "와인 속 '탄닌'으로 수소연료전지 귀금속 촉매 성능·수명 늘렸다",
+     "desc": "한국과학기술연구원(KIST)은 유성종 수소연료전지연구단 책임연구원 연구팀이 식물에 널리 존재하는 천연 유래 물질 '탄닌산'을 활용해 기존 상용 백금촉매의 성능과 내구성을 동시에 높이는 기술을 개발했다고 3일...",
+     "link": "https://www.dongascience.com/news/view/81224",
+     "naver_link": "https://n.news.naver.com/mnews/article/584/0000040436?sid=105",
+     "source": "동아사이언스",
+     "pub": "2026-12-03T12:01+09:00",
+     "keyword": "KIST",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "KIST 유성종 연구팀이 탄닌산으로 백금촉매의 성능과 내구성을 높인 수소연료전지 기술을 개발했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "“와인 속 탄닌의 놀라운 변신”…수소연료전지 촉매 수명 11.6배 늘렸다",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10958097?ref=naver"
+      },
+      {
+       "title": "KIST, 수소연료전지 촉매 내구성 11.6배 높여",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1722448/?sc=Naver"
+      },
+      {
+       "title": "와인 속 탄닌으로 백금촉매 보호…수소차 연료전지 내구성 11.6배[과학을...",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026120309374777876"
+      },
+      {
+       "title": "식물 속 천연 물질로 수소전지 수명 11배 늘렸다",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261203045500017?input=1195m"
+      },
+      {
+       "title": "[사이언스 리포트] POSTECH '개교 40년'·KIST '탄닌산으로 백금촉매 강화...",
+       "source": "뉴스웍스",
+       "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905427"
+      }
+     ]
+    },
+    {
+     "title": "비타민 C 녹인 물에 햇빛 비춰 수소 만든다",
+     "desc": "울산과학기술원(UNIST)은 조한희 신소재공학과 교수팀이 차효정 경북대 교수팀, 케빈 시불라 스위스 로잔연방공과대 교수팀과 함께 새로운 광산화극을 만들고 비타민 C 산화와 수소 생산을 동시에 수행하는 ‘유기...",
+     "link": "https://www.dongascience.com/news/view/81225",
+     "naver_link": "https://n.news.naver.com/mnews/article/584/0000040430?sid=105",
+     "source": "동아사이언스",
+     "pub": "2026-12-03T11:11+09:00",
+     "keyword": "UNIST",
+     "section": "유관기관동향",
+     "sub": "4대 과학기술원",
+     "alt_sections": {},
+     "summary": "UNIST 조한희 교수팀이 햇빛과 비타민 C로 외부 전압 없이 수소를 만드는 기술을 개발했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "비타민 C가 수소로···햇빛만으로 수소 만드는 기술 개발",
+       "source": "대덕넷",
+       "link": "http://www.hellodd.com/news/articleView.html?idxno=114108"
+      },
+      {
+       "title": "외부전압없이 햇빛·비타민C로 수소 생산…UNIST·경북대, 태양광기술 개...",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261203_0003893618"
+      }
+     ]
+    }
+   ],
+   "note": null,
+   "candidates": 194
+  },
+  "여성과학기술인": {
+   "items": [
+    {
+     "title": "백소회 회원 정희선 성균관대 과학수사학과 석좌교수 제24회 한국여성지...",
+     "desc": "정희선 교수는 1978년 국립과학수사연구소 입소 후 30년 뒤 연구소의 첫 여성 소장이 됐다.법과학 연구를 공공의 안전과 연결하고 후배 여성 과학자들의 길을 넓힌 점을 높이 평가받았다. 정 교수는 대한민국 과학수사...",
+     "link": "https://www.joongdo.co.kr/web/view.php?key=20261129010009818",
+     "naver_link": "https://www.joongdo.co.kr/web/view.php?key=20261129010009818",
+     "source": "중도일보",
+     "pub": "2026-12-03T10:28+09:00",
+     "keyword": "여성 과학자",
+     "section": "여성과학기술인",
+     "sub": "여성 과학자·연구자",
+     "alt_sections": {},
+     "summary": "정희선 성균관대 석좌교수가 1978년 국립과학수사연구소 입소 후 30년 뒤 연구소 첫 여성 소장이 됐으며, 법과학 연구와 후배 여성 과학자 길 확대의 공로로 한국여성지 관련 상을 받았다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 18
+  },
+  "참고보도": {
+   "items": [
+    {
+     "title": "이 대통령, 2차 공공기관 집중 배치 강조에 나주 빛가람혁신도시 기대감...",
+     "desc": "공공기관 통폐합·지방이전 연계…집적 효과로 전남광주 동반성장 모색 이재명 대통령이 2차 공공기관 지방이전과 관련해 지역별 나눠 갖기식 배치가 아닌 집중 배치를 강조하면서 빛가람혁신도시가 위치한 나주시가...",
+     "link": "https://www.pressian.com/pages/articles/2026120219432796935?utm_source=naver&utm_medium=search",
+     "naver_link": "https://n.news.naver.com/mnews/article/002/0002468895?sid=102",
+     "source": "프레시안",
+     "pub": "2026-12-04T05:31+09:00",
+     "keyword": "공공기관+통폐합",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "이재명 대통령이 2차 공공기관 지방이전에서 지역별 나눠 갖기식이 아닌 집중 배치를 강조했다고 전했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "정부 지분 없는 금감원처럼…“공공기관 아닌 농협중앙회, 지방 이전 위...",
+       "source": "농민신문",
+       "link": "https://www.nongmin.com/article/20261202500639"
+      }
+     ]
+    },
+    {
+     "title": "국정원, N2SF 확산 속도 낸다…등급분류 참조 가이드 내년 1월 배포 추진",
+     "desc": "올해 5월에는 국가 사이버보안 기본지침에서 기존 망분리 의무 조항을 삭제하고 N2SF 관련 규정을 신설하는 등 제도적 기반을 마련했다. N2SF는 국가·공공기관의 업무정보를 중요도에 따라 기밀(C)·민감(S)·공개(O) 등 세...",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002567",
+     "naver_link": "https://it.chosun.com/news/articleView.html?idxno=3000000002567",
+     "source": "IT조선",
+     "pub": "2026-12-03T17:34+09:00",
+     "keyword": "공공기관+지침",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "국정원이 N2SF 확산을 위해 등급분류 참조 가이드를 내년 1월 배포하는 방안을 추진한다고 보도했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "[단독] 상위15개대 3년간 중도탈락 3만3244명(3.32%).. '3년 누적' 외대 ...",
+     "desc": "중대의 이탈은 이공계에 몰렸다. 화학공학과 13.82%(34명/246명), 건축학부 10.66%(52명/488명)... 26%(6416명/19만6973명) 순으로 이공계가 상위권을 차지했다. 상위대 이공계열일수록 의약계열을 향한 반수 수요가...",
+     "link": "https://www.veritas-a.com/news/articleView.html?idxno=640918",
+     "naver_link": "https://www.veritas-a.com/news/articleView.html?idxno=640918",
+     "source": "베리타스알파",
+     "pub": "2026-12-03T17:24+09:00",
+     "keyword": "이공계",
+     "section": "참고보도",
+     "sub": "인재·채용",
+     "alt_sections": {},
+     "summary": "상위 15개 대학의 3년 누적 중도탈락자가 3만3244명(3.32%)으로 집계됐으며, 이탈이 이공계에 집중된 것으로 나타났다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "연공서열의 벽을 깼다…일로 승부한 농식품부 수의사 3인방",
+     "desc": "인사혁신처는 올해 중앙부처 41개 기관을 대상으로 일반정책인재 90명, 첨단과학기술인재 10명 등 총 100명을 선발할 계획을 세웠다. 부처 추천을 시작으로 성과심사와 역량평가, 면접 등 다단계 검증을 거치도록 했다....",
+     "link": "https://www.mt.co.kr/economy/2026/12/03/2026120313411579440",
+     "naver_link": "https://n.news.naver.com/mnews/article/008/0005450450?sid=101",
+     "source": "머니투데이",
+     "pub": "2026-12-03T16:00+09:00",
+     "keyword": "과학기술인재",
+     "section": "참고보도",
+     "sub": "인재·채용",
+     "alt_sections": {},
+     "summary": "인사혁신처가 올해 중앙부처 41개 기관을 대상으로 일반정책인재 90명, 첨단과학기술인재 10명 등 총 100명을 선발할 계획이라고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "대통령이 없애라던 통근버스, 세종은 예산 증액해 5년 만에 부활",
+     "desc": "대통령의 지시 이후 국토교통부는 혁신도시 이전 공공기관의 수도권 전세 통근버스를 정리하라는 지침을 내렸다. 충북 진천·음성, 강원 원주, 경북 김천, 경남 진주, 광주·전남 나주 등 전국 10개 권역 혁신도시로...",
+     "link": "https://realty.chosun.com/site/data/html_dir/2026/12/03/2026120301498.html",
+     "naver_link": "https://realty.chosun.com/site/data/html_dir/2026/12/03/2026120301498.html",
+     "source": "조선일보",
+     "pub": "2026-12-03T11:28+09:00",
+     "keyword": "공공기관+지침",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "대통령 지시 이후 국토교통부가 혁신도시 공공기관의 수도권 통근버스 정리 지침을 내렸으나, 세종은 예산을 증액해 통근버스를 부활시켰다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "AI가 유망 과제 선별하고 연구비 배분까지 관여할 것",
+     "desc": "주어진 질문의 정답을 찾는 능력과 새로운 질문을 통해 과학 지식을 창출하는 능력은 별개의 문제다. 무엇보다 우리가 주목해야 할 부분은 연구의 다양성이 위축되고 연구가 획일화될 가능성이다. 가령 AI가 기존...",
+     "link": "https://www.kyosu.net/news/articleView.html?idxno=212970",
+     "naver_link": "https://www.kyosu.net/news/articleView.html?idxno=212970",
+     "source": "교수신문",
+     "pub": "2026-12-03T08:46+09:00",
+     "keyword": "다양성+과학",
+     "section": "참고보도",
+     "sub": "다양성·포용",
+     "alt_sections": {},
+     "summary": "AI가 유망 과제를 선별하고 연구비 배분에 관여할 경우 연구의 다양성이 위축되고 연구가 획일화될 수 있다는 우려가 제기됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 64
+  },
+  "기고칼럼": {
+   "items": [
+    {
+     "title": "[기고] 1조 달러가 열어 준 기회, 놓쳐선 안 될 시간",
+     "desc": "한국은 오랜 연구개발과 불황기에도 멈추지 않은 투자로 고대역폭메모리(HBM) 등 첨단 제품의 공급 역량을 쌓았다. 반도체는 수출을 이끄는 주력 품목이자 국제 산업협력에서 우리 위상을 높이는 전략자산이다. 이...",
+     "link": "https://www.seoul.co.kr/news/editOpinion/opinion/contribution/2026/12/04/20261204025002?wlog_tag3=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/081/0003705871?sid=110",
+     "source": "서울신문",
+     "pub": "2026-12-04T05:01+09:00",
+     "keyword": "기고+연구개발",
+     "section": "기고칼럼",
+     "sub": "과학기술 칼럼·기고",
+     "alt_sections": {},
+     "summary": "한국이 오랜 연구개발과 불황기 투자로 고대역폭메모리(HBM) 등 첨단 반도체 공급 역량을 쌓았다는 점을 짚으며, 반도체의 국제 산업협력 위상을 다룬 기고다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 5
+  }
+ }
+}
