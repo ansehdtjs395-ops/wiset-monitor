@@ -1,0 +1,945 @@
+{
+ "generated": "2026-12-09T07:30:39.410221+09:00",
+ "start": "2026-12-08T07:30:39+09:00",
+ "end": "2026-12-09T07:30:39.410221+09:00",
+ "window_label": "12/8(화) 07:30 ~ 12/9(수) 07:30",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input": 194716,
+  "output": 29703,
+  "cache_read": 37566,
+  "cache_write": 6261,
+  "calls": 7,
+  "max_prompt": 74291,
+  "cost": 0.035481385000000004,
+  "cost_usd": 0.03548
+ },
+ "sections": {
+  "WISET 직접 언급": {
+   "items": [],
+   "note": null,
+   "candidates": 0
+  },
+  "정부정책동향": {
+   "items": [
+    {
+     "title": "성평등가족부, 가족친화 기업 선정..SK하이닉스·우리홈쇼핑 등 포함",
+     "desc": "성평등가족부는 8일 서울 중구 대한상공회의소에서 '2026년 가족친화인증서 및 정부포상 수여식'을 개최했다고 밝혔다. 이날 가족친화경영 우수기업·기관에...",
+     "link": "http://www.breaknews.com/1257863",
+     "naver_link": "http://www.breaknews.com/1257863",
+     "source": "브레이크뉴스",
+     "pub": "2026-12-08T17:40+09:00",
+     "keyword": "성평등가족부",
+     "section": "정부정책동향",
+     "sub": "성평등가족부·여성가족부",
+     "alt_sections": {},
+     "summary": "성평등가족부가 8일 대한상공회의소에서 2026년 가족친화인증서 및 정부포상 수여식을 열고 가족친화 우수 기업과 기관을 선정했다고 밝혔다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "교육부, 내년 '첨단·청년도약 부트캠프'에 약 4000억 투입…4만 5000명 ...",
+     "desc": "기존 이공계 중심의 첨단 분야를 넘어 인문·사회·예술 계열과 고졸·경력단절 청년까지 지원 문턱을 대폭 낮춘 것이 특징이다. 교육부와 한국산업기술진흥원은 8일 ‘2027년 첨단산업 인재양성 부트캠프’와...",
+     "link": "https://www.ajunews.com/view/20261208133242505",
+     "naver_link": "https://www.ajunews.com/view/20261208133242505",
+     "source": "아주경제",
+     "pub": "2026-12-08T13:34+09:00",
+     "keyword": "교육부+이공계",
+     "section": "정부정책동향",
+     "sub": "교육부",
+     "alt_sections": {
+      "여성과학기술인": "경력단절·젠더",
+      "참고보도": "인재·채용"
+     },
+     "summary": "교육부와 한국산업기술진흥원이 2027년 첨단산업 부트캠프에 약 4000억원을 투입해 4만5000명을 지원한다고 8일 밝혔다. 인문·사회·예술 계열과 경력단절 청년까지 대상을 넓혔다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "인공태양에 AI 심는다…ITER 속도전에 국내 핵융합주 들썩이나",
+     "desc": "과학기술정보통신부와 한국핵융합에너지연구원이 주도하는 이 사업은 2036년까지 100메가와트(MW)급 한국형 혁신 핵융합 실증로의 핵심 기술을 개발하는 것이 목표다. 사업이 본격화되면 국내 기업들이 연구장치와 부품...",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512313",
+     "naver_link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512313",
+     "source": "핀포인트뉴스",
+     "pub": "2026-12-09T07:12+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부와 한국핵융합에너지연구원이 주도하는 핵융합 연구시설 구축사업이 2036년까지 100MW급 한국형 실증로 핵심기술 개발을 목표로 한다는 내용이다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "[인터뷰] ITER 사무총장 \"AI 도입해 핵융합 구현 앞당길 것\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261208168600017?input=1195m"
+      },
+      {
+       "title": "무탄소 에너지원 ‘인공태양’, 2040년대에 상용전력 공급[대한민국 전...",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2658245"
+      }
+     ]
+    },
+    {
+     "title": "기지국에 AI 심는다… 韓·엔비디아 ‘6G 동맹’",
+     "desc": "과학기술정보통신부가 한국의 ‘지능형 기지국’(AI-RAN)망 구축을 위해 세계 최대 반도체 기업 엔비디아와 손잡았다. 과기정통부는 8일 인천 송도컨벤시아에서 열린 ‘6세대(6G) 이동통신 비전 페스트’에서...",
+     "link": "https://www.kmib.co.kr/article/20261208502019",
+     "naver_link": "https://n.news.naver.com/mnews/article/005/0001890056?sid=101",
+     "source": "국민일보",
+     "pub": "2026-12-09T00:28+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부가 지능형 기지국(AI-RAN) 구축을 위해 엔비디아와 협력하며 인천 송도에서 6G 관련 업무협약을 체결했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "\"6G는 AI-RAN 시대...신사업 기회 확대될 것\"",
+       "source": "디지털투데이",
+       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721431"
+      },
+      {
+       "title": "[경제 단신] LG전자, CES서 ‘사운드 스위트 공개 외",
+       "source": "세계일보",
+       "link": "https://www.segye.com/newsView/20261208514964?OutUrl=naver"
+      },
+      {
+       "title": "양해각서 체결하는 과기정통부와 엔비디아",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/photos/8253823"
+      },
+      {
+       "title": "과학기술정보통신부와 엔비디아의 지능형 기지국(AI-RAN) 생태계 협력 양...",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/photos/8253822"
+      },
+      {
+       "title": "과기부-엔비디아, 지능형 기지국 생태계 협력 양각서 체결",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISI20261208_0021560850"
+      },
+      {
+       "title": "엔비디아, 6G 생태계 구축 힘 보탠다… KT와 핵심기술 개발도",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612081813138400"
+      },
+      {
+       "title": "SKT·KT·LG·삼성전자, '6G 비전 페스트'서 차세대 네트워크 기술 선보여",
+       "source": "브레이크뉴스",
+       "link": "http://www.breaknews.com/1257868"
+      },
+      {
+       "title": "과기정통부-엔비디아, 지능형 기지국 협력 MOU..연세대에 연구거점",
+       "source": "브레이크뉴스",
+       "link": "http://www.breaknews.com/1257869"
+      },
+      {
+       "title": "엔비디아, 연세대에 'AI 기지국' 연구장비 푼다",
+       "source": "지디넷코리아",
+       "link": "https://zdnet.co.kr/view/?no=20261208164603"
+      },
+      {
+       "title": "과학기술정보통신부 - 엔비디아, 지능형 기지국 협력 MOU",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/PYH20261208175700065?input=1196m"
+      },
+      {
+       "title": "엔비디아 \"5G 장비 그대로 6G 전환…소프트웨어만 업그레이드\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261208150500017?input=1195m"
+      },
+      {
+       "title": "이동통신 기지국에 AI 연산 더해 로봇 운영 효율 높인다",
+       "source": "한국일보",
+       "link": "https://www.hankookilbo.com/news/article/A2026120814020001576?did=NA"
+      },
+      {
+       "title": "엔비디아, 韓 6G 생태계 지원군 나섰다…정부·통신사 전방위 협력",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612081138093378"
+      },
+      {
+       "title": "과기정통부·엔비디아, 지능형 기지국 협력…연세대에 공동 실증 거점",
+       "source": "아주경제",
+       "link": "https://www.ajunews.com/view/20261208161006278"
+      },
+      {
+       "title": "과기정통부, 엔비디아와 AI-RAN 생태계 협력 MOU",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1724465/?sc=Naver"
+      },
+      {
+       "title": "\"기지국이 AI 두뇌로\"…정부·엔비디아, 6G 시대 앞당긴다",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=03489926645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "과기정통부, 엔비디아와 AI-RAN 개방형 거점 구축",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261208000108"
+      },
+      {
+       "title": "과기정통부·엔비디아, AI-RAN 생태계 협력 MoU… 연세대에 연구 거점 마...",
+       "source": "조선비즈",
+       "link": "https://biz.chosun.com/it-science/ict/2026/12/08/CEMSU63OBNDK5K42DLV773FG64/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+      },
+      {
+       "title": "과기정통부·엔비디아, 연세대에 'AI-RAN 실증 거점' 구축",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261208_0003900519"
+      },
+      {
+       "title": "정부, 엔비디아와 손잡고 AI 기지국 육성…연구·실증 거점 구축",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/it-science/cc-newmedia/6379488"
+      },
+      {
+       "title": "과기정통부·엔비디아, 6G 시대 AI 기지국 생태계 키운다",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/08/2026120811513765872"
+      },
+      {
+       "title": "정부·엔비디아, 연세대에 지능형 기지국 연구거점",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261208132200017?input=1195m"
+      },
+      {
+       "title": "과기정통부·엔비디아, AI-RAN 생태계 육성 협력…연세대에 거점 구축",
+       "source": "뉴스웍스",
+       "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905884"
+      },
+      {
+       "title": "엔비디아 연구장비 지원…연세대에 6G AI-RAN 거점 조성",
+       "source": "충청투데이",
+       "link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2241728"
+      },
+      {
+       "title": "엔비디아 AI-RAN 장비, 연세대에 무상기증…오픈허브 내년 하반기 목표",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261208000591"
+      },
+      {
+       "title": "과기정통부, 엔비디아와 AI-RAN 협력 본격화…피지컬 AI 시대 대비",
+       "source": "디지털투데이",
+       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721341"
+      },
+      {
+       "title": "엔비디아, 韓 통신사와 AI 인프라 구축… 6G 주도권 노린다",
+       "source": "디지털타임스",
+       "link": "https://www.dt.co.kr/article/12099526?ref=naver"
+      }
+     ]
+    },
+    {
+     "title": "K-문샷 AI 신약개발 본격화···26개 연구사업 '원팀'으로",
+     "desc": "과학기술정보통신부(부총리 겸 장관 배경훈)는 8일 JW중외제약 과천 본사에서 'K-문샷 AI 신약 미션 사업 협의회 출범식'을 개최했다고 이날 밝혔다. K-문샷은 AI를 활용해 과학기술 혁신을 가속하고 국가적 난제를...",
+     "link": "http://www.hellodd.com/news/articleView.html?idxno=114155",
+     "naver_link": "http://www.hellodd.com/news/articleView.html?idxno=114155",
+     "source": "대덕넷",
+     "pub": "2026-12-08T18:10+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부가 JW중외제약 과천 본사에서 K-문샷 AI 신약 미션 사업 협의회 출범식을 열어 26개 연구사업을 연계하기로 했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "[사이언스게시판] 키스트미래재단, KIST 학생연구원 33명 장학금 수여 外",
+       "source": "동아사이언스",
+       "link": "https://www.dongascience.com/news/view/81314"
+      },
+      {
+       "title": "K-문샷 AI 신약 미션 사업 협의회 출범…연구 역량 결집 본격화",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261208000311"
+      },
+      {
+       "title": "‘K-문샷 AI 신약 미션 사업 협의회’ 출범…26개 사업 연계 본격화",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1724422/?sc=Naver"
+      },
+      {
+       "title": "AI로 신약 개발 난제 푼다…정부, 핵심 기술·연구역량 결집",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/it-science/general-science/6379443"
+      },
+      {
+       "title": "'K-문샷' AI 신약 협의회 출범…26개 사업 시너지 모색",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261208086400017?input=1195m"
+      },
+      {
+       "title": "K-문샷 AI신약 개발 앞당긴다…산·학·연 협력체계 가동",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/08/2026120810120778134"
+      },
+      {
+       "title": "AI 신약개발 26개 사업 연계…내년 암 면역 AI·자율실험 거점 추진",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026120809434333091"
+      },
+      {
+       "title": "AI로 혁신신약 개발 앞당긴다…'K-문샷' 26개 연구사업 역량 결집",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261208_0003899972"
+      },
+      {
+       "title": "AI 신약 개발에 26개 연구사업 연계…‘K-문샷’ 협의회 출범",
+       "source": "KBS",
+       "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733026&ref=A"
+      },
+      {
+       "title": "신약개발 연구 데이터 뭉친다…정부, 26개 AI 연구사업 연계",
+       "source": "디지털데일리",
+       "link": "https://www.ddaily.co.kr/page/view/2026120810330628376"
+      },
+      {
+       "title": "과기정통부, 'K-문샷 AI 신약' 협의회 출범…혁신신약 개발 가속",
+       "source": "디지털투데이",
+       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721335"
+      }
+     ]
+    },
+    {
+     "title": "\"데이터센터 들어오면 우리 동네 뭐가 달라지나\"…민관, AI 성장 해법 머...",
+     "desc": "최동원 과학기술정보통신부 인공지능인프라정책관은 축사에서 \"세계는 AI 주도권을 놓고 총성 없는 전쟁을 벌이고 있다\"며 \"지금이 AI 선도국과 어깨를 나란히 할 수 있는 마지막 골든타임\"이라고 말했다. 최 정책관은...",
+     "link": "https://www.mt.co.kr/tech/2026/12/09/2026120814175713207",
+     "naver_link": "https://n.news.naver.com/mnews/article/008/0005452324?sid=105",
+     "source": "머니투데이",
+     "pub": "2026-12-08T14:41+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "최동원 과기정통부 인공지능인프라정책관이 축사에서 AI 주도권 경쟁을 언급하며 AI 인프라 정책 방향을 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "[사진]국민소통포럼 'K-성장엔진, AI 인프라' 파이팅!",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/08/2026120814290827225"
+      },
+      {
+       "title": "[사진]'국민소통포럼' 축사하는 최동원 정책관",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/08/2026120814251196153"
+      }
+     ]
+    },
+    {
+     "title": "경총 “AI 기본법 제재 유예 더 늘려야”…중소·스타트업도 “준비 안...",
+     "desc": "과학기술정보통신부는 업계 준비 상황에 따라 유예기간을 늘릴 가능성은 열어뒀지만 연장 여부와 기간은 확정하지 않았다. 제도개선 연구반 논의 결과를 바탕으로 이달 중하순 공청회를 열 계획이다. 유럽연합(EU)은...",
+     "link": "https://www.etnews.com/20261208000264",
+     "naver_link": "https://n.news.naver.com/mnews/article/030/0003494485?sid=101",
+     "source": "전자신문",
+     "pub": "2026-12-08T13:41+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부는 AI 기본법 제재 유예기간 연장 여부를 확정하지 않았으며, 제도개선 연구반 논의 후 공청회를 열 계획이라고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "중고폰값 낮아질까…2028년부터 중고폰 매입가 약 3% 세액공제",
+     "desc": "과학기술정보통신부는 중고단말 거래 활성화를 위한 조세특례제한법 일부개정안이 2일 국회 본회의를 통과함에 따라 2028년 1월 1일 이후 중고단말을 취득하는 안심거래 인증사업자에 대한 부가세 매입세액공제 특례가...",
+     "link": "https://www.sedaily.com/article/20124004?ref=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/011/0004690514?sid=105",
+     "source": "서울경제",
+     "pub": "2026-12-08T10:35+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부가 중고단말 안심거래 사업자의 매입세액 공제 특례를 조세특례제한법 개정으로 도입한다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "중고폰 매입세액 공제 길 열렸다…단말기 구입비 부담 완화 기대",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/it-science/mobile/6379402"
+      },
+      {
+       "title": "중고폰 매입세액 공제 2028년 도입…판매가 인하 기대",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261208000145"
+      },
+      {
+       "title": "2028년부터 중고폰 매입업체 세금 부담 준다…가격 인하 기대",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=02250086645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "중고폰 매입세 부담 낮춘다…2028년부터 부가세 공제",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1724046/?sc=Naver"
+      },
+      {
+       "title": "중고 휴대폰 매입액에 세액공제…소비자 단말기 가격도 떨어질까",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/09/2026120714105666081"
+      },
+      {
+       "title": "내후년부터 중고단말 매입세액 공제…안심거래 세 부담 완화",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261207132300017?input=1195m"
+      },
+      {
+       "title": "정부, 중고폰 유통 활성화 나선다…부가세 공제 특례 도입",
+       "source": "디지털투데이",
+       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721086"
+      }
+     ]
+    }
+   ],
+   "note": null,
+   "candidates": 730
+  },
+  "유관기관동향": {
+   "items": [
+    {
+     "title": "매년 출연연 기관평가·투표제 '부담'…평가편람도 미확정",
+     "desc": "3·6년 주기서 매년 평가로 전환… 우려多 연구 특성 차이 미반영시 성과급 불이익 투표제, 기초연구 위축·흥미 편중 지적 [충청투데이 이사무엘 기자] 대덕특구 정부출연연구기관(출연연) 사이에서 올해 새로 시행된...",
+     "link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2241777",
+     "naver_link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2241777",
+     "source": "충청투데이",
+     "pub": "2026-12-09T06:02+09:00",
+     "keyword": "출연연",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "출연연 기관평가가 3·6년 주기에서 매년 평가로 전환되는 방안을 두고 연구 특성 미반영과 투표제에 대한 우려가 제기됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "연구는 장기전인데 평가는 단기전…출연연 평가체계 다시 짜야",
+       "source": "충청투데이",
+       "link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2241778"
+      }
+     ]
+    },
+    {
+     "title": "AI 호황이 키운 中 메모리…삼성·SK, 2년 뒤 주도권 시험대",
+     "desc": "한국공학한림원 반도체특별위원회는 11월 30일 서울 서초구 엘타워에서 연 포럼에서 글로벌 낸드 기술 격차가 사실상 사라졌으며 D램 수성 시한도 2028년까지 2년 남짓에 불과하다고 분석했다. 2년 뒤 중국의 추격이...",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002878",
+     "naver_link": "https://it.chosun.com/news/articleView.html?idxno=3000000002878",
+     "source": "IT조선",
+     "pub": "2026-12-09T06:00+09:00",
+     "keyword": "공학한림원",
+     "section": "유관기관동향",
+     "sub": "과학기술한림원",
+     "alt_sections": {},
+     "summary": "한국공학한림원 반도체특별위원회가 11월 30일 포럼에서 글로벌 낸드 기술 격차가 사실상 사라졌고 D램 주도권 시한이 2028년까지 2년 남짓이라고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "[사설] 中 맹추격에 피크아웃론까지…반도체 의존 韓 경제 괜찮나",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20124360?ref=naver"
+      },
+      {
+       "title": "고사 위기 韓 SiC·GaN 생태계…중국 등 '해외 종속' 우려",
+       "source": "지디넷코리아",
+       "link": "https://zdnet.co.kr/view/?no=20261208093126"
+      }
+     ]
+    },
+    {
+     "title": "'스케일업 팁스' 지원기업 매출 30% 더 늘어…“실증·첫 구매·후속투자...",
+     "desc": "김선우 과학기술정책연구원(STEPI) 센터장은 선정 기업 정보를 통합 데이터베이스(DB)로 구축해 민간 투자자에게 상시 개방하고 정책 성과지표도 첫 고객 확보, 후속 민간투자, 해외 매출, 투자금 회수 중심으로...",
+     "link": "https://www.etnews.com/20261208000243",
+     "naver_link": "https://n.news.naver.com/mnews/article/030/0003494590?sid=101",
+     "source": "전자신문",
+     "pub": "2026-12-08T16:01+09:00",
+     "keyword": "STEPI",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "STEPI 김선우 센터장이 스케일업 팁스 지원기업의 매출이 30% 더 늘었다는 분석과 정책 성과지표 개선 방향을 언급했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "과기연전도 출연연 처우개선용 예산 1187억원 반영 촉구",
+     "desc": "전국과학기술연구전문노동조합이 출연연 처우개선용 예산 1187억원의 예산안 반영이 무산한데 대해 대통령... 연구모습(출처=오픈AI 이미지 생성) 강혜량 정책실장은 \"해당부처나 국회, 청와대 등도 모두 출연연 처우...",
+     "link": "https://zdnet.co.kr/view/?no=20261208151616",
+     "naver_link": "https://n.news.naver.com/mnews/article/092/0002448718?sid=105",
+     "source": "지디넷코리아",
+     "pub": "2026-12-08T15:17+09:00",
+     "keyword": "출연연",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "전국과학기술연구전문노동조합이 출연연 처우개선용 예산 1187억원이 예산안에 반영되지 않은 데 대해 반영을 촉구했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "KAIST 경영대학, 10일 ‘개원 30주년 기념행사’",
+     "desc": "국내 최초로 전일제 MBA를 도입한 KAIST(한국과학기술원) 경영대학이 올해 개원 30주년을 맞았다. KAIST는 ‘기술을 아는 경영인, 경영을 아는 기술인’을 양성한다는 목표 아래 1995년 국내 최초의 전일제 MBA 과정을...",
+     "link": "https://www.joongang.co.kr/article/25485620",
+     "naver_link": "https://n.news.naver.com/mnews/article/025/0003570937?sid=102",
+     "source": "중앙일보",
+     "pub": "2026-12-08T14:20+09:00",
+     "keyword": "KAIST",
+     "section": "유관기관동향",
+     "sub": "4대 과학기술원",
+     "alt_sections": {
+      "참고보도": "인재·채용"
+     },
+     "summary": "KAIST 경영대학이 개원 30주년을 맞아 10일 기념행사를 연다고 전했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "충남대학교 양성윤 교수, 여성과학기술계 발전 공로로 한국여성과학기...",
+     "desc": "여성 공학인의 전문성 강화와 여성과학기술 분야의 발전에 기여해 온 충남대학교 양성윤 교수가 한국여성과학기술단체총연합회 리더십상을 수상했다. 충남대학교 공과대학 유기재료공학과 양성윤 교수는 지난 11월 27일...",
+     "link": "https://www.lecturernews.com/news/articleView.html?idxno=215051",
+     "naver_link": "https://www.lecturernews.com/news/articleView.html?idxno=215051",
+     "source": "한국강사신문",
+     "pub": "2026-12-08T13:30+09:00",
+     "keyword": "여성과학기술단체총연합회",
+     "section": "유관기관동향",
+     "sub": "과총·단체",
+     "alt_sections": {},
+     "summary": "충남대 양성윤 교수가 여성 공학인 전문성 강화와 여성과학기술 발전 공로로 한국여성과학기술단체총연합회 리더십상을 받았다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "여성과학기술인",
+     "related": []
+    },
+    {
+     "title": "지구 두 바퀴 넘게 돈 3년 여정의 마침표… ‘세상을 움직이는 기계연’...",
+     "desc": "지난 3년을 돌이켜 보면, 머무르고 싶은 연구원은 만든 것 같습니다.(웃음)\" 지난 7일 오후 한국기계연구원(KIMM) 대전 본원에는 특별한 자리가 마련됐다. 지난 2023년 12월 8일 취임한 류석현 기계연 원장의 퇴임 고별...",
+     "link": "https://www.dt.co.kr/article/12099493?ref=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/029/0003063375?sid=105",
+     "source": "디지털타임스",
+     "pub": "2026-12-08T12:55+09:00",
+     "keyword": "한국기계연구원",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "한국기계연구원 류석현 원장 퇴임식이 지난 7일 열려 3년간의 기관장 임기가 마무리됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "[박희범의 과학카페] 기관장도 울고, 간부들도 울고…",
+       "source": "지디넷코리아",
+       "link": "https://zdnet.co.kr/view/?no=20261208143336"
+      }
+     ]
+    },
+    {
+     "title": "항우연, 타지키스탄 디지털 국토 관리 체계 구축…'K-공간정보' 적용",
+     "desc": "한국항공우주연구원(항우연)이 한국국제협력단(KOICA), 우주항공청의 지원을 받아 타지키스탄의 디지털 국토 관리 체계 구축에 나선다. 인공지능(AI)과 위성·드론 기술을 융합한 'K-공간정보' 모델을 현지에 적용하기 위한...",
+     "link": "https://www.mt.co.kr/tech/2026/12/08/2026120811503476871",
+     "naver_link": "https://n.news.naver.com/mnews/article/008/0005452224?sid=105",
+     "source": "머니투데이",
+     "pub": "2026-12-08T11:53+09:00",
+     "keyword": "한국항공우주연구원",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "한국항공우주연구원이 KOICA와 우주항공청의 지원을 받아 타지키스탄 디지털 국토 관리 체계 구축 기획 연구에 착수했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "위성·드론에 AI 접목…타지키스탄 국토 관리 지원 나선다",
+       "source": "KBS",
+       "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733095&ref=A"
+      },
+      {
+       "title": "위성으로 넓게, 드론으로 정밀하게…타지키스탄 산악 국토 조사 돕는다",
+       "source": "동아사이언스",
+       "link": "https://www.dongascience.com/news/view/81308"
+      },
+      {
+       "title": "항우연, 타지키스탄 ‘K-공간정보’ 구축 착수…위성·드론·AI 융합",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1724495/?sc=Naver"
+      },
+      {
+       "title": "험준한 산악국 타지키스탄 국토 관리, 韓 위성·드론·AI 기술로 돕는다",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261208_0003899955"
+      },
+      {
+       "title": "항우연, 타지키스탄 디지털 국토관리 지원…K-공간정보 기술 활용",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261208000144"
+      }
+     ]
+    },
+    {
+     "title": "\"AI 모델 확보 넘어 혁신생태계로\"…기술경영경제학회 동계학술대회",
+     "desc": "하정우 국가인공지능전략위원회 부위원장이 축사를, 윤지웅 과학기술정책연구원(STEPI) 원장이 환영사를 맡는다. 이정우 STEPI 연구위원은 KIS 30년의 성과와 과제를 주제로 기조강연을 한다. 이어 홍아름 경희대 교수...",
+     "link": "https://www.mt.co.kr/future/2026/12/08/2026120809051436099",
+     "naver_link": "https://n.news.naver.com/mnews/article/008/0005452189?sid=101",
+     "source": "머니투데이",
+     "pub": "2026-12-08T11:00+09:00",
+     "keyword": "STEPI",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "기술경영경제학회 동계학술대회에서 STEPI 원장이 환영사를 맡고 STEPI 연구위원이 발표한다고 전했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "기술경영경제학회, 고려대서 동계학술대회… ‘AI 기술주권’ 모색",
+       "source": "조선일보",
+       "link": "https://www.chosun.com/economy/science/2026/12/08/Z5Q2U353RJFXBLLQ5HQQHUTRRU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
+      }
+     ]
+    },
+    {
+     "title": "출연연, 기업 현장 속으로…'2026 경남 산업기술·일자리 상생협력 교류...",
+     "desc": "경남 창원 소재 정부출연연구기관(출연연)인 한국재료연구원(KIMS·원장 최철진)과 한국전기연구원(KERI·원장 강상희)이 지역 현장의 기술 애로를 해결하고 지역경제 활성화에 이바지하기 위해 기업과의 접점 확대에...",
+     "link": "https://www.etnews.com/20261208000157",
+     "naver_link": "https://n.news.naver.com/mnews/article/030/0003494365?sid=102",
+     "source": "전자신문",
+     "pub": "2026-12-08T10:14+09:00",
+     "keyword": "한국전기연구원",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "한국재료연구원과 한국전기연구원이 경남 지역 기업과 산업기술·일자리 상생협력 교류회를 열었다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "재료연, 경남 지역기업 ‘기술·일자리’ 상생 나선다",
+       "source": "중앙일보",
+       "link": "https://www.joongang.co.kr/article/25485622"
+      }
+     ]
+    }
+   ],
+   "note": null,
+   "candidates": 256
+  },
+  "여성과학기술인": {
+   "items": [
+    {
+     "title": "칩 이름이 곧 과학의 역사…엔비디아 주요 제품에 새겨진 위대한 발견",
+     "desc": "엔비디아가 AI 반도체와 게이밍 그래픽카드에 역사적인 여성 과학자들의 이름을 사용해 온 사실이 주목받고 있다. 컴퓨터 프로그래밍부터 방사능, 천문학까지 각 분야에서 중요한...",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721337",
+     "naver_link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721337",
+     "source": "디지털투데이",
+     "pub": "2026-12-08T09:58+09:00",
+     "keyword": "여성 과학자",
+     "section": "여성과학기술인",
+     "sub": "여성 과학자·연구자",
+     "alt_sections": {},
+     "summary": "엔비디아가 AI 반도체와 게이밍 그래픽카드 제품명에 역사적인 여성 과학자들의 이름을 사용해 온 사실이 주목받고 있다고 보도했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 43
+  },
+  "참고보도": {
+   "items": [
+    {
+     "title": "여성 신임교원 10%→44%…국립경국대 '양성평등 우수대학' 선정",
+     "desc": "교육부 평가서 교원 임용·의사결정기구 성별 다양성 확대 인정 국립경국대학교가 교육부의 '2026년... 특히 인문사회·자연과학·예체능 계열에서 증가세가 두드러졌다. 의사결정기구에서도 변화가 나타났다. 2025년...",
+     "link": "https://news.tf.co.kr/read/national/2398374.htm",
+     "naver_link": "https://n.news.naver.com/mnews/article/629/0000559570?sid=102",
+     "source": "더팩트",
+     "pub": "2026-12-08T15:40+09:00",
+     "keyword": "교육부+과학",
+     "section": "참고보도",
+     "sub": "다양성·포용",
+     "alt_sections": {
+      "참고보도": "다양성·포용"
+     },
+     "summary": "교육부 평가에서 교원 임용과 의사결정기구의 성별 다양성 확대를 인정받아 국립경국대가 양성평등 우수대학으로 선정됐다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "참고보도",
+     "related": [],
+     "moved_from": "정부정책동향"
+    },
+    {
+     "title": "퇴임 임원에 300만원 여행 상품권 준 한수원",
+     "desc": "2013년 공공기관 방만경영 정상화 대책 이후 고가 퇴직 기념품을 주거나 폐지된 복리후생을 비슷한 형태로... 사규와 정부 지침보다 관행이 우선이었던 셈입니다. 공기업 임원의 노고에 합당한 예우가 필요하다면 투명한...",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/09/HMHBL7UFKBAEBCMYUXKODKQDCU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "naver_link": "https://n.news.naver.com/mnews/article/023/0004014202?sid=101",
+     "source": "조선일보",
+     "pub": "2026-12-09T00:34+09:00",
+     "keyword": "공공기관+지침",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "한국수력원자력이 퇴임 임원에게 300만원대 여행상품권을 제공한 사실이 알려졌으며, 2013년 방만경영 정상화 대책 이후에도 관행이 이어졌다는 지적이다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "외고·자사고 우는데…과학고 11년 만에 지원자 최다",
+     "desc": "학생·학부모 사이에 이공계 진학을 선호하는 분위기가 커지면서 외국어고(외고)·국제고의 지원율도 하락세를 보였다. 8일 서울시교육청에 따르면 전날 마감된 2027학년도 자사고 원서접수 결과 서울 소재 자사고 14곳...",
+     "link": "https://www.joongang.co.kr/article/25485785",
+     "naver_link": "https://n.news.naver.com/mnews/article/025/0003571075?sid=102",
+     "source": "중앙일보",
+     "pub": "2026-12-09T00:01+09:00",
+     "keyword": "이공계",
+     "section": "참고보도",
+     "sub": "인재·채용",
+     "alt_sections": {},
+     "summary": "2027학년도 서울 자사고·과학고 원서접수 결과 과학고 지원자가 11년 만에 최다를 기록했고, 외고·국제고 지원율은 하락했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "5등급제에도 내신 불안…서울 외고·국제고·자사고 경쟁률 하락",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/society/education/6380099"
+      },
+      {
+       "title": "내신 5등급제에 이공계 선호에…자사고·외고 지원율 하락",
+       "source": "중앙일보",
+       "link": "https://www.joongang.co.kr/article/25485705"
+      }
+     ]
+    },
+    {
+     "title": "철도노조 “9일 오후 9시까지 진전 없으면 총파업”, 일부 안건은 의견...",
+     "desc": "또, 정부의 ‘공공기관 정원 1% 감축안’ 폐기를 요구하고 있다. 이와 함께 철도 근로자들이 사용하는 숙소의 배정 기준을 ‘1인 1실’에서 ‘2인 1실’로 바꾼 지침을 철회하고 노후 숙소와 휴게 시설 등 개선도...",
+     "link": "https://www.chosun.com/national/transport-environment/2026/12/08/HCVNZ27F5JHAFFO57FJFK5XNLA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "naver_link": "https://n.news.naver.com/mnews/article/023/0004014163?sid=102",
+     "source": "조선일보",
+     "pub": "2026-12-08T18:30+09:00",
+     "keyword": "공공기관+지침",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "철도노조가 정부의 공공기관 정원 1% 감축안 폐기와 2인 1실 숙소 지침 철회를 요구하며 총파업을 예고했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "철도노사 4차 본교섭 2시간만에 중단… \"내일밤 9시까지 타결안되면 총...",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/estate/2026/12/08/2026120816252144938"
+      },
+      {
+       "title": "철도노조 \"9일 오후 9시까지 진전된 안 없으면 총파업 돌입\"",
+       "source": "대전일보",
+       "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2319392"
+      },
+      {
+       "title": "철도노조 \"9일 오후 9시까지 진전안 없으면 10일 총파업\"(종합)",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/society/incident-accident/6380043"
+      }
+     ]
+    },
+    {
+     "title": "中 과학기술 굴기 뒤 '글로벌 인재망'···핵심인재 미국서만 11만명 활...",
+     "desc": "중국인 유학생 전체 규모는 감소하는 반면 첨단 연구에 참여하는 이공계 대학원생과 연구인력은 상당한... ◇ 유학생 줄어도 이공계 연구인재 11만명 건재 보고서에 따르면 2024~2025학년도 미국 내 중국인 유학생은...",
+     "link": "http://www.hellodd.com/news/articleView.html?idxno=114161",
+     "naver_link": "http://www.hellodd.com/news/articleView.html?idxno=114161",
+     "source": "대덕넷",
+     "pub": "2026-12-08T18:10+09:00",
+     "keyword": "이공계",
+     "section": "참고보도",
+     "sub": "인재·채용",
+     "alt_sections": {},
+     "summary": "중국인 유학생 전체는 줄었지만 미국 내 이공계 연구인재는 11만명 규모로 유지된다는 보고서 내용을 전했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "\"학부부터 박사 졸업까지 5년 6개월\"…포스텍, 연구 가속 프로그램 도입",
+     "desc": "인공지능(AI)을 둘러싼 국가 간 기술 경쟁이 치열해지는 상황에서 우수 이공계 인재가 20대 초중반에 사회에 진출하도록 해야 한다는 목소리가 커지고 있다. 포스텍은 학부 교육과정을 단축해 이수할 수 있도록 하는 '학부...",
+     "link": "https://www.dongascience.com/news/view/81311",
+     "naver_link": "https://n.news.naver.com/mnews/article/584/0000040510?sid=105",
+     "source": "동아사이언스",
+     "pub": "2026-12-08T15:45+09:00",
+     "keyword": "이공계",
+     "section": "참고보도",
+     "sub": "인재·채용",
+     "alt_sections": {},
+     "summary": "포스텍이 학부 3년부터 대학원 연구에 참여하는 '3+ 연구' 프로그램을 도입해 박사 졸업까지 5년 6개월 단축을 추진한다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "학부 3년부터 대학원 연구…포스텍, 연구 가속 '3+ 연구' 도입",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261208_0003900788"
+      }
+     ]
+    },
+    {
+     "title": "美, 이공계 中유학생 비자 규제 강화…거부·지연 속출",
+     "desc": "미국 대학에 재학 중이거나 진학하려는 중국인 학생들, 특히 과학·기술·공학·수학(STEM) 등 민감한 분야 전공자들이 비자 발급에 장기간 대기하거나 아예 거부당하는 사례가 잇따르고 있다고 8일 홍콩...",
+     "link": "https://www.newsis.com/view/NISX20261208_0003899915",
+     "naver_link": "https://n.news.naver.com/mnews/article/003/0014370188?sid=104",
+     "source": "뉴시스",
+     "pub": "2026-12-08T14:15+09:00",
+     "keyword": "이공계",
+     "section": "참고보도",
+     "sub": "인재·채용",
+     "alt_sections": {},
+     "summary": "미국이 이공계 중국인 유학생의 비자 규제를 강화하면서 STEM 전공자의 비자 발급 지연과 거부 사례가 잇따른다고 전했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "美·中 갈등에 낀 中유학생…\"가족 보러 왔다 5개월째 발묶여\"",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026120815080776032"
+      }
+     ]
+    },
+    {
+     "title": "청년층 여성이 남성보다 더 오래 일한다…생애 취업기간 7.8년 증가",
+     "desc": "지상훈 한국노동연구원 책임연구원은 혼인·출산 감소 및 지연과 일·가정 양립 여건 개선 등 사회적·제도적 변화가 여성의 경제활동 확대에 영향을 미쳤을 가능성이 있다고 분석했다. 반면 청년기 남성이 학업을...",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/08/2026120890132.html",
+     "naver_link": "https://n.news.naver.com/mnews/article/448/0000655998?sid=102",
+     "source": "TV조선",
+     "pub": "2026-12-08T14:01+09:00",
+     "keyword": "일가정양립+연구",
+     "section": "참고보도",
+     "sub": "일·가정양립",
+     "alt_sections": {},
+     "summary": "한국노동연구원 보고서에 따르면 청년층 여성의 생애 취업기간이 7.8년 늘어 남성보다 길어졌으며, 일·가정 양립 여건 개선이 영향을 준 것으로 분석됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "\"남자보다 여자들이 더 오래 일한다고?\"…20년 만에 벌어진 일",
+       "source": "한국경제",
+       "link": "https://www.hankyung.com/article/202612085411H"
+      }
+     ]
+    },
+    {
+     "title": "수도권 아파트 보유에도 관사 거주…김정수 KIDA 원장 '특혜·예산 낭비...",
+     "desc": "국방부는 8일 이 같은 국회 예결위 지적에 대한 <뉴스토마토>의 질의에 \"원장 관사 지원은 내규와 국방부 지침에 의해 진행돼 규정 위반이 없다\"면서도 \"향후 공공기관 이전과 연계해 관사를 포함한 사택 운영 전반에...",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323339&inflow=N",
+     "naver_link": "http://www.newstomato.com/ReadNews.aspx?no=1323339&inflow=N",
+     "source": "뉴스토마토",
+     "pub": "2026-12-08T12:00+09:00",
+     "keyword": "공공기관+지침",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "국방 연구기관 김정수 원장이 수도권 아파트를 보유하면서도 관사에 거주한다는 국회 예결위 지적이 제기됐고, 국방부는 내규와 지침에 따라 규정 위반은 없다고 답했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "콜마그룹 2027년 정기 임원인사…박상용 한국콜마 부문장ㆍ송근석 HK이...",
+     "desc": "박 사장, 미국법인 대표 겸임하며 해외 시장 확대 송 사장은 HK이노엔 대표로 ‘제2의 케이캡’ 개발 승진자 22명 중 11명이 R&D·생산ㆍIT 인재…신규 임원 9명 중 4명 여성 [대한경제=문수아 기자] 콜마그룹이 한국콜마...",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612080859090000346",
+     "naver_link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612080859090000346",
+     "source": "대한경제",
+     "pub": "2026-12-08T09:22+09:00",
+     "keyword": "IT인재",
+     "section": "참고보도",
+     "sub": "인재·채용",
+     "alt_sections": {},
+     "summary": "콜마그룹 2027년 정기 임원인사에서 신규 임원 9명 중 4명이 여성으로 발탁됐다고 전했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 106
+  },
+  "기고칼럼": {
+   "items": [
+    {
+     "title": "[기고] 속도는 로봇에게, 숨 돌릴 틈은 사람에게",
+     "desc": "지난 2일 국회를 통과한 '2027년 예산'에는 인공지능(AI) 로봇 공공보급 3100억 원이 담겼다. 물류는 정부가 국산... 로봇을 늘리는 정책과 일하는 시간을 다루는 논의가 따로 가서는 안 된다. 세 가지를 제안한다. 첫째, 실증과...",
+     "link": "https://www.nocutnews.co.kr/news/6618437?utm_source=naver&utm_medium=article&utm_campaign=20261209050057",
+     "naver_link": "https://n.news.naver.com/mnews/article/079/0004218262?sid=110",
+     "source": "노컷뉴스",
+     "pub": "2026-12-09T05:01+09:00",
+     "keyword": "기고+인공지능+정책",
+     "section": "기고칼럼",
+     "sub": "과학기술 칼럼·기고",
+     "alt_sections": {},
+     "summary": "2027년 예산에 AI 로봇 공공보급 3100억 원이 담겼다는 내용으로, 로봇 확산 정책과 사람의 일하는 시간에 대한 논의를 다룬다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "[사설] OECD 가입 30년, 다음 30년을 위해 정부가 해야할 일",
+     "desc": "선진국인 미국·유럽·일본에 모두 출원한 특허 건수는 15배 증가해 13위에서 3위, 과학·공학 분야 논문수도 14위에서 6위로 뛰며 최상위권에 도달했다. 제조 및 혁신 분야에서의 비약적 성과가 궁극적으로 한국 산업...",
+     "link": "https://www.kmib.co.kr/article/20261208502101",
+     "naver_link": "https://n.news.naver.com/mnews/article/005/0001890075?sid=110",
+     "source": "국민일보",
+     "pub": "2026-12-09T01:12+09:00",
+     "keyword": "사설+과학",
+     "section": "기고칼럼",
+     "sub": "사설·시평",
+     "alt_sections": {},
+     "summary": "OECD 가입 30년을 맞아 특허와 과학·공학 논문 성과가 크게 늘었다고 짚고, 다음 30년을 위해 정부가 해야 할 일을 제언했다.",
+     "importance": "★☆☆",
+     "author": "사설",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 11
+  }
+ }
+}
