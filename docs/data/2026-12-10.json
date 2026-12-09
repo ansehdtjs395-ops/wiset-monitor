@@ -1,0 +1,1359 @@
+{
+ "generated": "2026-12-10T07:30:44.244634+09:00",
+ "start": "2026-12-09T07:30:39+09:00",
+ "end": "2026-12-10T07:30:44.244634+09:00",
+ "window_label": "12/9(수) 07:30 ~ 12/10(목) 07:30",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input": 199102,
+  "output": 31426,
+  "cache_read": 50088,
+  "cache_write": 6261,
+  "calls": 9,
+  "max_prompt": 74248,
+  "cost": 0.036906705000000005,
+  "cost_usd": 0.03691
+ },
+ "sections": {
+  "WISET 직접 언급": {
+   "items": [
+    {
+     "title": "[올해의 여성과학자, 그 후] ②'외로웠던' 화학자의 알츠하이머 연구…...",
+     "desc": "여성이 과학 연구 현장에 있다는 사실이 더 이상 특별하거나 새삼스럽게 여겨지지 않기를 바라며 동아사이언스는 한국여성과학기술인육성재단(WISET)과 함께 역대 수상자들이 걸어온 연구의 길을 돌아보고 이들의...",
+     "link": "https://www.dongascience.com/news/view/81320",
+     "naver_link": "https://n.news.naver.com/mnews/article/584/0000040533?sid=105",
+     "source": "동아사이언스",
+     "pub": "2026-12-10T06:01+09:00",
+     "keyword": "WISET",
+     "section": "WISET 직접 언급",
+     "sub": "WISET 관련",
+     "alt_sections": {
+      "유관기관동향": "4대 과학기술원",
+      "여성과학기술인": "여성 과학자·연구자",
+      "참고보도": "주요 과학매체"
+     },
+     "summary": "동아사이언스가 한국여성과학기술인육성재단(WISET)과 함께 진행하는 '올해의 여성과학자' 후속 기획으로, 역대 수상자들이 걸어온 연구 여정을 조명한다. 이번 편은 화학자의 알츠하이머 연구를 다룬다.",
+     "importance": "★★★",
+     "author": "",
+     "move_to": "여성과학기술인",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 3
+  },
+  "정부정책동향": {
+   "items": [
+    {
+     "title": "올해 가족친화인증 기업·기관 7756곳… 전년 대비 11.3% 증가",
+     "desc": "성평등가족부(장관 원민경)는 지난 8일 서울 중구 대한상공회의소 국제회의장에서 '2026년 가족친화인증서 및 정부포상 수여식'을 개최했다. 이날 행사에서는 가족친화경영을 통해 근로자의 일·가정 양립과...",
+     "link": "https://www.womennews.co.kr/news/articleView.html?idxno=285485",
+     "naver_link": "https://n.news.naver.com/mnews/article/310/0000142505?sid=101",
+     "source": "여성신문",
+     "pub": "2026-12-09T17:27+09:00",
+     "keyword": "성평등가족부",
+     "section": "정부정책동향",
+     "sub": "성평등가족부·여성가족부",
+     "alt_sections": {},
+     "summary": "성평등가족부가 2026년 가족친화인증서 수여식을 열었고, 인증 기업·기관은 7756곳으로 전년 대비 11.3% 증가했다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "반도체 등 첨단산업 특성화大, 내년 40곳에 1448억 지원",
+     "desc": "교육부가 반도체·로봇·이차전지 등 첨단산업 특성화대학 40곳을 선정해 내년 약 1450억원을 지원한다. 배경훈 과학기술정보통신부 장관이 서울 관악구 서울대학교 반도체공동연구소를 방문해 주요연구시설을 둘러보고...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02961846645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "naver_link": "https://n.news.naver.com/mnews/article/018/0006422668?sid=102",
+     "source": "이데일리",
+     "pub": "2026-12-09T12:02+09:00",
+     "keyword": "교육부+과학",
+     "section": "정부정책동향",
+     "sub": "교육부",
+     "alt_sections": {},
+     "summary": "교육부가 반도체·로봇·이차전지 등 첨단산업 특성화대학 40곳을 선정해 2027년 약 1450억원을 지원한다고 밝혔다. 이공계 인재 양성 정책이다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "첨단산업 특성화대학에 1448억 푼다",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612091120428029"
+      },
+      {
+       "title": "내년 첨단산업 5개 분야 특성화대학 40개 사업단에 1448억 원 투입",
+       "source": "한국대학신문",
+       "link": "https://news.unn.net/news/articleView.html?idxno=602214"
+      }
+     ]
+    },
+    {
+     "title": "우수 과기인·국가과학자, 출입국 우대심사 예우 제공한다",
+     "desc": "과학기술정보통신부는 '핵심 이공계인력 출입국 우대카드 발급 등에 관한 고시'가 제정됨에 따라 10일부터 홈페이지에 출입국 우대카드 발급 안내 메뉴를 개설하고, 사전신청 접수를 시작한다고 9일 밝혔다. 현재 출입국...",
+     "link": "https://www.yna.co.kr/view/AKR20261209089500017?input=1195m",
+     "naver_link": "https://n.news.naver.com/mnews/article/001/0016488667?sid=105",
+     "source": "연합뉴스",
+     "pub": "2026-12-09T12:00+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {
+      "참고보도": "인재·채용"
+     },
+     "summary": "과기정통부가 핵심 이공계인력 출입국 우대카드 발급 고시 제정에 따라 12월 10일부터 사전 신청을 받는다고 밝혔다. 우수 과학기술인의 해외 연구활동을 지원하는 제도다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "핵심 과학기술인 출입국 우대혜택 받는다…\"수속 10분만에 끝\"",
+       "source": "동아사이언스",
+       "link": "https://www.dongascience.com/news/view/81338"
+      },
+      {
+       "title": "과학기술인이 존중받는 나라, 출입국 심사부터 국가가 예우한다",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261209000398"
+      },
+      {
+       "title": "과기정통부, 과학기술인 예우 강화…출입국 패스트트랙 확대",
+       "source": "디지털투데이",
+       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721602"
+      },
+      {
+       "title": "‘우수 과학기술인’ 출입국 심사 빨라진다…과기정통부, 우대 대상 확...",
+       "source": "KBS",
+       "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734180&ref=A"
+      },
+      {
+       "title": "우수 과학기술인 출입국 심사 10분 만에... 내년 1분기 시행",
+       "source": "한국일보",
+       "link": "https://www.hankookilbo.com/news/article/A2026120913470000715?did=NA"
+      },
+      {
+       "title": "우수 과학기술인, 내년부터 공항 출입국 10분 만에 통과",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1725002/?sc=Naver"
+      },
+      {
+       "title": "핵심 과학기술인 출입국 수속 1시간→10분 전망… 내년 1분기 시행",
+       "source": "조선비즈",
+       "link": "https://biz.chosun.com/science-chosun/science/2026/12/09/L6MA6OSZBFHO3FD7QJHJAVEYNA/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+      },
+      {
+       "title": "핵심 과학기술인도 출입국 패스트트랙…10일부터 사전 신청",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026120910512731288"
+      },
+      {
+       "title": "\"공항 수속 1시간→10분\"…과학기술인 출입국 우대 대상 대폭 확대",
+       "source": "뉴스웍스",
+       "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906033"
+      },
+      {
+       "title": "이공계 석학·리더급 과기인 출국길 빨라진다…내년 1분기 ‘패스트트랙...",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261209_0003901679"
+      },
+      {
+       "title": "핵심 이공계인력, 출입국 심사부터 예우…'패스트트랙' 이용",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/09/2026120909224178786"
+      },
+      {
+       "title": "과학기술인 공항서 '패스트트랙' 대상 확대…동반 3명까지 혜택",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/it-science/general-science/6380974"
+      }
+     ]
+    },
+    {
+     "title": "정부, 2035년까지 딥테크 유니콘 50개 육성…미래 성장동력 확보",
+     "desc": "과학기술정보통신부는 제1차 '국가창업시대 전략위원회'에서 이 같은 내용의 '7대 SEED 중심 딥테크 창업 활성화 방안'을 발표했다. 딥테크 창업은 대학과 정부출연연구기관 등의 원천기술을 기반으로 과학기술 난제...",
+     "link": "https://www.news1.kr/it-science/general-science/6381740",
+     "naver_link": "https://n.news.naver.com/mnews/article/421/0009336248?sid=105",
+     "source": "뉴스1",
+     "pub": "2026-12-09T19:07+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {
+      "유관기관동향": "정부출연연구기관"
+     },
+     "summary": "과기정통부가 국가창업시대 전략위원회에서 7대 SEED 딥테크 창업 활성화 방안을 발표했다. 2035년까지 딥테크 유니콘 50개를 육성한다는 계획이다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "2035년까지 7대 SEED 딥테크 유니콘 기업 50개 육성",
+       "source": "정책브리핑",
+       "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148977588&call_from=naver_news"
+      },
+      {
+       "title": "2035년까지 딥테크 유니콘 50개 육성···출연연·4대 과기원 창업 거점...",
+       "source": "대덕넷",
+       "link": "http://www.hellodd.com/news/articleView.html?idxno=114174"
+      },
+      {
+       "title": "범부처 창업 컨트롤타워 가동…3조원 펀드·딥테크 유니콘 육성",
+       "source": "디지털투데이",
+       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721790"
+      },
+      {
+       "title": "“AI·반도체 이을 미래 먹거리”…딥테크 유니콘 50개 키운다",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10964618?ref=naver"
+      },
+      {
+       "title": "양자·우주·바이오 등 미래 먹거리 키운다…2035년 딥테크 유니콘 50개...",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261209_0003902646"
+      },
+      {
+       "title": "과기정통부 \"2035년까지 유니콘 기업 50개 창출\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261209147800017?input=1195m"
+      },
+      {
+       "title": "2035년까지 딥테크 유니콘 50개 육성… 7대 기술 분야 창업 지원",
+       "source": "조선비즈",
+       "link": "https://biz.chosun.com/science-chosun/science/2026/12/09/XIQ43BN5EZDSBDILAXC6VEC6HE/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+      },
+      {
+       "title": "범정부 창업 컨트롤타워 가동…2035년까지 딥테크 유니콘 50곳 육성",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2659009"
+      },
+      {
+       "title": "2035년 딥테크 유니콘 50개 키운다 …15년 초장기 모험·인내자본 조성",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/future/2026/12/10/2026120914181299046"
+      },
+      {
+       "title": "“2035년 딥테크 유니콘 50곳 배출”…범정부, 창업 컨트롤타워 꾸린다",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261209000275"
+      },
+      {
+       "title": "韓총리, 첫 창업전략위 주재…\"지역 창업으로 양질 일자리 만들어야\"",
+       "source": "아주경제",
+       "link": "https://www.ajunews.com/view/20261209171910942"
+      },
+      {
+       "title": "국가창업시대전략위 첫발…지역·딥테크·학교 창업 3대 전략 가동",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261209000433"
+      }
+     ]
+    },
+    {
+     "title": "전 국민 무료 AI 시대 열린다…14일 '모두의 AI' 첫 공개",
+     "desc": "9일 정보통신기술(ICT) 업계에 따르면 과학기술정보통신부는 오는 14일 오후 서울 광진구 파이팩토리에서 모두의 AI 공개 행사를 개최한다. 사업자로 선정된 SK텔레콤과 KT, 카카오 등 3개 컨소시엄은 이날 각사가 개발한...",
+     "link": "https://www.yna.co.kr/view/AKR20261209170200017?input=1195m",
+     "naver_link": "https://n.news.naver.com/mnews/article/001/0016489985?sid=105",
+     "source": "연합뉴스",
+     "pub": "2026-12-09T18:39+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부가 14일 SK텔레콤·KT·카카오 컨소시엄과 함께 '모두의 AI' 공개 행사를 연다고 밝혔다. 전 국민 무료 AI 서비스의 첫 공개다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "SKT·KT·카카오가 만든 무료 AI…오는 14일 첫선",
+       "source": "SBS",
+       "link": "https://biz.sbs.co.kr/article_hub/20000351829?division=NAVER"
+      },
+      {
+       "title": "\"누구나 무료로 AI 쓴다\"…14일 '모두의 AI' 첫선",
+       "source": "한국경제TV",
+       "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612090202&t=NN"
+      },
+      {
+       "title": "전국민 무료 인공지능 서비스 ‘모두의 AI’ 14일 첫 공개한다",
+       "source": "중앙일보",
+       "link": "https://www.joongang.co.kr/article/25486122"
+      },
+      {
+       "title": "'모두의 AI' 14일 베일 벗는다…SKT·KT·카카오 무료 AI 첫선",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261209001233"
+      },
+      {
+       "title": "'모두의 AI' 14일 선공개…전 국민 AI 서비스 베일 벗는다",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261209_0003902647"
+      },
+      {
+       "title": "[단독] 모두의AI 14일 일반 공개…‘에이전트 슈퍼위크’ 격돌",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20124779?ref=naver"
+      }
+     ]
+    },
+    {
+     "title": "배경훈 부총리 “AI 보안 예산 확대…내년 정보보호 전환점 삼을 것”",
+     "desc": "배경훈 부총리 겸 과학기술정보통신부 장관은 9일 서울 양재 엘타워에서 열린 '2026 정보보호 산업인의 밤'에서 “내년 한 해를 대한민국 정보보호의 새로운 전환점으로 삼고자 한다”고 밝혔다. 이어 “지금까지 AI...",
+     "link": "https://www.etnews.com/20261209000283",
+     "naver_link": "https://n.news.naver.com/mnews/article/030/0003495154?sid=105",
+     "source": "전자신문",
+     "pub": "2026-12-09T18:01+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "배경훈 부총리가 2026 정보보호 산업인의 밤에서 AI 보안 예산 확대와 내년을 정보보호 전환점으로 삼겠다는 뜻을 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "배 부총리 \"내년 세계서 가장 기민하고 강건한 보안국가를\"",
+       "source": "지디넷코리아",
+       "link": "https://zdnet.co.kr/view/?no=20261209231530"
+      },
+      {
+       "title": "배경훈, 잇단 침해사고에 보안 대응 '투트랙' 전략 제시 [현장+]",
+       "source": "블로터",
+       "link": "https://www.bloter.net/news/articleView.html?idxno=680901"
+      },
+      {
+       "title": "배경훈 부총리 \"AI 활용 해킹 심화…보안 AI·투자 확대\"",
+       "source": "IT조선",
+       "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003004"
+      },
+      {
+       "title": "배경훈 부총리 “내년, 대한민국 정보보호 새로운 전환점”",
+       "source": "디지털타임스",
+       "link": "https://www.dt.co.kr/article/12099882?ref=naver"
+      },
+      {
+       "title": "배경훈 \"AI해킹 대비 부족…변수 10조개 프런티어급 모델 도전\"",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/it-science/security-hacking/6381743"
+      },
+      {
+       "title": "배경훈 \"내년 정보보호 전환점…정부가 보안기업 'VVIP 고객' 되도록 노...",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261209_0003902656"
+      },
+      {
+       "title": "배경훈 \"내년 정보보호 전환점…'AI 보안' 예산 확대\"",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=04378806645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "\"AI 보안 예산도 과감히 늘린다\"…정부, 정보보호 투자 확대",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/it-science/security-hacking/6381233"
+      },
+      {
+       "title": "과기정통부 ‘2026 정보보호 산업인의 밤’ 개최…“AI 보안 예산 확대...",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1725090/?sc=Naver"
+      },
+      {
+       "title": "과기정통부, '정보보호 산업인의 밤' 개최…AI 보안 주권 확립 강조",
+       "source": "디지털투데이",
+       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721747"
+      },
+      {
+       "title": "배경훈 부총리 \"AI 보안 예산 대폭 확대…내년 정보보호 전환점\"",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/09/2026120909510622363"
+      },
+      {
+       "title": "배경훈 \"AI 보안 예산 확대…내년 정보보호 전환점 삼을 것\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261209113800017?input=1195m"
+      }
+     ]
+    },
+    {
+     "title": "배경훈 \"2030년 글로벌 6G·AI 네트워크 시장 점유율 20% 도전\"(종합)",
+     "desc": "배경훈 부총리 겸 과학기술정보통신부 장관은 9일 인천 송도컨벤시아에서 열린 '6G 비전 페스트 2026' 6G 리더스 서밋에서 \"AI시대가 요구하는 새로운 길, 그 길이 바로 6G라고 생각한다\"며 이같은 목표를 제시했다....",
+     "link": "https://www.mt.co.kr/tech/2026/12/10/2026120914450956527",
+     "naver_link": "https://n.news.naver.com/mnews/article/008/0005453017?sid=105",
+     "source": "머니투데이",
+     "pub": "2026-12-09T16:00+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "배경훈 부총리가 2030년까지 글로벌 6G·AI 네트워크 시장 점유율 20%에 도전하겠다는 목표를 제시했다. 6G 비전 페스트 2026 리더스 서밋에서 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "\"韓 통신산업 재도약 기회… 글로벌 6G 협력 허브 도전장\"",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/10/2026120919260084466"
+      },
+      {
+       "title": "배경훈 \"CDMA 신화 6G로 잇는다\"…2030년 6G·AI망 점유율 20% 도전",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261209001240"
+      },
+      {
+       "title": "화재 감지하는 기지국…전파로 드론 추적",
+       "source": "한국경제",
+       "link": "https://www.hankyung.com/article/2026120900901"
+      },
+      {
+       "title": "AI 기지국이 현장서 로봇·차량 제어",
+       "source": "매일경제",
+       "link": "https://www.mk.co.kr/article/12230113"
+      },
+      {
+       "title": "정부, 2030년 세계 6G 시장 20% 도전…AI 기지국에 승부",
+       "source": "매일경제",
+       "link": "https://www.mk.co.kr/article/12229975"
+      },
+      {
+       "title": "정부, 2030년 글로벌 6G·AI 네트워크 점유율 20% 도전…통신사 ‘피지컬...",
+       "source": "조선일보",
+       "link": "https://www.chosun.com/economy/tech_it/2026/12/09/EHREVEERNFDJBPSYNSWTPEPXNQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
+      },
+      {
+       "title": "배경훈 부총리 \"2030년 글로벌 6G AI 네트워크 점유율 20% 도전\"",
+       "source": "지디넷코리아",
+       "link": "https://zdnet.co.kr/view/?no=20261209141059"
+      },
+      {
+       "title": "배경훈 \"2030년 글로벌 6G·AI 네트워크 시장 20% 도전\"",
+       "source": "SBS",
+       "link": "https://biz.sbs.co.kr/article_hub/20000351733?division=NAVER"
+      },
+      {
+       "title": "배경훈 부총리 “2030년까지 AI 네트워크 점유율 20% 확보”",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261209000345"
+      },
+      {
+       "title": "정부, 2030년 글로벌 6G·AI 네트워크 시장 20% 도전…기술 개발 총력",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/it-science/cc-newmedia/6381095"
+      },
+      {
+       "title": "배경훈 부총리 \"2030년까지 6G·AI 네트워크 시장 점유율 20% 도전\"",
+       "source": "아이뉴스24",
+       "link": "http://www.inews24.com/view/2035514"
+      },
+      {
+       "title": "배경훈 \"2030년 글로벌 6G 점유율 20% 도전…기업 투자 뒷받침\"",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=02925766645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "정부·산학연, 6G 향해 뛴다…배경훈 \"AI 시대 핵심 인프라\"",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026120907055479751"
+      },
+      {
+       "title": "배경훈 부총리, 6G 비전 페스트서 \"한국 통신산업, 민관 생태계 협력 통...",
+       "source": "아주경제",
+       "link": "https://www.ajunews.com/view/20261209085202494"
+      },
+      {
+       "title": "AI 네트워크의 향연…통신 3사, ‘6G 비전 페스트’ 미래 비전 밝히다",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10963604?ref=naver"
+      },
+      {
+       "title": "배경훈 부총리 \"한국을 6G 글로벌 허브로\"…산업계 협력 강조",
+       "source": "디지털투데이",
+       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721547"
+      },
+      {
+       "title": "엔비디아, 과기정통부·KT와 ‘AI 네이티브 6G’ 협력 확대",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10963643?ref=naver"
+      }
+     ]
+    },
+    {
+     "title": "AI기본법 '용어 정비·최소규제 유지' 가닥…에이전트는 현재 법제로",
+     "desc": "9일 업계·학계에 따르면 과학기술정보통신부가 이상용 건국대 교수를 의장으로 약 8개월 간 운영한 AI기본법 제도개선 연구반에서 이같은 내용을 논의했다. 이 교수와 정지은 코딧 대표, 최호웅 법무법인 덕수 변호사가...",
+     "link": "https://www.etnews.com/20261209000326",
+     "naver_link": "https://n.news.naver.com/mnews/article/030/0003495005?sid=105",
+     "source": "전자신문",
+     "pub": "2026-12-09T14:28+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부 AI기본법 제도개선 연구반에서 용어 정비와 최소규제 유지 방향이 논의됐다. 에이전트는 현행 법제로 다루는 방향이다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "'AI 데이터센터' 특례, 알박기·쪼개기 논란에…정부 \"편법 신청 차단\"",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261209_0003902493"
+      },
+      {
+       "title": "“AI 데이터센터, 더 엄격하게 따지고 주민 의견 반영하라” [포토]",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/society/society_general/1291223.html"
+      }
+     ]
+    },
+    {
+     "title": "내년 융합 원천기술 R&D에 1천300억원 투입…3대 메가 등 지원",
+     "desc": "과학기술정보통신부는 9일 서울 JW메리어트 동대문스퀘어에서 열린 '미래융합포럼'에서 이같이 밝혔다. 과기정통부는 내년 융합 신기술 육성사업인 미래유망융합기술파이오니어에 910억원을 투입하고, 3대...",
+     "link": "https://www.yna.co.kr/view/AKR20261208154600017?input=1195m",
+     "naver_link": "https://n.news.naver.com/mnews/article/001/0016488311?sid=105",
+     "source": "연합뉴스",
+     "pub": "2026-12-09T10:30+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부는 2027년 융합 원천기술 R&D에 1300억원을 투입하고, 융합 신기술 육성사업에 910억원을 배정한다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "과기정통부, 내년 융합 원천기술 개발에 1300억원 투입",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1724622/?sc=Naver"
+      },
+      {
+       "title": "과기정통부, 융합연구 투자 확대…미래 시장 개척 박차",
+       "source": "디지털투데이",
+       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721503"
+      }
+     ]
+    },
+    {
+     "title": "과기정통부, 9일 서울서 ‘2026 K-S&T 글로벌 포럼’ 개최",
+     "desc": "황성훈 과기정통부 국제협력관은 ‘K-과학기술 국제협력 촉진 전략’을 통해 올해 정책·투자 현황과 협력... 한소희 과기정통부 다자협력담당관은 한국의 과학기술 국제기구 참여 현황과 비전을 설명한다. 이후...",
+     "link": "https://www.dailian.co.kr/news/view/1724616/?sc=Naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/119/0003164152?sid=105",
+     "source": "데일리안",
+     "pub": "2026-12-09T08:02+09:00",
+     "keyword": "과기정통부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {
+      "유관기관동향": "정부출연연구기관"
+     },
+     "summary": "과기정통부와 외교부가 2026 K-S&T 글로벌 포럼을 열어 과학기술 국제협력 전략과 정책·투자 현황을 공유했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "과기정통부·외교부, 과학기술 국제협력 전략 공개…40여개국 외교단 참...",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026120908105372408"
+      },
+      {
+       "title": "정부, 주한외교관·연구자와 과학기술 국제협력 정책 공유",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261208142200017?input=1195m"
+      },
+      {
+       "title": "기술패권 시대 과학기술 외교 강화…'K-S&T 글로벌 포럼' 개최",
+       "source": "디지털투데이",
+       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721451"
+      },
+      {
+       "title": "글로벌 과학기술 미래 모색...'2026 K-S&T 글로벌 포럼' 개최",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612081555322898"
+      }
+     ]
+    }
+   ],
+   "note": null,
+   "candidates": 812
+  },
+  "유관기관동향": {
+   "items": [
+    {
+     "title": "국립부산과학관, 여성과학기술인과 지역혁신 협력 모색",
+     "desc": "이번 행사는 한국과학기술단체총연합회 부산울산지역연합회와 대한여성과학기술인회 부산울산경남 지부가 주최·주관하고 국립부산과학관이 협력해 마련했다. 고경력 여성과학기술인이 축적한 지식과 현장 경험을 지역...",
+     "link": "http://www.inews24.com/view/2035624",
+     "naver_link": "https://n.news.naver.com/mnews/article/031/0001082696?sid=102",
+     "source": "아이뉴스24",
+     "pub": "2026-12-09T20:06+09:00",
+     "keyword": "한국과학기술단체총연합회",
+     "section": "유관기관동향",
+     "sub": "과총·단체",
+     "alt_sections": {},
+     "summary": "한국과학기술단체총연합회 부산울산지역연합회와 대한여성과학기술인회 부산울산경남 지부가 국립부산과학관과 함께 고경력 여성과학기술인의 지역혁신 협력 방안을 모색하는 행사를 열었다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "여성 과학자의 경험, 지역문제 해결에 잇는다",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20124478?ref=naver"
+      }
+     ]
+    },
+    {
+     "title": "'국비 1조원' 제2우주센터 건립지로 전남광주 고흥 확정",
+     "desc": "환경영향성평가 등 인허가 절차와 기본 설계를 마치고, 2034년까지 발사장 등을 구축한다는 계획이다. 한편 우주위는 이날 위원장(대통령) 직무를 대행할 수 있는 부위원장으로 한재흥 위원(KAIST 우주연구원장)을 호선했다.",
+     "link": "https://www.yna.co.kr/view/AKR20261209146851017?input=1195m",
+     "naver_link": "https://n.news.naver.com/mnews/article/001/0016489872?sid=105",
+     "source": "연합뉴스",
+     "pub": "2026-12-09T17:26+09:00",
+     "keyword": "KAIST",
+     "section": "유관기관동향",
+     "sub": "4대 과학기술원",
+     "alt_sections": {},
+     "summary": "국가우주위원회가 제2우주센터 건립지로 전남광주 고흥을 확정하고, 2034년까지 발사장을 구축하는 계획을 의결했다고 전했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "정부정책동향",
+     "related": [
+      {
+       "title": "'제2우주센터' 건립지로 전남광주 고흥 확정",
+       "source": "한국일보",
+       "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7198129"
+      },
+      {
+       "title": "고흥 봉래면, 제2우주센터 확정…2034년 완공 추진",
+       "source": "세계일보",
+       "link": "https://www.segye.com/newsView/20261209517030?OutUrl=naver"
+      },
+      {
+       "title": "고흥서 열린 우주 역사…나로호부터 제2우주센터까지",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/local/gwangju-jeonnam/6381542"
+      },
+      {
+       "title": "제2우주센터 건립지 '고흥' 확정",
+       "source": "대전일보",
+       "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2319738"
+      },
+      {
+       "title": "제2우주센터 고흥 봉래면 확정…1조1400억 투입, 2034년 완공",
+       "source": "뉴스웍스",
+       "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906151"
+      },
+      {
+       "title": "‘제2우주센터’ 고흥 확정…1조원 들여 재사용발사체 시대 연다",
+       "source": "쿠키뉴스",
+       "link": "https://www.kukinews.com/article/view/kuk202612090223?mtm_campaign=naver"
+      },
+      {
+       "title": "연 20회 우주발사 시대 연다…제2우주센터 전남 고흥 확정",
+       "source": "뉴스토마토",
+       "link": "http://www.newstomato.com/ReadNews.aspx?no=1323643&inflow=N"
+      },
+      {
+       "title": "‘제2우주센터’, 전남광주 고흥 최종 선정…국비 1조원 투입",
+       "source": "대한경제",
+       "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091735589080695"
+      },
+      {
+       "title": "제2우주센터 건립지 고흥 확정…국가우주위 부위원장에 한재흥 KAIST 교수",
+       "source": "아주경제",
+       "link": "https://www.ajunews.com/view/20261209114028437"
+      },
+      {
+       "title": "제2우주센터 고흥 확정…\"연 20회 발사·발사비 10분의 1로\"",
+       "source": "디지털데일리",
+       "link": "https://www.ddaily.co.kr/page/view/2026120917354780585"
+      },
+      {
+       "title": "제2우주센터 전남 고흥에 짓는다…오태석 청장 “대표 우주수송 거점으...",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2658956"
+      },
+      {
+       "title": "제2우주센터 남고흥으로…2032년부터는 연 2회 발사",
+       "source": "지디넷코리아",
+       "link": "https://zdnet.co.kr/view/?no=20261209173203"
+      },
+      {
+       "title": "韓 제2우주센터도 고흥에 짓는다…'한국판 팰컨9' 발사 거점으로(종합)",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261209_0003902435"
+      },
+      {
+       "title": "제2우주센터, 전남광주통합특별시 고흥군 선정",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/10/2026120916132098079"
+      },
+      {
+       "title": "제2우주센터, 고흥에 짓는다... 스페이스X처럼 로켓 회수 목표",
+       "source": "조선일보",
+       "link": "https://www.chosun.com/economy/science/2026/12/09/CODAEKVM4BEEJEOSYIKFVZJC4U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
+      },
+      {
+       "title": "韓 우주발사 연 1회→20회 이상…발사 비용은 10분의 1로",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/it-science/general-science/6381437"
+      },
+      {
+       "title": "제2우주센터 건립지 ‘고흥’ 확정…2030년대 연 20회 발사역량 확보",
+       "source": "디지털타임스",
+       "link": "https://www.dt.co.kr/article/12099828?ref=naver"
+      },
+      {
+       "title": "제2우주센터 건립지로 전남 고흥 확정",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=04241046645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "\"이르면 2033년부터 국내서 연 20회 이상 로켓 발사\"",
+       "source": "동아사이언스",
+       "link": "https://www.dongascience.com/news/view/81339"
+      },
+      {
+       "title": "제2우주센터 고흥 봉래면 확정…2035년 연 20회 발사 역량 갖춘다",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026120911263956036"
+      }
+     ]
+    },
+    {
+     "title": "화학연, 서울대-용인대와 손잡고 화학안전 전문가 키운다",
+     "desc": "한국화학연구원은 서울대학교 보건대학원과 용인대학교 AI바이오융합대학이 공동 운영하는 화학물질 안전관리 특성화대학원(화특대)과 손잡고 화학안전 분야 현장 중심 전문인력 양성을 추진한다고 9일 밝혔다. 세...",
+     "link": "https://www.news1.kr/local/daejeon-chungnam/6381488",
+     "naver_link": "https://n.news.naver.com/mnews/article/421/0009335974?sid=102",
+     "source": "뉴스1",
+     "pub": "2026-12-09T16:35+09:00",
+     "keyword": "한국화학연구원",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "한국화학연구원이 서울대 보건대학원, 용인대 AI바이오융합대학과 손잡고 화학안전 분야 현장 중심 전문인력 양성을 추진한다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "화학안전 전문가 키운다···화학연·서울대·용인대 '맞손'",
+       "source": "대덕넷",
+       "link": "http://www.hellodd.com/news/articleView.html?idxno=114175"
+      },
+      {
+       "title": "화학연, 화학안전 전문인력 양성 나선다",
+       "source": "금강일보",
+       "link": "https://www.ggilbo.com/news/articleView.html?idxno=1198530"
+      },
+      {
+       "title": "“AI로 화학물질 위험 예측”…화학硏·서울대·용인대, 전문인력 양성...",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10963560?ref=naver"
+      }
+     ]
+    },
+    {
+     "title": "“출발지 달라도 우린 하나”…UST ‘One-Connect’ 페스티벌",
+     "desc": "한국어 말하기 경진대회에서는 한국화학연구원 스쿨의 베트남 출신 응히아 쑤언 당(Nghia Xuan Dang) 박사과정생이 ‘한국어를 배운 여정과 UST와의 우연한 만남’을 주제로 발표해 최우수상을 받았다. 초청강연에...",
+     "link": "https://www.joongang.co.kr/article/25486046",
+     "naver_link": "https://n.news.naver.com/mnews/article/025/0003571300?sid=101",
+     "source": "중앙일보",
+     "pub": "2026-12-09T16:10+09:00",
+     "keyword": "한국화학연구원",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "UST가 16개국 학생과 동문이 참여한 'One-Connect 페스티벌'을 개최해 한국어 말하기 대회 등을 진행했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "16개국 학생·동문 250여명 화합...UST 'One-커넥트 페스티벌' 개최",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261209000493"
+      },
+      {
+       "title": "23개 국가연구소·16개국 과학인재 뭉쳤다",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10963945?ref=naver"
+      }
+     ]
+    },
+    {
+     "title": "정우식 원자력연 원장 \"차세대 원자로 연구 실용에 방점\"",
+     "desc": "취임 3개월 차인 정 원장은 서울대 원자핵공학과를 졸업하고 KAIST에서 원자력공학 석·박사 학위를 받았다. 한국원자력연구원 책임연구원을 거쳐 2014년부터 세종대 양자원자력공학과 교수로 재직했다. 한때...",
+     "link": "https://zdnet.co.kr/view/?no=20261209153056",
+     "naver_link": "https://n.news.naver.com/mnews/article/092/0002448901?sid=105",
+     "source": "지디넷코리아",
+     "pub": "2026-12-09T15:31+09:00",
+     "keyword": "KAIST",
+     "section": "유관기관동향",
+     "sub": "4대 과학기술원",
+     "alt_sections": {},
+     "summary": "한국원자력연구원 정우식 원장이 취임 3개월 차에 차세대 원자로 연구의 실용화에 중점을 두겠다는 방향을 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "UNIST, AI·로봇으로 24시간 실험하는 '자율실험실' 개소",
+     "desc": "바이오·화학 자율실험실 2곳…40억원 들여 첨단 장비 갖춰 울산과학기술원(UNIST)은 인공지능(AI)과 로봇으로 24시간 실험할 수 있는 자율실험실을 개소했다고 9일 밝혔다. UNIST는 이날 제4공학관에서 '오토노머스 랩...",
+     "link": "https://www.yna.co.kr/view/AKR20261209119100057?input=1195m",
+     "naver_link": "https://n.news.naver.com/mnews/article/001/0016489446?sid=105",
+     "source": "연합뉴스",
+     "pub": "2026-12-09T15:13+09:00",
+     "keyword": "UNIST",
+     "section": "유관기관동향",
+     "sub": "4대 과학기술원",
+     "alt_sections": {},
+     "summary": "UNIST가 AI와 로봇으로 24시간 실험하는 바이오·화학 자율실험실을 개소했다고 밝혔다. 장비 구축에 40억원이 투입됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "UNIST '24시간 자율실험실' 개소···신약·신소재 후보 찾는다",
+       "source": "대덕넷",
+       "link": "http://www.hellodd.com/news/articleView.html?idxno=114171"
+      },
+      {
+       "title": "'신약부터 배터리 소재까지'…UNIST '오토노머스 랩' 구축",
+       "source": "노컷뉴스",
+       "link": "https://www.nocutnews.co.kr/news/6619548?utm_source=naver&utm_medium=article&utm_campaign=20261209165803"
+      },
+      {
+       "title": "UNIST, ‘24시간 자율실험실’ 문 열어",
+       "source": "국민일보",
+       "link": "https://www.kmib.co.kr/article/20261209501589"
+      },
+      {
+       "title": "UNIST, '24시간 로봇 실험실' 개소… 지역 신약·소재 개발 날개",
+       "source": "한국일보",
+       "link": "https://www.hankookilbo.com/news/article/A2026120910310003811?did=NA"
+      },
+      {
+       "title": "AI·로봇이 밤새 실험…UNIST ‘24시간 자율실험실’ 개소",
+       "source": "매일경제",
+       "link": "https://www.mk.co.kr/article/12229915"
+      },
+      {
+       "title": "AI·로봇이 24시간 알아서 실험…UNIST, 자율실험실 개소",
+       "source": "문화일보",
+       "link": "https://www.munhwa.com/article/11637340?ref=naver"
+      }
+     ]
+    },
+    {
+     "title": "6개 출연硏, 국가전략기술 R&D 투자 해법 찾는다",
+     "desc": "한국생명공학연구원은 오는 10일 고려대학교에서 ‘출연연 국가기술전략센터 공동 특별세션’을 개최한다고 밝혔다. ‘2026 기술경영경제학회 동계학술대회’와 연계해 열리는 이번 행사는 6개 국가기술전략센터가...",
+     "link": "https://biz.heraldcorp.com/article/10963627?ref=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/016/0002734493?sid=105",
+     "source": "헤럴드경제",
+     "pub": "2026-12-09T10:22+09:00",
+     "keyword": "한국생명공학연구원",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "6개 출연연이 고려대에서 열리는 '출연연 국가기술전략센터 공동 특별세션'에서 국가전략기술 R&D 투자 방안을 논의한다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "고등과학원 연구진, 국제 단백질 구조예측대회 3개 분야 1위",
+     "desc": "고등과학원은 주기형·유제중 교수 연구팀이 국제 단백질 구조 예측 대회 'CASP'에서 3개 부문 세계 1위, 1개 부문 세계 2위에 올랐다고 9일 밝혔다. CASP는 전 세계 연구진이 개발한 생체분자 구조예측 기술을 검증하는 최고...",
+     "link": "https://www.yna.co.kr/view/AKR20261209057000017?input=1195m",
+     "naver_link": "https://n.news.naver.com/mnews/article/001/0016488221?sid=105",
+     "source": "연합뉴스",
+     "pub": "2026-12-09T10:14+09:00",
+     "keyword": "고등과학원",
+     "section": "유관기관동향",
+     "sub": "기타 유관기관",
+     "alt_sections": {},
+     "summary": "고등과학원 주기형·유제중 교수 연구팀이 국제 단백질 구조 예측 대회 CASP에서 3개 부문 1위, 1개 부문 2위를 차지했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "“韓 연구진 일냈다”…생체분자 구조예측, 세계 1위 석권",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10963734?ref=naver"
+      }
+     ]
+    },
+    {
+     "title": "한국연구재단, 정책자문위원 4명 신규 위촉…11명에서 15명으로",
+     "desc": "한국연구재단(이사장 홍원화)은 지난 4일 서울 코리아나 호텔에서 '제5기 NRF 정책자문위원회 3차 회의'를 열고 창립 50주년 기념사업의 기획 방향과...",
+     "link": "https://news.unn.net/news/articleView.html?idxno=602206",
+     "naver_link": "https://news.unn.net/news/articleView.html?idxno=602206",
+     "source": "한국대학신문",
+     "pub": "2026-12-09T09:16+09:00",
+     "keyword": "한국연구재단",
+     "section": "유관기관동향",
+     "sub": "기타 유관기관",
+     "alt_sections": {},
+     "summary": "한국연구재단이 제5기 정책자문위원회 회의에서 정책자문위원 4명을 신규 위촉해 위원 수를 11명에서 15명으로 늘렸다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "DGIST, 80억 투입 '차세대 통합정보시스템' 구축 착수…자체 AI 플랫폼과...",
+     "desc": "디지스트(DGIST·총장 이건우)가 오는 2028년 10월까지 향후 2년간 80억 원을 투입해 학사·연구·행정 전반을... DGIST는 지난 8일, 착수보고회를 열고 사업 목표와 추진 전략, 단계별 구축 방안 및 진행 절차를 공유했다. 이번...",
+     "link": "https://www.etnews.com/20261209000033",
+     "naver_link": "https://n.news.naver.com/mnews/article/030/0003494735?sid=102",
+     "source": "전자신문",
+     "pub": "2026-12-09T09:03+09:00",
+     "keyword": "DGIST",
+     "section": "유관기관동향",
+     "sub": "4대 과학기술원",
+     "alt_sections": {},
+     "summary": "DGIST가 2028년 10월까지 80억원을 투입해 학사·연구·행정 전반의 차세대 통합정보시스템을 구축하는 사업에 착수했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "DGIST, 80억원 투입 차세대 통합정보시스템 구축",
+       "source": "대경일보",
+       "link": "https://www.dkilbo.com/news/articleView.html?idxno=563894"
+      },
+      {
+       "title": "DGIST, 80억 원 투입해 '차세대 통합정보시스템' 구축 본격 착수",
+       "source": "BBS",
+       "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123804"
+      },
+      {
+       "title": "토마토시스템, DGIST 대학 정보시스템 전면 재구축…AI 연계 강화",
+       "source": "지디넷코리아",
+       "link": "https://zdnet.co.kr/view/?no=20261209143617"
+      },
+      {
+       "title": "토마토시스템, DGIST 차세대 통합정보시스템 구축 착수",
+       "source": "BBS",
+       "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123674"
+      },
+      {
+       "title": "DGIST, 차세대 통합정보시스템 구축... \"맞춤형 서비스 제공\"",
+       "source": "한국일보",
+       "link": "https://www.hankookilbo.com/news/article/A2026120910000003765?did=NA"
+      },
+      {
+       "title": "DGIST, 80억 원 투입해 차세대 통합정보시스템 구축...AI가 학사·연구·...",
+       "source": "프레시안",
+       "link": "https://www.pressian.com/pages/articles/2026120909494488494?utm_source=naver&utm_medium=search"
+      },
+      {
+       "title": "업무 효율성·정보서비스 편의성 강화…DGIST, ‘차세대 통합정보시스템...",
+       "source": "문화일보",
+       "link": "https://www.munhwa.com/article/11637345?ref=naver"
+      },
+      {
+       "title": "토마토시스템, DGIST 차세대 통합정보시스템 구축 본격 착수",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/stock/2026/12/09/2026120908345551076"
+      },
+      {
+       "title": "토마토시스템, DGIST 통합정보시스템 구축 착수보고회",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261209_0003901193"
+      }
+     ]
+    }
+   ],
+   "note": null,
+   "candidates": 242
+  },
+  "여성과학기술인": {
+   "items": [
+    {
+     "title": "“하원엔 美 민주주의 심장이 뛰고 있다”… ‘의정 생활 40년’ 낸시 펠...",
+     "desc": "그렇게 대리석·유리 천장은 깨졌습니다.” 여성 최초로 미국 연방 하원의장(권력 서열 3위)을 지낸 낸시 펠로시(86) 의원이 8일 워싱턴DC 연방 의사당 본회의장에서 가진 고별 연설로 40년 의정 생활을 마무리했다. 민주당...",
+     "link": "https://www.chosun.com/international/us/2026/12/10/EHCNX3TM5RBZJI3M6CP6HM4ZWE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "naver_link": "https://n.news.naver.com/mnews/article/023/0004014476?sid=104",
+     "source": "조선일보",
+     "pub": "2026-12-10T00:41+09:00",
+     "keyword": "여성 최초",
+     "section": "여성과학기술인",
+     "sub": "여성 과학자·연구자",
+     "alt_sections": {},
+     "summary": "그렇게 대리석·유리 천장은 깨졌습니다.” 여성 최초로 미국 연방 하원의장(권력 서열 3위)을 지낸 낸시 펠로시(86) 의원이 8일 워싱턴DC 연방 의사당 본회의장…",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "문혁수 LG이노텍 사장·임혜숙 이대 교수, 해동상 수상",
+     "desc": "국내 여성 최초로 국제전기전자공학회(IEEE) 석학회원(Fellow)에 선정됐으며, 제50대 대한전자공학회장과 과학기술정보통신부 장관을 지내며 과학기술과 정보통신 산업 발전에 기여했다. 임혜숙 이화여자대학교 교수...",
+     "link": "https://zdnet.co.kr/view/?no=20261209132739",
+     "naver_link": "https://n.news.naver.com/mnews/article/092/0002448874?sid=105",
+     "source": "지디넷코리아",
+     "pub": "2026-12-09T14:36+09:00",
+     "keyword": "여성 최초",
+     "section": "여성과학기술인",
+     "sub": "여성 과학자·연구자",
+     "alt_sections": {},
+     "summary": "LG이노텍 문혁수 사장과 임혜숙 이화여대 교수가 해동상을 수상했다. 임 교수는 국내 여성 최초로 IEEE 석학회원(Fellow)에 선정됐고, 대한전자공학회장과 과학기술정보통신부 장관을 지낸 이력이 소개됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "LG이노텍 문혁수 사장, 제36회 해동기술상 수상",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261209058900003?input=1195m"
+      }
+     ]
+    },
+    {
+     "title": "LG이노텍 문혁수 사장, 제36회 해동기술상 수상",
+     "desc": "임 교수는 차세대 네트워크 시스템의 핵심 기반 기술과 하드웨어 구현 분야에서 선도적인 연구를 수행해 왔으며, 그 우수성을 인정받아 국내 여성 최초로 IEEE 펠로우로 선정됐다. 해동젊은공학인상의 학술 부문에는...",
+     "link": "https://www.yna.co.kr/view/AKR20261209058900003?input=1195m",
+     "naver_link": "https://n.news.naver.com/mnews/article/001/0016489005?sid=101",
+     "source": "연합뉴스",
+     "pub": "2026-12-09T14:00+09:00",
+     "keyword": "여성 최초",
+     "section": "여성과학기술인",
+     "sub": "여성 과학자·연구자",
+     "alt_sections": {},
+     "summary": "임 교수는 차세대 네트워크 시스템의 핵심 기반 기술과 하드웨어 구현 분야에서 선도적인 연구를 수행해 왔으며, 그 우수성을 인정받아 국내 여성 최초로 IEEE 펠로…",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "문혁수 LG이노텍 사장·임혜숙 이대 교수, 해동상 수상",
+       "source": "지디넷코리아",
+       "link": "https://zdnet.co.kr/view/?no=20261209132739"
+      }
+     ]
+    }
+   ],
+   "note": null,
+   "candidates": 18
+  },
+  "참고보도": {
+   "items": [
+    {
+     "title": "한준호 행안장관 후보자 오늘 인사청문회…경력 부풀리기·채용 의혹 도...",
+     "desc": "한준호 더불어민주당 의원이 16일 오후 서울 여의도 국회 과학기술정보방송통신위원회에서 열린... 한 후보자는 지난 7일 학력 누락 논란에 대해 공개 사과했지만 이후에도 육아휴직 중 해외 유학과 학창 시절 수상 경력 등...",
+     "link": "https://www.newspim.com/news/view/20261209001046",
+     "naver_link": "https://www.newspim.com/news/view/20261209001046",
+     "source": "뉴스핌",
+     "pub": "2026-12-10T06:00+09:00",
+     "keyword": "육아+과학기술",
+     "section": "참고보도",
+     "sub": "일·가정양립",
+     "alt_sections": {},
+     "summary": "행정안전부 장관 후보자의 인사청문회를 앞두고 학력 누락 논란과 육아휴직 중 해외 유학 사안이 쟁점으로 떠올랐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "한준호, 학력·이력 논란 해소할까…오늘 청문회 개최",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261209_0003901840"
+      },
+      {
+       "title": "국힘 \"탄핵사유, 모조리 궤변\"…개혁신당과 오늘 공동성명[오늘아침]",
+       "source": "노컷뉴스",
+       "link": "https://www.nocutnews.co.kr/news/6619008?utm_source=naver&utm_medium=article&utm_campaign=20261209074458"
+      }
+     ]
+    },
+    {
+     "title": "내년에만 3000억 투입…공공기관 2차 지방이전·금융위 세종행 등 본격...",
+     "desc": "정부가 공공기관 통폐합과 2차 지방이전, 금융위원회 등 정부기관의 세종 이전을 위해 내년 예산에 약 3000억 원을 편성했다. 공공기관 2차 지방이전은 수도권 선도 기관부터 시작하고, 금융위는 내년 하반기 세종...",
+     "link": "https://www.news1.kr/economy/trend/6380063",
+     "naver_link": "https://n.news.naver.com/mnews/article/421/0009336497?sid=101",
+     "source": "뉴스1",
+     "pub": "2026-12-10T06:00+09:00",
+     "keyword": "공공기관+통폐합",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "정부가 공공기관 통폐합과 2차 지방이전, 금융위원회 세종 이전을 위해 내년 예산에 약 3000억 원을 편성했다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "[단독] 공공기관 2차이전 내주 발표…먼저 옮기면 이주비용 지원",
+       "source": "매일경제",
+       "link": "https://www.mk.co.kr/article/12230264"
+      },
+      {
+       "title": "公기관 떠난 수도권 땅에 공공주택 짓는다",
+       "source": "매일경제",
+       "link": "https://www.mk.co.kr/article/12230213"
+      },
+      {
+       "title": "울산, 공공기관 유치에 ‘가족 정착’ 카드…거리 열세 넘는다",
+       "source": "뉴스토마토",
+       "link": "http://www.newstomato.com/ReadNews.aspx?no=1323606&inflow=N"
+      }
+     ]
+    },
+    {
+     "title": "中 지방정부의 파격 지원…도시 전체가 'AI 실험실'로 테크 생태계 구축",
+     "desc": "지난 1일 찾은 중국 광둥성 광저우시 황푸구 산업혁신 전시관에 각종 기술 특허증과 노벨상 수상자를 비롯한 해외 석학, 중국 원사급 연구자 등 주요 과학기술 인재들의 사진이 전시돼 있다. 황푸구는 국내외 우수...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01210326645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "naver_link": "https://n.news.naver.com/mnews/article/018/0006423068?sid=101",
+     "source": "이데일리",
+     "pub": "2026-12-10T05:02+09:00",
+     "keyword": "과학기술인재",
+     "section": "참고보도",
+     "sub": "인재·채용",
+     "alt_sections": {},
+     "summary": "중국 광둥성 광저우시 황푸구가 지방정부의 파격 지원으로 도시 전체를 AI 실험장으로 만들어 테크 생태계를 구축하고 있다고 보도했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "철도 노사, 총파업 9시간 전 극적 쟁점합의…10일 열차 정상운행(종합)",
+     "desc": "노조는 합의 직후 보도자료를 내고 \"핵심 쟁점이던 안전 인력 충원, 승진제도 개선, 2인 1실 지침 철회, 숙소... 정부의 '공공기관 정원 1% 감축안' 폐기도 노조는 요구해왔다. 노조는 또 수도권광역급행철도(GTX)-B 노선 차량...",
+     "link": "https://www.yna.co.kr/view/AKR20261210000251063?input=1195m",
+     "naver_link": "https://n.news.naver.com/mnews/article/001/0016490125?sid=102",
+     "source": "연합뉴스",
+     "pub": "2026-12-10T00:54+09:00",
+     "keyword": "공공기관+지침",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "철도 노사가 총파업 예고 직전 안전 인력 충원, 승진제도 개선, 2인 1실 지침 철회 등에 잠정 합의해 열차가 정상 운행된다. 노조는 정부의 공공기관 정원 1% 감축안 폐기도 요구했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "철도노조, 총파업 예고 9시간 앞두고 유보…출근길 정상 운행",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1725421/?sc=Naver"
+      },
+      {
+       "title": "국민 볼모 '벼랑 끝 협상' 또 반복 … 코레일 노사, 파업 직전 극적 봉합",
+       "source": "뉴데일리경제",
+       "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050011.html"
+      },
+      {
+       "title": "철도노사, 파업 앞두고 임단협 잠정합의...열차 정상 운행",
+       "source": "여성신문",
+       "link": "https://www.womennews.co.kr/news/articleView.html?idxno=285517"
+      },
+      {
+       "title": "철도 노사, 교섭 타결로 총파업 유보…오늘 열차 정상 운행",
+       "source": "쿠키뉴스",
+       "link": "https://www.kukinews.com/article/view/kuk202612100006?mtm_campaign=naver"
+      },
+      {
+       "title": "철도노조 총파업 유보…막판 잠정합의로 열차 정상 운행",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10964768?ref=naver"
+      },
+      {
+       "title": "철도 노사 쟁점 합의… 10일 총파업 유보, 모든 열차 정상 운행",
+       "source": "국민일보",
+       "link": "https://www.kmib.co.kr/article/20261210500019"
+      },
+      {
+       "title": "철도 노사, 교섭 타결로 파업 유보…교통대란 피했다(종합2보)",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261210_0003902789"
+      },
+      {
+       "title": "철도 노사, 인력 충원 등 ‘합의’…철도노조 10일 총파업 ‘유보’",
+       "source": "서울신문",
+       "link": "https://www.seoul.co.kr/news/society/2026/12/10/20261210500002?wlog_tag3=naver"
+      },
+      {
+       "title": "철도 노사, 줄다리기 교섭 끝 쟁점 합의…10일 총파업 유보",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10964722?ref=naver"
+      },
+      {
+       "title": "철도노사 극적 합의에 총파업 유보…KTX·전철 정상운행(종합)",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=01085686645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "자정 5분 전 극적 합의…철도노조 총파업 유보, 10일 열차 정상 운행",
+       "source": "매일신문",
+       "link": "https://www.imaeil.com/page/view/2026121000015631395"
+      },
+      {
+       "title": "'철도파업 D-1' 노사, 인력 충원·숙소 지침 등 놓고 막판 교섭",
+       "source": "노컷뉴스",
+       "link": "https://www.nocutnews.co.kr/news/6619399?utm_source=naver&utm_medium=article&utm_campaign=20261209153002"
+      }
+     ]
+    },
+    {
+     "title": "“역시 이공계가 대세”…30대그룹 R&D 담당 임원 10년간 42%↑",
+     "desc": "국내 30대 그룹의 기술·연구 담당 임원이 최근 10년간 500명 넘게 증가한 것으로 나타났다. 전체 임원에서 차지하는 비중도 13.9%에서 17.9%로 4%포인트 확대됐다. 반면 경영·기획과 영업·마케팅 임원 비중은...",
+     "link": "https://www.munhwa.com/article/11637548?ref=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/021/0002838903?sid=101",
+     "source": "문화일보",
+     "pub": "2026-12-09T22:18+09:00",
+     "keyword": "이공계",
+     "section": "참고보도",
+     "sub": "인재·채용",
+     "alt_sections": {},
+     "summary": "국내 30대 그룹의 기술·연구 담당 임원이 최근 10년간 500명 넘게 늘었고, 전체 임원 중 비중이 13.9%에서 17.9%로 확대됐다고 전했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "11년 만의 귀환 과학자의 '일성' \"설계도 넘어 실제 원자로로\"",
+     "desc": "원장직에 지원하기로 결정을 내린 뒤 어떤 비전을 제시할지 고심을 반복했다. 오랜 고민 끝에 새로운 일을 벌이기보다 그동안 쌓아온 연구성과를 제대로 완성하기로 마음먹었다. 정우식 신임...",
+     "link": "http://www.hellodd.com/news/articleView.html?idxno=114179",
+     "naver_link": "http://www.hellodd.com/news/articleView.html?idxno=114179",
+     "source": "대덕넷",
+     "pub": "2026-12-09T19:06+09:00",
+     "keyword": "대덕넷",
+     "section": "참고보도",
+     "sub": "주요 과학매체",
+     "alt_sections": {},
+     "summary": "11년 만에 연구현장에 복귀한 과학자가 원장 직에 지원하며 설계도를 넘어 실제 원자로 완성을 목표로 하겠다는 비전을 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "[단독] 국책은행 보험 자회사 IBK연금·KDB생명 합친다",
+     "desc": "정부는 지난 9월 공공기관의 유사·중복 기능 일원화와 자회사 통폐합 등을 통해 총 109개 기관을 감축하겠다고 발표했다. 합병이 성사되면 산은은 보험사 경영 부담을 털고 국민성장펀드 운용과 첨단산업 투자 등...",
+     "link": "https://www.hankyung.com/article/2026120901381",
+     "naver_link": "https://n.news.naver.com/mnews/article/015/0005363858?sid=101",
+     "source": "한국경제",
+     "pub": "2026-12-09T17:45+09:00",
+     "keyword": "공공기관+통폐합",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "정부의 공공기관 109개 감축 계획에 따라 국책은행 IBK연금보험과 KDB생명의 합병이 추진된다는 단독 보도다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "[단독] 매각 대신 합병…자산 27조 국책보험사 생기나",
+       "source": "한국경제",
+       "link": "https://www.hankyung.com/article/2026120901041"
+      },
+      {
+       "title": "[단독] 국책銀 보험 자회사 합친다…IBK연금보험·KDB생명 합병 추진",
+       "source": "한국경제",
+       "link": "https://www.hankyung.com/article/202612087041r"
+      }
+     ]
+    },
+    {
+     "title": "‘정상가족’ 틀 넘어 비혼·동거까지… 성평등·가족정책 연구 기반 넓...",
+     "desc": "이번 심포지엄은 한국가족패널조사의 추진 배경과 주요 내용을 소개하고, 예비조사(2024~2025년) 자료를 활용한 다양한 연구를 통해 가족형성과 출산의향, 세대 간 관계, 일·가정 양립 등 주요 정책현안을 살펴보기 위해...",
+     "link": "https://www.womennews.co.kr/news/articleView.html?idxno=285466",
+     "naver_link": "https://n.news.naver.com/mnews/article/310/0000142493?sid=102",
+     "source": "여성신문",
+     "pub": "2026-12-09T13:44+09:00",
+     "keyword": "일가정양립+연구",
+     "section": "참고보도",
+     "sub": "일·가정양립",
+     "alt_sections": {},
+     "summary": "한국가족패널조사의 추진 배경과 예비조사 자료를 소개하는 심포지엄이 열려, 가족형성·출산의향·일·가정 양립 등 가족정책 연구 기반 확대를 다뤘다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "“차별·혐오, 개인 아닌 사회구조 문제”",
+     "desc": "노동조합에는 단체협약 내 성평등 조항 마련, 직장 내 성희롱·괴롭힘 대응, 의사결정 구조의 성별 대표성 확대와 함께 돌봄·노동시간 개선, 성별 임금격차 해소, 조합 내 혐오 표현 대응을 주문했다. 그는 “차별과...",
+     "link": "https://www.naeil.com/news/read/611705?ref=naver",
+     "naver_link": "https://www.naeil.com/news/read/611705?ref=naver",
+     "source": "내일신문",
+     "pub": "2026-12-09T13:04+09:00",
+     "keyword": "성별 임금격차",
+     "section": "참고보도",
+     "sub": "다양성·포용",
+     "alt_sections": {},
+     "summary": "노동조합 차원의 성평등 조항, 성희롱·괴롭힘 대응, 성별 임금격차 해소 등 차별·혐오를 사회구조 문제로 보고 접근해야 한다는 주장을 전했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "\"이과인데 과탐 안 봐요\"… 주요대 자연계열 지원자 절반 넘게 '사탐' 선...",
+     "desc": "대학들이 과학탐구 선택자에게 가산점을 주며 이공계 수험생을 붙잡으려 했으나, 사회탐구 쏠림 현상을 막지 못했다. 9일 진학사가 경희대·고려대·서강대·서울시립대·성균관대·연세대·이화여대·중앙대·한양대...",
+     "link": "https://www.fnnews.com/news/202612091048575368",
+     "naver_link": "https://n.news.naver.com/mnews/article/014/0005616489?sid=102",
+     "source": "파이낸셜뉴스",
+     "pub": "2026-12-09T10:51+09:00",
+     "keyword": "이공계",
+     "section": "참고보도",
+     "sub": "인재·채용",
+     "alt_sections": {},
+     "summary": "진학사 분석에 따르면 주요대 자연계열 지원자의 절반 넘게가 사회탐구를 선택했다. 대학들의 과탐 가산점에도 이공계 쏠림은 막지 못했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 77
+  },
+  "기고칼럼": {
+   "items": [
+    {
+     "title": "[시론] 美 ‘국가안보科技전략’ 연계 모색해야",
+     "desc": "이투데이=최기일 상지대 군사학과 교수/한국방위산업연구소장 | 미국 백악관 과학기술정책실(OSTP)은 2025년 발표된 국가안보전략(NSS)을 뒷받침하기 위해 ‘국가안보과학기술전략(NSSTS: National Security Science & Technology...",
+     "link": "https://www.etoday.co.kr/news/view/2659014",
+     "naver_link": "https://www.etoday.co.kr/news/view/2659014",
+     "source": "이투데이",
+     "pub": "2026-12-10T06:02+09:00",
+     "keyword": "시론+과학기술",
+     "section": "기고칼럼",
+     "sub": "과학기술 칼럼·기고",
+     "alt_sections": {},
+     "summary": "미국 백악관 과학기술정책실(OSTP)이 국가안보전략을 뒷받침하기 위해 마련한 국가안보과학기술전략을 소개하며, 한국도 이와 연계한 전략 모색이 필요하다고 주장했다.",
+     "importance": "★☆☆",
+     "author": "최기일 상지대 군사학과 교수",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "[기고] 피지컬 AI 주도권의 열쇠, 광융합기술",
+     "desc": "연구개발 단계부터 공급 기업과 수요 기업이 함께 성능을 검증하는 실증 기반을 넓혀야 한다. 한국광기술원은 지난 25년간 광소재·부품부터 반도체와 디스플레이에 이르기까지 광융합기술 연구개발과 기업 지원을...",
+     "link": "https://www.naeil.com/news/read/611688?ref=naver",
+     "naver_link": "https://www.naeil.com/news/read/611688?ref=naver",
+     "source": "내일신문",
+     "pub": "2026-12-09T13:00+09:00",
+     "keyword": "기고+연구개발",
+     "section": "기고칼럼",
+     "sub": "과학기술 칼럼·기고",
+     "alt_sections": {},
+     "summary": "피지컬 AI 경쟁에서 광융합기술이 핵심이며, 연구개발 단계부터 공급·수요 기업이 함께 성능을 검증하는 실증 기반을 넓혀야 한다고 제언했다.",
+     "importance": "★☆☆",
+     "author": "한국광기술원 (필자 미상)",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 11
+  }
+ }
+}
