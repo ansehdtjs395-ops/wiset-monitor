@@ -1,0 +1,1094 @@
+{
+ "generated": "2026-12-11T07:30:58.310060+09:00",
+ "start": "2026-12-10T07:30:44+09:00",
+ "end": "2026-12-11T07:30:58.310060+09:00",
+ "window_label": "12/10(목) 07:30 ~ 12/11(금) 07:30",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input": 167798,
+  "output": 32972,
+  "cache_read": 43827,
+  "cache_write": 6261,
+  "calls": 8,
+  "max_prompt": 73948,
+  "cost": 0.034486695000000005,
+  "cost_usd": 0.03449
+ },
+ "sections": {
+  "WISET 직접 언급": {
+   "items": [
+    {
+     "title": "한국인터넷진흥원, 과기정통부 공공기관 브랜드평판 1위…연구재단 2위",
+     "desc": "한국여성과학기술인육성재단, 안전성평가연구소, 정보통신산업진흥원 순이었다. 이번 조사는 과학기술정보통신부 공공기관 29곳을 대상으로 참여지수와 미디어지수, 소통지수, 커뮤니티지수, 사회공헌지수를...",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513182",
+     "naver_link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513182",
+     "source": "핀포인트뉴스",
+     "pub": "2026-12-11T07:08+09:00",
+     "keyword": "여성과학기술인육성재단",
+     "section": "WISET 직접 언급",
+     "sub": "WISET 관련",
+     "alt_sections": {
+      "정부정책동향": "과학기술정보통신부",
+      "유관기관동향": "정부출연연구기관"
+     },
+     "summary": "한국인터넷진흥원이 과기정통부 공공기관 브랜드평판 1위를 차지했고, 한국여성과학기술인육성재단이 상위권에 올랐다. 29개 기관을 참여·미디어·소통·커뮤니티 지수로 평가했다.",
+     "importance": "★★★",
+     "author": "",
+     "move_to": "유관기관동향",
+     "related": []
+    },
+    {
+     "title": "중국 서부는 어떻게 동부를 위한 ‘저탄소 변방’이 되었나",
+     "desc": "한국여성과학기술인육성재단 이사. 고려대 사학과와 하버드대 과학사학과에서 수학했고, 포항공대 인문사회학부 교수 및 박태준미래전략연구소 부소장을 역임했다. 과학사학, 과학기술학(STS), 과학기술정책학을...",
+     "link": "https://www.hani.co.kr/arti/opinion/column/1291522.html",
+     "naver_link": "https://n.news.naver.com/mnews/article/028/0002836380?sid=110",
+     "source": "한겨레",
+     "pub": "2026-12-11T05:02+09:00",
+     "keyword": "여성과학기술인육성재단",
+     "section": "WISET 직접 언급",
+     "sub": "WISET 관련",
+     "alt_sections": {},
+     "summary": "한국여성과학기술인육성재단 이사가 쓴 기고로, 중국 서부가 동부를 위한 저탄소 변방이 된 과정을 다룬다. 필자는 과학사학과 과학기술학을 연구해 온 학자다.",
+     "importance": "★★★",
+     "author": "한국여성과학기술인육성재단 이사",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 2
+  },
+  "정부정책동향": {
+   "items": [
+    {
+     "title": "스토킹 터진 公기관, 재발방지대책 제출 후에는 '나 몰라라'",
+     "desc": "10일 파이낸셜뉴스 취재를 종합하면 성평등가족부는 공공기관 내 성희롱·성폭력 사건에 대해서는 재발방지대책을 제출받아 관리하고 있지만 스토킹 단독 사건은 제출 대상에 포함하지 않고 있다. 현행 성폭력방지법은...",
+     "link": "https://www.fnnews.com/news/202612101839049163",
+     "naver_link": "https://n.news.naver.com/mnews/article/014/0005617580?sid=102",
+     "source": "파이낸셜뉴스",
+     "pub": "2026-12-10T18:39+09:00",
+     "keyword": "성평등가족부",
+     "section": "정부정책동향",
+     "sub": "성평등가족부·여성가족부",
+     "alt_sections": {},
+     "summary": "성평등가족부는 공공기관 성희롱·성폭력 사건의 재발방지대책을 관리하지만 스토킹 단독 사건은 제출 대상에서 빠져 있다고 취재됐다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "기관 내 스토킹 재발방지대책 의무화했지만…이행 점검은 '사각지대'",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612091531569275"
+      }
+     ]
+    },
+    {
+     "title": "맞벌이 돌봄 공백 메우는 '7 to 7'…李, 기존 사업과 경쟁 주문",
+     "desc": "교육부의 학교돌봄과 보건복지부의 지역아동센터·다함께돌봄센터, 성평등가족부의 청소년방과후아카데미 등 4개 유형의 서비스를 한 곳에서 조회하고 신청할 수 있도록 했다. 돌봄 서비스의 접근성을 높인 데 이어 운영...",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434400",
+     "naver_link": "https://daily.hankooki.com/news/articleView.html?idxno=1434400",
+     "source": "한국일보",
+     "pub": "2026-12-10T16:50+09:00",
+     "keyword": "성평등가족부",
+     "section": "정부정책동향",
+     "sub": "성평등가족부·여성가족부",
+     "alt_sections": {},
+     "summary": "교육부·복지부·성평등부의 4개 유형 돌봄 서비스를 한 곳에서 조회·신청하도록 한 '7 to 7' 돌봄 체계를 두고 이재명 대통령이 기존 사업과 경쟁을 주문했다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "공공기관 여성 임원 비율 3년 새 23.6%→20.5%…민간은 7%대",
+     "desc": "성평등가족부는 11일 오후 2시 서울 종로구 정부서울청사에서 '공공·민간 임원의 성별 균형 제고를 위한 라운드테이블'을 개최한다고 10일 밝혔다. 이번 행사는 공공기관과 민간기업의 여성 임원 현황과 부진 원인을...",
+     "link": "https://www.newsis.com/view/NISX20261210_0003902990",
+     "naver_link": "https://n.news.naver.com/mnews/article/003/0014375095?sid=102",
+     "source": "뉴시스",
+     "pub": "2026-12-10T12:00+09:00",
+     "keyword": "성평등가족부",
+     "section": "정부정책동향",
+     "sub": "성평등가족부·여성가족부",
+     "alt_sections": {},
+     "summary": "성평등가족부는 공공·민간 임원의 성별 균형 제고를 위한 라운드테이블을 11일 연다고 밝혔다. 공공기관 여성 임원 비율은 3년 새 23.6%에서 20.5%로 낮아졌다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "29개국 중 28등 대한민국…공공기관 여성 임원 비율 더 줄었다 [세상&]",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10965710?ref=naver"
+      },
+      {
+       "title": "여성 경제활동 늘어도 유리천장 여전…성평등부, 해법 모색",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261210050100530?input=1195m"
+      },
+      {
+       "title": "공공기관 여성 임원 3년 새 3.1%p↓…성평등부, 확대 방안 논의",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261210000122"
+      },
+      {
+       "title": "공공기관 여성 임원 비율 3년 새 하락…정부, 유리천장 개선책 논의",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/society/women-family/6382290"
+      }
+     ]
+    },
+    {
+     "title": "정부 '포스트 PBS' 전략 앞두고 기관장과 이행 방안 논의",
+     "desc": "배경훈 부총리, 과학기술출연연구기관협의회 참석 PBS(연구과제중심제도) 폐지 이후 정부출연연구기관 체계 재정비에 나선 과학기술정보통신부가 산하 출연연구기관장들과 만나 '포스트 PBS' 이행 방안을 논의했다....",
+     "link": "https://www.yna.co.kr/view/AKR20261210144800017?input=1195m",
+     "naver_link": "https://n.news.naver.com/mnews/article/001/0016492497?sid=105",
+     "source": "연합뉴스",
+     "pub": "2026-12-10T18:00+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {
+      "유관기관동향": "정부출연연구기관"
+     },
+     "summary": "배경훈 부총리가 출연연 기관장들과 PBS 폐지 이후 정부출연연구기관 체계 재정비 방안을 논의했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "배경훈 부총리, 출연연 기관장들과 주요 현안 논의",
+       "source": "BBS",
+       "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124142"
+      },
+      {
+       "title": "배경훈 부총리, 출연연 기관장 송년의 밤 참석",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261210000286"
+      },
+      {
+       "title": "배경훈 부총리, 출연연 기관장 격려…AI 연구·PBS 개편 논의",
+       "source": "디지털투데이",
+       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721879"
+      }
+     ]
+    },
+    {
+     "title": "국회 AI 미래전환, 국가AI전략위 찾아 입법·정책 협력 논의",
+     "desc": "이날 류제명 과학기술정보통신부 제2차관은 모두의 AI를 비롯한 국가 AI 정책 추진 현황을 보고했다. 의원들은 AI 활용이 늘수록 데이터가 축적되고 성능이 향상되는 특성을 고려해 모두의 AI를 국민과 함께 키워가는 AI...",
+     "link": "https://www.etnews.com/20261210000499",
+     "naver_link": "https://n.news.naver.com/mnews/article/030/0003495741?sid=105",
+     "source": "전자신문",
+     "pub": "2026-12-10T17:42+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "류제명 과기정통부 제2차관이 국회 AI 미래전환 의원연구단체에 국가 AI 정책 추진 현황과 모두의 AI 준비 상황을 보고했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "국회 AI 미래전환, 국가AI전략위와 협력 논의…'모두의 AI' 출시 준비 점...",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261210000831"
+      },
+      {
+       "title": "손잡은 ‘국회AI미래전환·국가AI전략위’… ‘AI 3강’ 위한 전력·데이...",
+       "source": "디지털타임스",
+       "link": "https://www.dt.co.kr/article/12099987?ref=naver"
+      },
+      {
+       "title": "임문영 \"모두의 AI 생각보다 잘 나와...국민 보급 과정서 사용법 교육 필...",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261210000501"
+      }
+     ]
+    },
+    {
+     "title": "전 국민 무료 AI 시대 열린다…SKT·KT·카카오, 14일 '모두의 AI' 첫선",
+     "desc": "10일 정보통신기술(ICT) 업계에 따르면 과학기술정보통신부는 오는 14일 오후 서울 광진구 파이팩토리에서 '모두의 AI' 공개 행사를 개최한다. 사업자로 선정된 SK텔레콤과 KT, 카카오 등 3개 컨소시엄은 이날 행사에서...",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512984",
+     "naver_link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512984",
+     "source": "핀포인트뉴스",
+     "pub": "2026-12-10T15:10+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과학기술정보통신부가 14일 '모두의 AI' 공개 행사를 열고 SK텔레콤·KT·카카오 3개 컨소시엄의 무료 AI 서비스를 15일 정식 출시한다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "오픈AI도 'AI 전화 대행' 참전…한국선 피클만, 월 이용자 100만 돌파",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=01295606645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "'모두의 AI' 출격 앞둔 SKT, 노타와 손잡은 이유는",
+       "source": "블로터",
+       "link": "https://www.bloter.net/news/articleView.html?idxno=680981"
+      },
+      {
+       "title": "피클 주도 韓 'AI비서' 시장에 뮤즈 상륙…네카오도 이달 출격",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261210137600017?input=1195m"
+      },
+      {
+       "title": "'모두의 AI' 출시 앞두고 메타·오픈AI·구글, AI 에이전트 공세",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/11/2026121014453591831"
+      },
+      {
+       "title": "닷츠, 피클 이어... 메타 AI 비서 '뮤즈'도 한국 출시",
+       "source": "한국일보",
+       "link": "https://www.hankookilbo.com/news/article/A2026121009530003006?did=NA"
+      },
+      {
+       "title": "메타 AI 에이전트 '뮤즈' 어설픈 한국 상륙, 승차권 예매 요청에 \"진행할...",
+       "source": "비즈니스포스트",
+       "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454171"
+      },
+      {
+       "title": "SKT·KT·카카오, ‘모두의 AI’ 14일 공개 … 국민 시연 체험까지",
+       "source": "뉴데일리경제",
+       "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050231.html"
+      },
+      {
+       "title": "임문영 \"모두의 AI 생각보다 잘 나와...국민 보급 과정서 사용법 교육 필...",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261210000501"
+      }
+     ]
+    },
+    {
+     "title": "정부, 국가 차원 ‘사이버안보전략’ 수립…침해 전 방어 강화",
+     "desc": "국가안보실은 이날 국가정보원, 과학기술정보통신부, 외교부, 국방부 등 관계 부처와 합동으로 마련한 국가사이버안보전략을 발표했다. 이는 국가 차원의 사이버안보 정책 방향을 제시하는 최상위 지침서로, ‘국민 안심...",
+     "link": "https://www.hani.co.kr/arti/politics/bluehouse/1291399.html",
+     "naver_link": "https://n.news.naver.com/mnews/article/028/0002836256?sid=100",
+     "source": "한겨레",
+     "pub": "2026-12-10T14:58+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "국가안보실이 국정원·과기정통부·외교부·국방부와 합동으로 국가사이버안보전략을 발표했으며, AI 기반 선제 탐지와 기반시설 보호를 담았다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "李 “빠를수록 좋다”…해킹 막는 국가 AI 만든다",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20125333?ref=naver"
+      },
+      {
+       "title": "李 \"AI해킹 위협에 선제 대처…10대 전략기술 시설 보안 점검\"",
+       "source": "한국경제",
+       "link": "https://www.hankyung.com/article/2026121026791"
+      },
+      {
+       "title": "이 대통령 “10대 국가전략기술 시설 보안실태 신속 점검”… 靑, 국가...",
+       "source": "메트로신문",
+       "link": "https://www.metroseoul.co.kr/article/20261210500590"
+      },
+      {
+       "title": "청와대, 국가사이버안보전략 발표…국가 보안 AI 개발",
+       "source": "내일신문",
+       "link": "https://www.naeil.com/news/read/611848?ref=naver"
+      },
+      {
+       "title": "10大 전략기술 시설 ‘사이버보안 장성’ 구축한다",
+       "source": "문화일보",
+       "link": "https://www.munhwa.com/article/11637745?ref=naver"
+      },
+      {
+       "title": "국가안보실, 국가사이버안보전략 발표…AI 활용 사이버 위협 선제 대응",
+       "source": "JTBC",
+       "link": "https://news.jtbc.co.kr/article/NB12332298?influxDiv=NAVER"
+      },
+      {
+       "title": "靑국가안보실, ‘국가사이버안보전략’ 발표…AI 기반 위협 대응 강화",
+       "source": "디지털타임스",
+       "link": "https://www.dt.co.kr/article/12099949?ref=naver"
+      },
+      {
+       "title": "이재명 정부 '국가사이버안보전략' 수립... \"대비는 빠를수록 좋다\"",
+       "source": "오마이뉴스",
+       "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293139&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news"
+      },
+      {
+       "title": "李, LG엔솔 공장 중단 언급... “보안 체계 점검·위험 요인 제거에 총력...",
+       "source": "조선비즈",
+       "link": "https://biz.chosun.com/policy/politics/president_office/2026/12/10/IOKVPKOEOVFMNP3X6S4Y5N2CPU/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+      },
+      {
+       "title": "李, 전략기술시설 보안점검 지시…靑은 '국가사이버안보전략' 발표",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261210000200"
+      },
+      {
+       "title": "AI 해킹에 AI로 맞선다…李정부, 국가 핵심시설·공급망 보안 강화",
+       "source": "한국일보",
+       "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434162"
+      },
+      {
+       "title": "청와대, 사이버안보 최상위 지침 수립…국가 차원 보안AI 모델 개발",
+       "source": "SBS",
+       "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886462&plink=ORI&cooper=NAVER"
+      },
+      {
+       "title": "靑, 국가사이버안보전략 수립…사이버보안 AI 모델 개발",
+       "source": "디지털데일리",
+       "link": "https://www.ddaily.co.kr/page/view/2026121010345238276"
+      },
+      {
+       "title": "청와대, 해킹·개인정보 유출 속 범부처 합동 국가 사이버 안보 전략 발...",
+       "source": "브레이크뉴스",
+       "link": "http://www.breaknews.com/1258477"
+      },
+      {
+       "title": "AI로 해킹 탐지·대응 자동화…靑, 국가 사이버보안 모델 개발 추진",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612101021432849"
+      },
+      {
+       "title": "靑, 사이버안보 최상위지침 수립…국가차원 보안AI 모델 개발",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261210060300001?input=1195m"
+      },
+      {
+       "title": "청와대, ‘국가사이버안보전략’ 발표…“선제적 대응·주요 기반시설 ...",
+       "source": "KBS",
+       "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735090&ref=A"
+      },
+      {
+       "title": "李 정부 '국가사이버안보전략' 발표 … 해킹 위협 선제 대응",
+       "source": "뉴데일리",
+       "link": "https://www.newdaily.co.kr/site/data/html/2026/12/10/2026121050068.html"
+      },
+      {
+       "title": "靑, ‘국가사이버안보전략’ 발표…“AI 활용 사이버위협 선제 대응”",
+       "source": "서울신문",
+       "link": "https://www.seoul.co.kr/news/politics/2026/12/10/20261210500039?wlog_tag3=naver"
+      },
+      {
+       "title": "\"국민 안심 기본사회 구현\"…靑, ‘국가사이버안보전략’ 발표",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=02286166645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "靑 안보실, '국가사이버안보전략' 발표…4대 목표 제시",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/politics/2026/12/10/2026121009384560616"
+      },
+      {
+       "title": "청와대, '국가사이버안보전략' 발표...AI 위협 선제 대응·보안 강화",
+       "source": "YTN",
+       "link": "https://www.ytn.co.kr/_ln/0101_202612100952273861"
+      },
+      {
+       "title": "李정부 첫 사이버안보전략 발표…\"위협 선제 탐지·차단\"",
+       "source": "아주경제",
+       "link": "https://www.ajunews.com/view/20261210093942018"
+      },
+      {
+       "title": "李정부 '국가사이버안보전략' 발표…\"국민안심 기본사회\"",
+       "source": "노컷뉴스",
+       "link": "https://www.nocutnews.co.kr/news/6619775?utm_source=naver&utm_medium=article&utm_campaign=20261210094511"
+      },
+      {
+       "title": "李정부 국가사이버안보전략 발표…'해킹 위협' 선제 대응 나선다 (종합...",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/politics/president/6382146"
+      },
+      {
+       "title": "靑안보실 '국가사이버안보전략' 발표…AI활용 사이버위협 대응 강화",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261210_0003903135"
+      },
+      {
+       "title": "“사이버 위협 사전 탐지·국가 AI 안보 모델 개발”... 국가사이버안보...",
+       "source": "조선비즈",
+       "link": "https://biz.chosun.com/policy/politics/president_office/2026/12/10/TWUVWVP7D5A6FBN5OE5QOSB5GU/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+      },
+      {
+       "title": "국가안보실, 핵심시설 디지털 자산 전수조사…'국가사이버안보전략' 발...",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026121009341417069"
+      },
+      {
+       "title": "정부, AI로 해킹 위협 조기 탐지…국가사이버안보전략 발표",
+       "source": "쿠키뉴스",
+       "link": "https://www.kukinews.com/article/view/kuk202612100037?mtm_campaign=naver"
+      },
+      {
+       "title": "靑 '국가사이버안보전략' 수립·발표…사이버안보 전략 제시",
+       "source": "대전일보",
+       "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2319758"
+      },
+      {
+       "title": "靑, '국가사이버안보전략' 수립…AI로 사이버 위협 선제 대응",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261210000280"
+      },
+      {
+       "title": "李정부 첫 국가사이버안보전략 수립…AI로 위협 선제 차단·기반시설 전...",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20124973?ref=naver"
+      },
+      {
+       "title": "\"AI로 AI 해킹 막는다\"‥정부, 국가사이버안보전략 발표",
+       "source": "MBC",
+       "link": "https://imnews.imbc.com/news/2026/politics/article/6872307_36911.html"
+      },
+      {
+       "title": "靑, 범부처 '국가사이버안보전략' 발표…사이버안보 4대 전략·과제 제시",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/politics/president/6382093"
+      },
+      {
+       "title": "정부, ‘국가사이버안보전략’ 발표…‘국민 안심 사이버안보 기본사회...",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10964939?ref=naver"
+      }
+     ]
+    },
+    {
+     "title": "정부, 내년 2조3천억원 규모 지역AX 연구개발 본격화",
+     "desc": "과학기술정보통신부와 정보통신산업진흥원(NIPA)은 10일 시그니엘 부산에서 '2026년 지역 AX 사업 통합 성과보고회 및 워크숍'을 열고 올해 사업 성과와 내년도 추진 계획을 공유했다. 지역 AX 사업 전환 첫해를 맞아...",
+     "link": "https://www.yna.co.kr/view/AKR20261210068800017?input=1195m",
+     "naver_link": "https://n.news.naver.com/mnews/article/001/0016491533?sid=105",
+     "source": "연합뉴스",
+     "pub": "2026-12-10T14:00+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부와 NIPA가 2026년 지역 AX 사업 성과보고회를 열고 내년 2조3000억 원 규모의 지역 AX 연구개발을 본격 추진한다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "정부, 내년 지역 AX 연구개발 ‘본격화’…2조 3천억 원 투입",
+       "source": "KBS",
+       "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735373&ref=A"
+      },
+      {
+       "title": "정부, 지역 AX 연구개발 본격화…4개 권역 2조 3000억원 규모",
+       "source": "지디넷코리아",
+       "link": "https://zdnet.co.kr/view/?no=20261210145441"
+      },
+      {
+       "title": "내년 지역산업 AX에 2.3조 투입…부산에서 성과보고회 개최",
+       "source": "국제신문",
+       "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261210.99099003401"
+      },
+      {
+       "title": "과기정통부, 내년 2.3조원 규모 R&D 본격 추진",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1725619/?sc=Naver"
+      },
+      {
+       "title": "내년 2조 3000억 규모 '지역 AX 연구개발' 본격화",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/it-science/cc-newmedia/6382593"
+      },
+      {
+       "title": "과기정통부, 지역 AI 대전환 가속…2.3조원 규모 R&D 본격 추진",
+       "source": "디지털투데이",
+       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721867"
+      },
+      {
+       "title": "정부, 2.3조원 규모 ‘지역AX’ 본격화…제조 현장부터 농촌·경로당까...",
+       "source": "디지털데일리",
+       "link": "https://www.ddaily.co.kr/page/view/2026121010242066797"
+      }
+     ]
+    },
+    {
+     "title": "[과학을읽다]연구비는 늘었다, 연구자의 시간도 늘어날까",
+     "desc": "과학기술정보통신부가 11월 발표한 시행계획에 따르면 지원 과제도 역대 최대인 1만8516개다. 지역 신진연구자에게 최장 10년간 연구비를 지원하는 사업을 신설하고, 단계·최종 보고서에서 논문과 특허 건수 등 양적 실적...",
+     "link": "https://view.asiae.co.kr/article/2026120913593140673",
+     "naver_link": "https://n.news.naver.com/mnews/article/277/0005854535?sid=110",
+     "source": "아시아경제",
+     "pub": "2026-12-10T10:00+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부가 11월 발표한 시행계획에 따라 지원 과제가 역대 최대인 1만8516개로 늘었고, 지역 신진연구자 지원 사업이 신설됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 654
+  },
+  "유관기관동향": {
+   "items": [
+    {
+     "title": "“중국 기술, 어디까지 왔나”…한경연·KOSTEC 공동 전망서 발간",
+     "desc": "김상배 서울대 교수, 김준연 KOSTEC 센터장, 이승주 중앙대 교수, 원유집 KAIST 교수, 신원규 한경연 글로벌경제팀장이 연구기획위원과 필진으로 참여했다. 양 기관은 18일 주중 한국대사관 후원으로 베이징에서 발간...",
+     "link": "https://www.etoday.co.kr/news/view/2659412",
+     "naver_link": "https://www.etoday.co.kr/news/view/2659412",
+     "source": "이투데이",
+     "pub": "2026-12-11T06:00+09:00",
+     "keyword": "KAIST",
+     "section": "유관기관동향",
+     "sub": "4대 과학기술원",
+     "alt_sections": {},
+     "summary": "한국경제연구원과 KOSTEC이 공동으로 중국 과학기술 수준을 전망한 보고서를 발간했다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "中 과학기술 어디까지 왔나…한경연, 2027년 전망서 발간",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1725809/?sc=Naver"
+      }
+     ]
+    },
+    {
+     "title": "출연연 박사가 만든 AI 비서, 경진대회 대상",
+     "desc": "한국과학기술정보연구원(KISTI·원장 이식) 직원들이 메일 발송과 할 일...",
+     "link": "http://www.hellodd.com/news/articleView.html?idxno=114203",
+     "naver_link": "http://www.hellodd.com/news/articleView.html?idxno=114203",
+     "source": "대덕넷",
+     "pub": "2026-12-10T18:10+09:00",
+     "keyword": "출연연",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "KISTI 직원들이 만든 AI 비서가 경진대회에서 대상을 받았다. 메일 발송과 할 일 관리 기능을 갖춘 것으로 소개됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "과학기술계 문화나눔 '사과씨 캠페인' 19곳 참여…9천점 기증",
+     "desc": "올해 캠페인에는 한국과학기술연구원(KIST) 등 19개 기관이 참여해 과학도서 2천601권과 과학 굿즈 6천492개 등 9천93점 과학문화 물품을 기증했다. 지난해보다 기증 물품이 2.4배 증가했다는 게 창의재단 설명이다. 기증...",
+     "link": "https://www.yna.co.kr/view/AKR20261210155500017?input=1195m",
+     "naver_link": "https://n.news.naver.com/mnews/article/001/0016492154?sid=105",
+     "source": "연합뉴스",
+     "pub": "2026-12-10T16:15+09:00",
+     "keyword": "KIST",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "과학기술계 '사과씨 캠페인'에 KIST 등 19개 기관이 참여해 과학도서와 굿즈 9,093점을 기증했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "산호초 위협 '바다의 폭염', 수년 전 미리 예측할 수 있다",
+     "desc": "IBS·부산대 포함 국제연구팀, 세계 12개 산호초 해역 바다폭염 예측 가능성 분석 기초과학연구원(IBS)은 기후물리연구단과 부산대 기후과학연구소가 참여한 국제공동연구팀이 세계 주요 산호초 해역에서 해양열파가...",
+     "link": "https://www.yna.co.kr/view/AKR20261210131100063?input=1195m",
+     "naver_link": "https://n.news.naver.com/mnews/article/001/0016491786?sid=102",
+     "source": "연합뉴스",
+     "pub": "2026-12-10T14:48+09:00",
+     "keyword": "IBS",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "IBS 기후물리연구단과 부산대 기후과학연구소 국제공동연구팀이 세계 12개 산호초 해역의 바다폭염을 수년 전에 예측할 수 있음을 분석했다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "IBS, 산호초 위협하는 '바다 폭염' 2년 이상 앞서 예측한다",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261210_0003903804"
+      },
+      {
+       "title": "산호초 덮치는 '바다 폭염'…발생 일수 수년 앞서 예측[과학을읽다]",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026121011030670796"
+      },
+      {
+       "title": "수년 전에 '바다 폭염' 알 수 있다...IBS·부산대, 기후예측 모델로 해양...",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261210000172"
+      },
+      {
+       "title": "산호초 위협하는 ‘바다의 폭염’…韓 연구진, 수년 미리 예측한다",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10965114?ref=naver"
+      }
+     ]
+    },
+    {
+     "title": "AI가 여론 좌우?…KAIST \"독자 33%, AI 댓글 따라 의견 변화\"",
+     "desc": "한국과학기술원(KAIST)은 전기및전자공학부 김용대 교수 연구팀이 미국 UC버클리, 성균관대, 국가보안기술연구소와 공동으로 미국 성인 1천명을 대상으로 조직적 AI 댓글의 영향과 AI 작성 경고의 효과를 분석했다고...",
+     "link": "https://www.yna.co.kr/view/AKR20261210095900063?input=1195m",
+     "naver_link": "https://n.news.naver.com/mnews/article/001/0016491098?sid=105",
+     "source": "연합뉴스",
+     "pub": "2026-12-10T11:20+09:00",
+     "keyword": "KAIST",
+     "section": "유관기관동향",
+     "sub": "4대 과학기술원",
+     "alt_sections": {},
+     "summary": "KAIST 김용대 교수팀이 UC버클리 등과 공동으로 미국 성인 1000명을 대상으로 AI 댓글의 여론 영향을 실험했고, 독자 33%가 의견이 바뀌었다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "KAIST \"AI가 쓴 댓글에도 3명 중 1명 생각 변화, 여론 조작 가능\"",
+       "source": "대덕넷",
+       "link": "http://www.hellodd.com/news/articleView.html?idxno=114204"
+      },
+      {
+       "title": "KAIST \"AI 댓글로 여론 흔든다\"…경고 표시에도 그대로",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261210_0003904117"
+      },
+      {
+       "title": "\"AI 댓글, 경고 붙여도 10명 중 3명 설득됐다\"",
+       "source": "금강일보",
+       "link": "https://www.ggilbo.com/news/articleView.html?idxno=1198815"
+      },
+      {
+       "title": "AI 댓글 본 독자 3명 중 1명 의견 바뀌어…'AI 경고' 붙여도 32.7% 설득",
+       "source": "충청투데이",
+       "link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2241918"
+      },
+      {
+       "title": "3명 중 1명은 AI 댓글에 흔들렸다…KAIST의 AI發 여론조작 경고 [팩플]",
+       "source": "중앙일보",
+       "link": "https://www.joongang.co.kr/article/25486406"
+      },
+      {
+       "title": "카이스트 김용대 교수팀, \"AI 댓글 경고만으로 여론 유도 막기 어려워\"…...",
+       "source": "한국강사신문",
+       "link": "https://www.lecturernews.com/news/articleView.html?idxno=215203"
+      },
+      {
+       "title": "'AI 댓글' 경고에도...독자 3명 중 1명은 댓글 따라 의견 달라져",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612101240520922"
+      },
+      {
+       "title": "“이러니까 댓글조작하지”…‘200원어치 딸깍’에 33%가 의견 바꿨다",
+       "source": "매일경제",
+       "link": "https://www.mk.co.kr/article/12230792"
+      },
+      {
+       "title": "3명 중 1명, 'AI 댓글' 따라 의견 변화…KAIST, AI 댓글이 여론 좌우",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261210000140"
+      },
+      {
+       "title": "'AI가 작성' 경고도 소용없어…3명 중 1명이 AI 댓글에 의견 바꿔",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/10/2026121009343080414"
+      },
+      {
+       "title": "\"이 댓글, AI가 썼습니다\"…알려줘도 3명 중 1명 설득됐다",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/local/daejeon-chungnam/6382185"
+      },
+      {
+       "title": "“AI가 쓴 댓글” 경고해도…뉴스 평가 3건 중 1건 의견 바뀌어",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1725477/?sc=Naver"
+      },
+      {
+       "title": "“AI가 쓴 댓글인 줄 알면서도”…3명 중 1명, 생각 바뀌었다",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10964881?ref=naver"
+      },
+      {
+       "title": "\"알고 있어도 영향\" 독자 3명 중 1명, AI 댓글에 의견 변화",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026121008203753864"
+      }
+     ]
+    },
+    {
+     "title": "부산 원전기업, 부품 개발부터 시범납품까지...내년 9곳 맞춤 지원",
+     "desc": "한국기계연구원은 소형모듈원자로(SMR) 보조기기 제작지원센터 구축과 원전부품설비 통합인증 지원사업을, 한국생산기술연구원은 지역 원전기업과 기술을 공동 개발하는 '지역상생 마중물 R&D 협력사업'을 소개했다....",
+     "link": "https://www.electimes.com/news/articleView.html?idxno=375888",
+     "naver_link": "https://www.electimes.com/news/articleView.html?idxno=375888",
+     "source": "전기신문",
+     "pub": "2026-12-10T11:20+09:00",
+     "keyword": "한국기계연구원",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "한국기계연구원과 한국생산기술연구원이 내년 지역 원전기업 9곳을 대상으로 부품 개발부터 시범납품까지 맞춤 지원한다는 내용이다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "독성연, 안전성 평가의 미래 살핀다...15일 산·학·연 컨퍼런스 개최",
+     "desc": "국가독성과학연구소(KIT·소장 허정두)는 오는 15일 오후 2시 한국화학연구원 디딤돌플라자 4층 강당에서 '차세대 모달리티 개발과 비임상 평가 기술의 혁신'을 주제로 '2026 독성연 산학연 컨퍼런스'를 개최한다. 최근 새로운...",
+     "link": "https://www.etnews.com/20261210000213",
+     "naver_link": "https://n.news.naver.com/mnews/article/030/0003495432?sid=105",
+     "source": "전자신문",
+     "pub": "2026-12-10T11:04+09:00",
+     "keyword": "한국화학연구원",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "국가독성과학연구소(KIT)가 15일 한국화학연구원 디딤돌플라자에서 '2026 독성연 산학연 컨퍼런스'를 연다고 밝혔다. 차세대 모달리티와 비임상 평가 기술이 주제다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "'2026 독성연 산학연 컨퍼런스' 15일 개최",
+       "source": "노컷뉴스",
+       "link": "https://www.nocutnews.co.kr/news/6620042?utm_source=naver&utm_medium=article&utm_campaign=20261210144614"
+      },
+      {
+       "title": "차세대 신약개발 앞당긴다…독성과학硏, ‘안전성 평가’ 기술 혁신 시...",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10965443?ref=naver"
+      },
+      {
+       "title": "독성연, 차세대 신약 개발·안전성 평가 협력 논의",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1725538/?sc=Naver"
+      }
+     ]
+    },
+    {
+     "title": "마술로 양자과학기술 풀어내...표준연, 13일 '양자, 마술에 얽히다' 개최",
+     "desc": "표준연은 대한민국 양자과학기술의 핵심 연구기관으로서 최첨단 R&D를 주도하는 동시에, 과학문화 확산 거점인 국립과학관과 손잡고 양자과학기술 대중화에도 앞장서고 있다. 대중에게 친숙한 동화와 소설 속 이야기를...",
+     "link": "https://www.etnews.com/20261210000203",
+     "naver_link": "https://n.news.naver.com/mnews/article/030/0003495418?sid=105",
+     "source": "전자신문",
+     "pub": "2026-12-10T10:57+09:00",
+     "keyword": "국립과학관",
+     "section": "유관기관동향",
+     "sub": "기타 유관기관",
+     "alt_sections": {},
+     "summary": "한국표준과학연구원(KRISS)이 13일 '양자, 마술에 얽히다' 행사를 개최한다고 밝혔다. 국립과학관과 협력해 양자과학 대중화를 추진한다는 내용이다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "표준연, 마술로 풀어내는 신기한 양자과학",
+       "source": "쿠키뉴스",
+       "link": "https://www.kukinews.com/article/view/kuk202612100044?mtm_campaign=naver"
+      }
+     ]
+    },
+    {
+     "title": "기술경영경제학회, AI 기술주권·국가혁신 전략 모색",
+     "desc": "학회는 11일 제5회 대한민국 과학기술혁신대상 수상자로 선정된 이정동 서울대 교수와 기술혁신 AX(인공지능 전환) 대상 수상기관으로 선정된 과학기술정책연구원(STEPI)에 대한 시상식도 개최한다.",
+     "link": "https://view.asiae.co.kr/article/2026121009320301988",
+     "naver_link": "https://n.news.naver.com/mnews/article/277/0005854501?sid=101",
+     "source": "아시아경제",
+     "pub": "2026-12-10T09:32+09:00",
+     "keyword": "STEPI",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "학회가 AI 기술주권과 국가혁신 전략을 논의했으며, 제5회 과학기술혁신대상 수상자와 AX 대상 수상기관으로 STEPI가 선정됐다고 전했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "GIST 기술경영아카데미 제16기 졸업…졸업생들, 발전기금 2천만원 기탁",
+     "desc": "광주과학기술원(GIST·총장 임기철)은 8일 GIST 오룡관에서 기술경영아카데미(GTMBA·원장 박지용) 제16기 졸업식을 개최했다. 이날 졸업식에는 임기철 GIST 총장을 비롯해 주요 보직자와 제16기 졸업생 등 70여 명이...",
+     "link": "https://www.etnews.com/20261210000068",
+     "naver_link": "https://n.news.naver.com/mnews/article/030/0003495289?sid=102",
+     "source": "전자신문",
+     "pub": "2026-12-10T09:28+09:00",
+     "keyword": "GIST",
+     "section": "유관기관동향",
+     "sub": "4대 과학기술원",
+     "alt_sections": {},
+     "summary": "GIST 기술경영아카데미 제16기 졸업식이 열렸고, 졸업생들이 발전기금 2천만원을 기탁했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "[전남광주 소식] GIST '기술경영아카데미 제16기' 졸업·전남대 '황원영...",
+       "source": "뉴스웍스",
+       "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906231"
+      },
+      {
+       "title": "GIST GTMBA 16기 졸업생들, 발전 기금 '2000만원' 기탁",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261210_0003903333"
+      },
+      {
+       "title": "GIST 기술경영아카데미, 혁신리더 38명 배출…발전기금 2000만원 기탁",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10965236?ref=naver"
+      },
+      {
+       "title": "GIST 기술경영아카데미, 혁신리더 38명 배출... 발전기금 2천만 원 기탁",
+       "source": "뉴스워커",
+       "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=518878"
+      }
+     ]
+    }
+   ],
+   "note": null,
+   "candidates": 196
+  },
+  "여성과학기술인": {
+   "items": [
+    {
+     "title": "[새책] 더 식스",
+     "desc": "지질학자 캐시 설리번은 1984년 챌린저호에서 미국 여성 최초로 우주 유영에 나서 위성에 연료를 보급하는 기술을 시험했다. 선발 면접에서 자녀 계획을 질문받았던 애나 피셔는 1984년 11월 디스커버리호에서 로봇 팔을...",
+     "link": "https://www.fnnews.com/news/202612082042251032",
+     "naver_link": "https://n.news.naver.com/mnews/article/014/0005617273?sid=103",
+     "source": "파이낸셜뉴스",
+     "pub": "2026-12-10T13:00+09:00",
+     "keyword": "여성 최초",
+     "section": "여성과학기술인",
+     "sub": "여성 과학자·연구자",
+     "alt_sections": {},
+     "summary": "여성 우주인과 과학자들의 도전을 다룬 책으로 소개됐다. 지질학자 캐시 설리번이 1984년 챌린저호에서 미국 여성 최초로 우주 유영을 하며 위성 연료 보급 기술을 시험했다는 사례가 언급됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 42
+  },
+  "참고보도": {
+   "items": [
+    {
+     "title": "육아휴직 내고 자기계발 찬스?… 속끓는 동료들",
+     "desc": "현행 남녀고용평등법 시행령 14조는 자녀와 함께 살지 않고 양육에도 기여하지 않으면 육아휴직을 종료하도록 규정하고 있다. 고용노동부는 이 조항을 기준으로 부정수급 여부를 판단하지만, 학위나 자격증을...",
+     "link": "https://www.seoul.co.kr/news/society/2026/12/11/20261211010007?wlog_tag3=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/081/0003707940?sid=102",
+     "source": "서울신문",
+     "pub": "2026-12-11T05:02+09:00",
+     "keyword": "고용노동부+육아",
+     "section": "참고보도",
+     "sub": "기타 동향",
+     "alt_sections": {},
+     "summary": "현행 시행령은 자녀와 함께 살지 않고 양육에 기여하지 않으면 육아휴직을 종료하도록 하며, 고용노동부는 이를 기준으로 부정수급 여부를 판단한다고 전했다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "참고보도",
+     "related": [
+      {
+       "title": "육아휴직 내고 ‘열공’해도 막을 길 없어…일 떠안은 동료들",
+       "source": "서울신문",
+       "link": "https://www.seoul.co.kr/news/society/2026/12/10/20261210500253?wlog_tag3=naver"
+      }
+     ],
+     "moved_from": "정부정책동향"
+    },
+    {
+     "title": "[단독][2027외고경쟁률] 충북 1.06대1 '하락'.. 일반 프랑스어/영어 1.35대...",
+     "desc": "여기에 반도체 호황 등의 영향으로 이공계 쏠림 현상이 심화되면서 인문계로 방향을 잡은 학생이 줄어든 데다, 외고 자체를 찾는 수요마저 한풀 꺾인 것으로 풀이된다. 10일 오후5시 원서접수를 마감한...",
+     "link": "https://www.veritas-a.com/news/articleView.html?idxno=642395",
+     "naver_link": "https://www.veritas-a.com/news/articleView.html?idxno=642395",
+     "source": "베리타스알파",
+     "pub": "2026-12-10T17:46+09:00",
+     "keyword": "이공계",
+     "section": "참고보도",
+     "sub": "인재·채용",
+     "alt_sections": {},
+     "summary": "2027학년도 외고 경쟁률이 충북 등 여러 지역에서 하락했으며, 반도체 호황 등에 따른 이공계 쏠림으로 인문계를 택한 학생이 줄어든 것으로 풀이된다고 보도했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "[단독][2027외고경쟁률] 수원 1.61대1 '하락'.. 일반 프랑스어 2.05대1 '최...",
+       "source": "베리타스알파",
+       "link": "https://www.veritas-a.com/news/articleView.html?idxno=642392"
+      },
+      {
+       "title": "[단독][2027외고경쟁률] 충남 1.44대1 '하락'.. 다문화 2대1 '최고'",
+       "source": "베리타스알파",
+       "link": "https://www.veritas-a.com/news/articleView.html?idxno=642384"
+      },
+      {
+       "title": "[단독][2027외고경쟁률] 동두천 1.2대1 '하락'.. 일반 중국어 1.43대1 '최...",
+       "source": "베리타스알파",
+       "link": "https://www.veritas-a.com/news/articleView.html?idxno=642382"
+      },
+      {
+       "title": "[단독][2027외고경쟁률] 성남 1.37대1 '하락'.. 일반 일본어 1.65대1 '최고...",
+       "source": "베리타스알파",
+       "link": "https://www.veritas-a.com/news/articleView.html?idxno=642381"
+      },
+      {
+       "title": "[단독][2027외고경쟁률] 안양 1.2대1 '하락'.. 일반 일본어 1.48대1 '최고...",
+       "source": "베리타스알파",
+       "link": "https://www.veritas-a.com/news/articleView.html?idxno=642377"
+      },
+      {
+       "title": "[단독][2027정시] 올해 수시이월 줄어드나..영어 2등급 이내 30.4% '절대평...",
+       "source": "베리타스알파",
+       "link": "https://www.veritas-a.com/news/articleView.html?idxno=642155"
+      }
+     ]
+    },
+    {
+     "title": "수도권 집 있어도 관사 썼다…국방부 “KIDA 원장 규정 위반 없다”",
+     "desc": "그리고 지침에 의해서 진행이 됐기 때문에 현재로서는 크게 문제가 없다고 판단하고 있다”고 말했다. 그러면서도 “향후에 공공기관 이전과 연계해서 관사를 포함해서 사택 운영 전반에 대해서 규정을 재검토할...",
+     "link": "https://biz.heraldcorp.com/article/10965838?ref=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/016/0002735402?sid=100",
+     "source": "헤럴드경제",
+     "pub": "2026-12-10T16:02+09:00",
+     "keyword": "공공기관+지침",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "국방부가 KIDA 원장의 관사 사용 논란에 대해 지침에 따라 진행됐다며 현재로서는 규정 위반이 없다고 판단한다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "공공부문 기관 109곳 줄인다는데…공공기관 정원·인건비는 늘 수도",
+     "desc": "개편안에 포함된 미지정기관 73곳 가운데 61곳이 통폐합 대상이다. 이 중 30곳은 기존 공공기관에 통합되면서 직원들이 공공기관 정원에 편입된다. 나머지 31곳은 미지정기관끼리 통합하는 경우로, 신설 기관의 공공기관...",
+     "link": "https://biz.heraldcorp.com/article/10965675?ref=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/016/0002735348?sid=101",
+     "source": "헤럴드경제",
+     "pub": "2026-12-10T14:27+09:00",
+     "keyword": "공공기관+통폐합",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "공공부문 개편안에 따라 공공기관 109곳을 줄이는 방안이 추진되며, 미지정기관 통폐합 과정에서 공공기관 정원과 인건비가 늘 수 있다는 점이 함께 보도됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "한준호 청문회서 여야 난타전...한 “제 잘못, 국민께 사과”",
+     "desc": "이해식 의원은 청문회 연장 요구에 행정안전위원회와 과학기술정보방송통신위원회의 상황이 다르다며 반대... 육아휴직 기간 싱가포르에 머문 사실에 대해선 셋째 아이 출산 이후 가족 등과 상의해 한국외대 교환학생...",
+     "link": "https://www.etnews.com/20261210000350",
+     "naver_link": "https://n.news.naver.com/mnews/article/030/0003495560?sid=105",
+     "source": "전자신문",
+     "pub": "2026-12-10T14:17+09:00",
+     "keyword": "육아+과학기술",
+     "section": "참고보도",
+     "sub": "일·가정양립",
+     "alt_sections": {},
+     "summary": "한준호 후보자 청문회에서 여야가 격돌했으며, 한 후보자는 자신의 잘못을 인정하고 국민에게 사과했다고 전했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "“사퇴하세요!”…한준호 의혹만 최소 39개, ‘결단’ 내릴까",
+       "source": "서울신문",
+       "link": "https://www.seoul.co.kr/news/politics/congress/2026/12/10/20261210500293?wlog_tag3=naver"
+      },
+      {
+       "title": "원광보건대 졸업 누락·경력 부풀리기·후원자 자녀 채용…한준호, 인사...",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026121008143901572"
+      },
+      {
+       "title": "한준호 \"학력 콤플렉스 분명 있었다\"…경력·이력 의혹도 해명(종합)",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261210_0003903593"
+      }
+     ]
+    },
+    {
+     "title": "[지상범 입시 토크] AI 시대, 왜 최상위권 수험생들은 다시 ‘철학과’...",
+     "desc": "그동안 공과대학, 특히 컴퓨터공학부는 이공계 열풍의 정점에 서 있었다. 그러나 AI 기반 코드 생성 도구가 보편화되면서 단순 코딩이나 기초 개발 업무를 수행할 주니어 개발자의 채용 문은 급격히 좁아졌다. 반면...",
+     "link": "https://www.metroseoul.co.kr/article/20261210500096",
+     "naver_link": "https://www.metroseoul.co.kr/article/20261210500096",
+     "source": "메트로신문",
+     "pub": "2026-12-10T09:18+09:00",
+     "keyword": "이공계",
+     "section": "참고보도",
+     "sub": "인재·채용",
+     "alt_sections": {},
+     "summary": "AI 코드 생성 도구가 보편화되며 주니어 개발자 채용이 줄자 컴퓨터공학 열풍이 식고, 최상위권 수험생들이 철학과 등으로 다시 몰리는 입시 동향을 전했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 80
+  },
+  "기고칼럼": {
+   "items": [
+    {
+     "title": "AI 데이터센터 건설을 서둘러야 하는 이유[기고/한순구]",
+     "desc": "산업혁명은 과학기술과 경제의 큰 변혁이었고, 영국은 그 선두 주자로서 ‘해가 지지 않는 대영제국’을 건설하여 세계를 지배할 수 있었는데, 그 근본 원인 중 하나가 석탄의 저렴한 조달 가격이었던 것이다. 최근...",
+     "link": "https://www.donga.com/news/Economy/article/all/20261210/135179130/2",
+     "naver_link": "https://n.news.naver.com/mnews/article/020/0003768935?sid=101",
+     "source": "동아일보",
+     "pub": "2026-12-11T00:33+09:00",
+     "keyword": "기고+과학기술",
+     "section": "기고칼럼",
+     "sub": "과학기술 칼럼·기고",
+     "alt_sections": {},
+     "summary": "AI 데이터센터 건설을 서둘러야 한다는 기고로, 산업혁명 사례를 들어 AI 인프라 확충의 필요성을 주장했다.",
+     "importance": "★☆☆",
+     "author": "한순구",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "[기고] ‘가명 정보’가 열어갈 AI 혁신",
+     "desc": "가명처리된 보이스피싱 통화 내용을 인공지능(AI) 탐지 기술 개발에 활용하면서 의심 통화를 실시간 분석하고... 나은 정책과 AI 서비스를 만드는 출발점이 될 수 있다. 한국인터넷진흥원(KISA)은 제도와 기술, 현장 지원을...",
+     "link": "https://www.dt.co.kr/article/12100106?ref=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/029/0003063975?sid=110",
+     "source": "디지털타임스",
+     "pub": "2026-12-10T18:31+09:00",
+     "keyword": "기고+인공지능+정책",
+     "section": "기고칼럼",
+     "sub": "과학기술 칼럼·기고",
+     "alt_sections": {},
+     "summary": "가명처리된 보이스피싱 통화 내용을 AI 탐지 기술 개발에 활용하는 방안을 소개하고, 이것이 AI 서비스 정책의 출발점이 될 수 있다고 봤다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "[기고] AI 강국 발목 잡는 데이터현지화 정책",
+     "desc": "내건 '인공지능(AI) 3대 강국 도약'은 단순한 국산 AI 모델 개발을 넘어 산업·행정·사회 전반을 AI 중심으로... 우리나라도 국외 처리의 원칙적 제한에서 위험관리 방식으로 정책을 전환할 필요가 있다. 기술적 대안 역시...",
+     "link": "https://www.mk.co.kr/article/12231168",
+     "naver_link": "https://n.news.naver.com/mnews/article/009/0005776213?sid=110",
+     "source": "매일경제",
+     "pub": "2026-12-10T17:11+09:00",
+     "keyword": "기고+인공지능+정책",
+     "section": "기고칼럼",
+     "sub": "과학기술 칼럼·기고",
+     "alt_sections": {},
+     "summary": "AI 3대 강국 도약을 내건 정부 방침과 달리 데이터 국외 처리 제한이 AI 발전을 막는다며, 위험관리 방식으로의 전환을 주장했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 7
+  }
+ }
+}
