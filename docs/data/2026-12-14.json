@@ -1,0 +1,807 @@
+{
+ "generated": "2026-12-14T07:30:39.139299+09:00",
+ "start": "2026-12-11T07:30:58+09:00",
+ "end": "2026-12-14T07:30:39.139299+09:00",
+ "window_label": "12/11(금) 07:30 ~ 12/14(월) 07:30",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input": 188463,
+  "output": 30398,
+  "cache_read": 43827,
+  "cache_write": 6261,
+  "calls": 8,
+  "max_prompt": 73883,
+  "cost": 0.03526619500000001,
+  "cost_usd": 0.03527
+ },
+ "sections": {
+  "WISET 직접 언급": {
+   "items": [
+    {
+     "title": "한국인터넷진흥원, 과학기술정보통신부 공공기관 2026년 12월 브랜드평판...",
+     "desc": "국가녹색기술연구소, 우체국시설관리단, 동남권원자력의학원, 국가수리과학연구소, 우체국금융개발원, 한국여성과학기술인육성재단, 안전성평가연구소, 정보통신산업진흥원 순이었다.",
+     "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230542",
+     "naver_link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230542",
+     "source": "energy-news.co.kr",
+     "pub": "2026-12-11T13:02+09:00",
+     "keyword": "여성과학기술인육성재단",
+     "section": "WISET 직접 언급",
+     "sub": "WISET 관련",
+     "alt_sections": {},
+     "summary": "과학기술정보통신부 공공기관 2026년 12월 브랜드평판 결과가 보도됐다. 한국여성과학기술인육성재단도 순위 명단에 포함됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "참고보도",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 1
+  },
+  "정부정책동향": {
+   "items": [
+    {
+     "title": "프리랜서·자영업자 육아수당 150만원… 2027년 6월 시행 예정",
+     "desc": "10일 고용노동부에 따르면 고용보험 미적용자 중 지원 대상은 0세 자녀를 둔 1인 자영업자·특수형태근로종사자(특고)·프리랜서 등 여성으로, 출산 전년도 소득이 240만원 이상이어야 한다. 고용보험에 가입한...",
+     "link": "https://www.womennews.co.kr/news/articleView.html?idxno=285598",
+     "naver_link": "https://n.news.naver.com/mnews/article/310/0000142591?sid=102",
+     "source": "여성신문",
+     "pub": "2026-12-11T17:56+09:00",
+     "keyword": "고용노동부+여성",
+     "section": "정부정책동향",
+     "sub": "고용노동부",
+     "alt_sections": {
+      "참고보도": "일·가정양립"
+     },
+     "summary": "고용노동부에 따르면 고용보험 미적용 1인 자영업자·특수형태근로종사자 등 0세 자녀를 둔 여성에게 육아수당 150만원을 지원하며 2027년 6월 시행 예정이다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "공공기관·민간기업 임원 성별균형 제고 라운드테이블, 발언하는 원민경...",
+     "desc": "원민경 성평등가족부 장관이 11일 공공기관·민간기업 임원의 성별균형 제고를 위한 라운드테이블에 참석해 발언하고 있다. 2026.12.11 [성평등가족부 제공. 재판매 및 DB금지]",
+     "link": "https://www.yna.co.kr/view/PYH20261211149200013?input=1196m",
+     "naver_link": "https://n.news.naver.com/mnews/article/001/0016494509?sid=100",
+     "source": "연합뉴스",
+     "pub": "2026-12-11T16:10+09:00",
+     "keyword": "성평등가족부",
+     "section": "정부정책동향",
+     "sub": "성평등가족부·여성가족부",
+     "alt_sections": {},
+     "summary": "원민경 성평등가족부 장관이 11일 공공기관·민간기업 임원의 성별 균형 제고를 위한 라운드테이블에 참석해 발언했다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "공공기관·민간기업 임원 성별균형 제고 라운드테이블 참석한 원민경 장...",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/PYH20261211149700013?input=1196m"
+      },
+      {
+       "title": "공공기관·민간기업 임원의 성별 균형 제고를 위한 라운드테이블",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261211000733"
+      },
+      {
+       "title": "공공기관·민간기업 임원의 성별 균형 제고를 위한 라운드테이블 주재하...",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261211000737"
+      },
+      {
+       "title": "모두발언하는 원민경 성평등가족부 장관",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261211000736"
+      },
+      {
+       "title": "인사하는 원민경 성평등가족부 장관",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261211000734"
+      },
+      {
+       "title": "원민경 장관, 공공기관·민간기업 임원의 성별 균형 제고를 위한 라운드...",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261211000735"
+      },
+      {
+       "title": "공공기관·민간기업 임원의 성별 균형 제고를 위한 라운드테이블, 발언...",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261211000731"
+      },
+      {
+       "title": "발언하는 원민경 성평등가족부 장관",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261211000732"
+      },
+      {
+       "title": "원민경 장관, 공공기관·민간기업 임원의 성별 균형 제고 회의 모두발언",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/photos/8259558"
+      },
+      {
+       "title": "박수 보내는 원민경 장관",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/photos/8259551"
+      },
+      {
+       "title": "공공기관·민간기업 임원의 성별 균형 제고 라운드테이블",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/photos/8259552"
+      },
+      {
+       "title": "원민경 장관, 공공기관·민간기업 임원의 성별 균형 제고 회의",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/photos/8259549"
+      },
+      {
+       "title": "원민경 장관, 공공기관·민간기업 임원의 성별 균형 제고 라운드테이블...",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/photos/8259554"
+      }
+     ]
+    },
+    {
+     "title": "이제 눈치 볼 필요 없다…아이 방학 기간 육아휴직하고 급여도 받고",
+     "desc": "사유가 맞지 않으면 7일이나 14일만 쉬어도 단기 육아휴직으로 인정받지 못한다. 고용노동부는 정해진 사유 없이 일반 육아휴직을 7일이나 14일 쓴 경우는 단기 육아휴직으로 보지 않는다고 안내하고 있다.",
+     "link": "https://www.segye.com/newsView/20261211504657?OutUrl=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/022/0004182330?sid=102",
+     "source": "세계일보",
+     "pub": "2026-12-11T09:47+09:00",
+     "keyword": "고용노동부+육아",
+     "section": "정부정책동향",
+     "sub": "고용노동부",
+     "alt_sections": {},
+     "summary": "고용노동부가 정해진 사유 없이 쓴 7일·14일 육아휴직도 단기 육아휴직으로 인정받을 수 있다는 점을 안내했다. 아이 방학 기간 육아휴직과 급여 수령이 가능해졌다는 내용이다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "전 국민에 무료 '모두의 AI'‥출시 앞두고 첫 공개",
+     "desc": "◀ 리포트 ▶ 과학기술정보통신부는 오늘 오후 서울 광진구 파이팩토리에서 '모두의 AI' 공개 행사를 개최합니다. 이 자리에서 사업자로 선정된 SK텔레콤과 KT, 카카오 컨소시엄은 각사가 개발한 AI 서비스의 주요 기능과...",
+     "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10000252_37012.html",
+     "naver_link": "https://n.news.naver.com/mnews/article/214/0001541854?sid=101",
+     "source": "MBC",
+     "pub": "2026-12-14T06:17+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과학기술정보통신부가 전 국민 무료 AI 서비스 '모두의 AI'를 공개하고, 사업자로 선정된 SK텔레콤·KT·카카오 컨소시엄의 서비스를 소개했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "“내가 놓친 복지 있어?” 질문하니 지원금 신청…모두의 AI 출시임박",
+       "source": "매일경제",
+       "link": "https://www.mk.co.kr/article/12233236"
+      },
+      {
+       "title": "\"내가 놓친 복지 있어?\"… 질문만 하면 지원금 신청 뚝딱",
+       "source": "매일경제",
+       "link": "https://www.mk.co.kr/article/12233048"
+      },
+      {
+       "title": "李대통령 응원 당부한 '모두의 AI'…전국민 무료 AI 에이전트 나온다",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/it-science/general-science/6384998"
+      },
+      {
+       "title": "전화·카톡·TV로 만난다…‘모두의 AI’ 15일 출격",
+       "source": "에너지경제",
+       "link": "https://www.ekn.kr/web/view.php?key=20261212026292361"
+      },
+      {
+       "title": "李대통령 “외산 의존 않는 ‘모두의 AI’, 함께 잘 키워가자”",
+       "source": "디지털타임스",
+       "link": "https://www.dt.co.kr/article/12100253?ref=naver"
+      },
+      {
+       "title": "李대통령, ‘모두의 AI’ 출시에 “우리 모두의 아이…함께 잘 키워가자...",
+       "source": "경기일보",
+       "link": "https://www.kyeonggi.com/article/20261212580140"
+      },
+      {
+       "title": "李대통령 \"더 많이 쓸수록 똑똑해져, '모두의 AI' 함께 잘 키워가자\"",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/politics/2026/12/12/2026121220121256844"
+      },
+      {
+       "title": "李대통령 “‘모두의 AI’, 남에게 의존 않는 우리 아이로 함께 키우자...",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20125930?ref=naver"
+      },
+      {
+       "title": "李 대통령 '모두의 AI' 출시 앞두고 \"다른 나라에 의존하지 않는 AI로\"",
+       "source": "대전일보",
+       "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2320196"
+      },
+      {
+       "title": "韓 ‘국민 AI비서’ 자리 선점나선 글로벌 기업들…‘모두의AI’ 운명은",
+       "source": "디지털데일리",
+       "link": "https://www.ddaily.co.kr/page/view/2026121118493780923"
+      },
+      {
+       "title": "AI 비서 잇단 상륙…'모두의 AI'도 곧 출격",
+       "source": "연합뉴스TV",
+       "link": "http://www.yonhapnewstv.co.kr/news/MYH20261212095038v9c"
+      },
+      {
+       "title": "피클? 뮤즈? 네카오? 주말 식당 예약 누구한테 맡기나",
+       "source": "SBS",
+       "link": "https://biz.sbs.co.kr/article_hub/20000352301?division=NAVER"
+      }
+     ]
+    },
+    {
+     "title": "20초 만에 ‘선택과목·대학’ 맞춤 추천…‘진로쌤’ AI 도입 고교 가보...",
+     "desc": "7일 정식 개통된 진로쌤은 교육부와 한국과학창의재단이 개발한 인공지능(AI) 기반 진로(진학)·학업설계 상담 플랫폼이다. 8일 서울 강남구 숙명여자고등학교 진로진학상담실에서 김승현 진로전담교사(오른쪽)가 AI 기반...",
+     "link": "https://www.segye.com/newsView/20261213508163?OutUrl=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/022/0004182709?sid=102",
+     "source": "세계일보",
+     "pub": "2026-12-13T19:06+09:00",
+     "keyword": "교육부+과학",
+     "section": "정부정책동향",
+     "sub": "교육부",
+     "alt_sections": {
+      "유관기관동향": "한국과학창의재단",
+      "기고칼럼": "사설·시평"
+     },
+     "summary": "교육부와 한국과학창의재단이 개발한 AI 기반 진로·학업설계 상담 플랫폼 진로쌤이 7일 정식 개통됐다. 선택과목과 대학을 맞춤 추천하는 서비스다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "공공생리대, 전국 확대 첫 사업에 3사 낙찰…제조사 부담은 여전",
+     "desc": "성평등가족부가 추진하는 공공생리대 지원사업의 전국 확대를 앞두고 진행한 첫 구매 입찰에서 국내 3개 대형 생리대 제조사가 공급업체로 선정됐다. 이번 사업이 낮은 단가와 물량 미보장 등 제조사 부담이 큰 운영...",
+     "link": "https://www.etnews.com/20261211000288",
+     "naver_link": "https://n.news.naver.com/mnews/article/030/0003496321?sid=101",
+     "source": "전자신문",
+     "pub": "2026-12-13T15:41+09:00",
+     "keyword": "성평등가족부",
+     "section": "정부정책동향",
+     "sub": "성평등가족부·여성가족부",
+     "alt_sections": {},
+     "summary": "성평등가족부의 공공생리대 지원사업 전국 확대를 앞두고 첫 구매 입찰에서 국내 3개 생리대 제조사가 공급업체로 선정됐다. 낮은 단가와 물량 미보장이 과제로 지적됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "[단독] ‘모두의 생리대’ 절반도 안가져갔는데…\"내년 전국 확대\"",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=01699046645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      }
+     ]
+    },
+    {
+     "title": "“AI G3 넘어 AI서비스 G1으로”…'AI서비스강국코리아 추진본부' 출범",
+     "desc": "엄열 과학기술정보통신부 AI정책실장은 “정부는 AI서비스 강국으로 나아가는 데 정책적 역량을 집중하겠다”고 말했다. 황규철 행정안전부 AI정부실장은 “전자정부 세계 1위를 넘어 AI 정부 세계 1위로 나아가겠다”...",
+     "link": "https://www.etnews.com/20261213000045",
+     "naver_link": "https://n.news.naver.com/mnews/article/030/0003496254?sid=105",
+     "source": "전자신문",
+     "pub": "2026-12-13T10:44+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "엄열 과기정통부 AI정책실장이 AI서비스 강국을 목표로 정책 역량을 집중하겠다고 밝혔으며, AI서비스강국코리아 추진본부 출범 소식을 전했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "\"해커보다 먼저 찾는다\"…정부, 내년 '화이트해커 상시 신고제' 추진",
+     "desc": "김단호 과학기술정보통신부 사이버침해대응과장은 11일 윤재옥 국민의힘 의원과 (사)해킹보안협회가 주최한 ‘제17회 시큐어코리아(Secure Korea) 2026’에서 AI 확산에 따른 사이버 위협 변화와 정부의 정책 방향을 주제로...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=03893366645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "naver_link": "https://n.news.naver.com/mnews/article/018/0006424186?sid=105",
+     "source": "이데일리",
+     "pub": "2026-12-11T18:04+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "김단호 과기정통부 사이버침해대응과장이 AI 확산에 따라 내년 화이트해커 상시 신고제 추진 계획을 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "배경훈 \"500만 국민 AI 도전…내년엔 피지컬 AI까지\"",
+     "desc": "배경훈 부총리 겸 과학기술정보통신부 장관이 \"올해 500만명의 국민이 인공지능(AI) 경진대회에 참여한 성과를 바탕으로 내년에는 AI 에이전트와 피지컬 AI 분야까지 국민의 AI 활용 기회를 확대하겠다\"고 밝혔다. 배...",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612110079&t=NN",
+     "naver_link": "https://n.news.naver.com/mnews/article/215/0001275877?sid=101",
+     "source": "한국경제TV",
+     "pub": "2026-12-11T14:33+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "배경훈 부총리 겸 과기정통부 장관이 AI 경진대회에 500만명이 참여한 성과를 언급하며 내년에는 AI 에이전트와 피지컬 AI 분야로 확대하겠다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "국민 500만명 AI 경진대회 참여…내년엔 피지컬 AI까지 확대",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=02719126645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "배경훈 부총리 “‘모두의 AI’ 내년 본격 확산”… 전국민 AI 경진대회...",
+       "source": "디지털데일리",
+       "link": "https://www.ddaily.co.kr/page/view/2026121112084281673"
+      },
+      {
+       "title": "전국민 AI 경진대회에 500만명 참여…과기정통부, 내년 외연 확대",
+       "source": "디지털투데이",
+       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721997"
+      },
+      {
+       "title": "'국민AI경진대회'에 500만명 몰려…내년엔 에이전트·피지컬AI로 판 키운...",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612111023201024"
+      },
+      {
+       "title": "'500만명 참여' 전국민 AI 경진대회…내년엔 에이전트로 확대",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261211030300017?input=1195m"
+      }
+     ]
+    },
+    {
+     "title": "'극한소재 실증연구시설' 본격 착공...2029년 완공",
+     "desc": "과학기술정보통신부는 한국재료연구원과 11일 경남 창원시 진해구에서 '극한소재 실증연구시설' 착공식을 개최하고 본격적인 건설에 착수한다고 밝혔다. 극한소재 실증연구시설은 우주 발사체, 첨단 항공엔진, 액체수소...",
+     "link": "https://www.fnnews.com/news/202612101557255382",
+     "naver_link": "https://n.news.naver.com/mnews/article/014/0005617764?sid=105",
+     "source": "파이낸셜뉴스",
+     "pub": "2026-12-11T10:01+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과학기술정보통신부와 한국재료연구원이 경남 창원시 진해구에서 극한소재 실증연구시설 착공식을 열고 2029년 완공을 목표로 건설에 들어갔다. 국비 2500억원이 투입된다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "영상 2000℃·영하 250℃ 극저온까지…2500억 투입, ‘극한소재 실증시설...",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10966321?ref=naver"
+      },
+      {
+       "title": "창원에 국내 첫 '극한 연구시설' 착공…국비 2천500억원 투입",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261210165800017?input=1195m"
+      },
+      {
+       "title": "초고열·극저온 소재 한곳서 검증…창원에 2500억원 실증시설",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026121016382297534"
+      },
+      {
+       "title": "과기정통부, 극한소재 실증연구시설 착공…2029년 가동",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261211000346"
+      },
+      {
+       "title": "‘7대 시드’ 돌파구…‘극한소재 실증연구시설’ 창원에 구축",
+       "source": "부산일보",
+       "link": "https://www.busan.com/view/busan/view.php?code=2026121115095433417"
+      },
+      {
+       "title": "경남도, 창원 진해 ‘극한소재 실증연구시설’ 착공",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10966826?ref=naver"
+      },
+      {
+       "title": "초고열·극저온 환경 구현…정부, 극한소재 실증연구시설 착공",
+       "source": "디지털투데이",
+       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721978"
+      },
+      {
+       "title": "‘극저온·초고열 견디는 소재’ 국내서도 검증 가능해진다",
+       "source": "문화일보",
+       "link": "https://www.munhwa.com/article/11638014?ref=naver"
+      },
+      {
+       "title": "초고열·극저온 ‘극한소재 실증시설’ 만든다",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10966657?ref=naver"
+      }
+     ]
+    }
+   ],
+   "note": null,
+   "candidates": 674
+  },
+  "유관기관동향": {
+   "items": [
+    {
+     "title": "첨단 패키징 5년뒤 160조원 커지는데…대만·中·美에 한참 뒤처진 韓",
+     "desc": "한국공학한림원 반도체특별위원회에 따르면 2023년 글로벌 상위 20개 외주 반도체 후공정 전문업체(OSAT) 기준 국가별 점유율은 대만이 46.2%, 중국이 25.2%, 미국이 18.4%인 반면 한국은 4.3%에 불과했다. 공학한림원...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01118486645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "naver_link": "https://n.news.naver.com/mnews/article/018/0006424655?sid=101",
+     "source": "이데일리",
+     "pub": "2026-12-14T05:02+09:00",
+     "keyword": "공학한림원",
+     "section": "유관기관동향",
+     "sub": "과학기술한림원",
+     "alt_sections": {},
+     "summary": "한국공학한림원 반도체특별위원회 자료를 인용해 첨단 패키징 시장이 5년 뒤 160조원 규모로 커지는 가운데 한국의 경쟁력이 대만·중국·미국에 뒤처진다고 지적했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "'AI 전환기 산업기술 혁신 정책 설계' STEPI, 제5회 대한민국 기술혁신A...",
+     "desc": "과학기술정책연구원(STEPI·원장 윤지웅)이 11일 고려대에서 열린 기술경영경제학회 시상식에서 '제5회 대한민국 기술혁신AX대상'을 받았다. STEPI는 AI 전환기 산업기술 혁신 정책을 설계하고, 국가승인통계...",
+     "link": "https://www.etnews.com/20261213000114",
+     "naver_link": "https://n.news.naver.com/mnews/article/030/0003496363?sid=105",
+     "source": "전자신문",
+     "pub": "2026-12-13T18:09+09:00",
+     "keyword": "STEPI",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "STEPI가 제5회 대한민국 기술혁신AX대상을 받았다. 기술경영경제학회 시상식에서 AI 전환기 산업기술 혁신 정책 설계 성과가 인정됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "산업현장 AI 전환 해법 제시…STEPI, ‘대한민국 기술혁신AX대상’ 수상",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10967211?ref=naver"
+      },
+      {
+       "title": "[사이언스게시판] 아세안 우주 인력, 한국서 위성 교육·현장 견학 外",
+       "source": "동아사이언스",
+       "link": "https://www.dongascience.com/news/view/81374"
+      },
+      {
+       "title": "STEPI, 기술경영경제학회 '대한민국 기술혁신AX대상' 수상",
+       "source": "지디넷코리아",
+       "link": "https://zdnet.co.kr/view/?no=20261211132057"
+      }
+     ]
+    },
+    {
+     "title": "[단상] 줄탁동시(啐啄同時)···류석현의 3년이 대덕에 던진 화두",
+     "desc": "지난 7일 류석현 한국기계연구원장이 3년의 임기를 마무리했다. 퇴임식에서는 구성원들의 박수와 눈물이 이어졌다. 산업계에서 30년을 보낸 외부 출신 기관장이...",
+     "link": "http://www.hellodd.com/news/articleView.html?idxno=114223",
+     "naver_link": "http://www.hellodd.com/news/articleView.html?idxno=114223",
+     "source": "대덕넷",
+     "pub": "2026-12-13T17:20+09:00",
+     "keyword": "한국기계연구원",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {
+      "참고보도": "주요 과학매체"
+     },
+     "summary": "류석현 한국기계연구원장이 3년 임기를 마치고 퇴임했다. 산업계 출신 외부 기관장으로서 재임 기간을 되돌아보는 내용이다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "충남대 박병배 교수, 한국과학기술한림원 2027년도 정회원 선출",
+     "desc": "충남대학교는 산림환경자원학과 박병배 교수가 한국과학기술한림원 2027년도 신입 정회원으로 선출됐다고 11일 밝혔다. 한국과학기술한림원은 정기총회를 개최하고 박 교수 등 34명을 2027년도 신입 정회원으로 선출했다....",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1199124",
+     "naver_link": "https://www.ggilbo.com/news/articleView.html?idxno=1199124",
+     "source": "금강일보",
+     "pub": "2026-12-13T15:08+09:00",
+     "keyword": "과학기술한림원",
+     "section": "유관기관동향",
+     "sub": "과학기술한림원",
+     "alt_sections": {
+      "참고보도": "다양성·포용"
+     },
+     "summary": "충남대 박병배 교수가 한국과학기술한림원 2027년도 신입 정회원으로 선출됐다. 한림원은 정기총회에서 박 교수 등 34명을 선출했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "충남대 박병배 교수, 한국과학기술한림원 2027년도 신입 정회원 선출",
+       "source": "한국일보",
+       "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434838"
+      }
+     ]
+    },
+    {
+     "title": "NST, 출연연 지역조직 혁신 역량 강화 논의",
+     "desc": "국가과학기술연구회(NST)가 정부출연연구기관의 연구역량을 지역산업 육성과 연계하는 방안을 논의했다. NST는 지난 9일부터 11일까지 전남광주 고흥썬밸리리조트에서 ‘2026년 출연연 지역조직 역량 강화 워크숍’을...",
+     "link": "https://www.dailian.co.kr/news/view/1726722/?sc=Naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/119/0003165852?sid=105",
+     "source": "데일리안",
+     "pub": "2026-12-13T14:38+09:00",
+     "keyword": "출연연",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "NST가 2026년 출연연 지역조직 워크숍을 열어 지역산업 육성과 연계한 연구역량 강화 방안을 논의했다. 9일부터 11일까지 고흥에서 진행됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "정부·출연연 '지역조직' 역할 논의",
+       "source": "대전일보",
+       "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2320377"
+      },
+      {
+       "title": "NST, 출연연 지역조직과 지역혁신 역량 강화 방안 논의",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/13/2026121309350575577"
+      },
+      {
+       "title": "NST, 출연연 지역조직 ‘임무지향형 거점기관’ 육성 논의",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=01187366645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "“출연硏 지역조직, 혁신성장 전진기지로”…NST, 지역 R&D 대전환 모색",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10967669?ref=naver"
+      }
+     ]
+    },
+    {
+     "title": "배충식 총장 \"골든타임 3년···AI 경쟁력 '연결'서 답 찾아야\"",
+     "desc": "2027년 역대 최대 규모의 R&D 예산이 투자되는 가운데 연구자원을 파편화하는 것이 아니라 대학-출연연... 그는 \"역대 최대 R&D 예산과 예타 폐지, 출연연 PBS 폐지 등 우리나라는 현재 좋은 여건에 있다고 생각한다. 하지만...",
+     "link": "http://www.hellodd.com/news/articleView.html?idxno=114213",
+     "naver_link": "http://www.hellodd.com/news/articleView.html?idxno=114213",
+     "source": "대덕넷",
+     "pub": "2026-12-11T17:20+09:00",
+     "keyword": "출연연",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "배충식 KAIST 총장이 역대 최대 R&D 예산과 예타 폐지, 출연연 PBS 폐지 등을 언급하며 대학·출연연 연결을 통한 AI 경쟁력 확보를 강조했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "ETRI, 중소기업 기술난제 해결 앞장…기업성장도 견인",
+     "desc": "한국전자통신연구원(ETRI)은 중소벤처기업진흥공단이 수행하고 있는 ‘도약(Jump-Up) 프로그램’에 기술서포터 운영기관으로 참여해 기업 성장과 신규 시장 진출 등을 이끌고 있다고 11일 밝혔다. ETRI는 유망...",
+     "link": "https://www.sedaily.com/article/20125502?ref=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/011/0004691813?sid=102",
+     "source": "서울경제",
+     "pub": "2026-12-11T09:51+09:00",
+     "keyword": "ETRI",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "ETRI가 중소벤처기업진흥공단 '도약(Jump-Up) 프로그램'에 기술서포터 운영기관으로 참여해 중소기업의 기술 난제 해결과 신규 시장 진출을 지원하고 있다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "ETRI 점프업 프로그램, 중소기업 기술난제 해결...'기술 데스밸리' 극복...",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261213000112"
+      },
+      {
+       "title": "\"기술난제 해결로 시장 진출 돕는다\"···ETRI, 6개 기업 우수사례 공개",
+       "source": "대덕넷",
+       "link": "http://www.hellodd.com/news/articleView.html?idxno=114218"
+      },
+      {
+       "title": "ETRI 기술자문 받은 중기 6곳, 성장의 날개 달다",
+       "source": "금강일보",
+       "link": "https://www.ggilbo.com/news/articleView.html?idxno=1199119"
+      },
+      {
+       "title": "벼락에 망가지던 AI 경계장비, 고장 90% 줄였다",
+       "source": "프레시안",
+       "link": "https://www.pressian.com/pages/articles/2026121112102449281?utm_source=naver&utm_medium=search"
+      },
+      {
+       "title": "낙뢰 손상 90%↓·오경보율 1%대…ETRI, 中企 기술 난제 풀었다",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/future/2026/12/11/2026121108552344995"
+      },
+      {
+       "title": "ETRI, 中企 애로기술 해결사로 나섰다",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10966438?ref=naver"
+      },
+      {
+       "title": "ETRI, 중소기업 기술 난제 해결…사업화·시장진출 견인",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026121109380020967"
+      },
+      {
+       "title": "중기 '기술 데스밸리' 극복 돕는다…ETRI, 상용화·시장 진출 지원",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/it-science/cc-newmedia/6383431"
+      },
+      {
+       "title": "중소기업 성장 견인…ETRI, 인프라 활용 기술 난제 해결 지원",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261211036100063?input=1195m"
+      }
+     ]
+    },
+    {
+     "title": "KIAT, '2026 코리아 테크 페스티벌' 기술사업화 행사 개최…산·학·연·...",
+     "desc": "최우수상인 산업부 장관상은 ▲Re:spec(성균관대·석분슬러지 기반 되메움재 사업화) ▲Vacant(GIST·AI 기반 농촌 빈집 하자 분석·보수비 산정 서비스) ▲MOT20LAB(playhit)(국립부경대·스포츠 데이터 인프라 플랫폼)...",
+     "link": "https://www.dailian.co.kr/news/view/1726075/?sc=Naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/119/0003165254?sid=101",
+     "source": "데일리안",
+     "pub": "2026-12-11T08:58+09:00",
+     "keyword": "GIST",
+     "section": "유관기관동향",
+     "sub": "4대 과학기술원",
+     "alt_sections": {},
+     "summary": "KIAT가 2026 코리아 테크 페스티벌에서 기술사업화 행사를 열어 산·학·연 협력 성과를 공유했다. 최우수상은 산업부 장관상이 수여됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "한국전기연구원, 제3회 국방기술 발전 세미나 개최",
+     "desc": "한국전기연구원(KERI)은 10~11일 부산 웨스틴 조선 호텔에서 산·학·연·군 국방기술 전문가와 방산기업 관계자 등 150여 명이 참석한 가운데 ‘제3회 국방기술 발전 세미나’를 개최했다. 이번 세미나는 K-방산 수출...",
+     "link": "https://www.hankyung.com/article/202612113524h",
+     "naver_link": "https://n.news.naver.com/mnews/article/015/0005364582?sid=101",
+     "source": "한국경제",
+     "pub": "2026-12-11T08:47+09:00",
+     "keyword": "한국전기연구원",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "KERI가 10~11일 부산에서 제3회 국방기술 발전 세미나를 열어 150여 명이 참석한 가운데 첨단 무기체계 적용 전기기술과 방산 협력 방안을 논의했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "한국전기연구원, 국방기술 발전 세미나 개최…K-방산 전기화 협력 모색",
+       "source": "쿠키뉴스",
+       "link": "https://www.kukinews.com/article/view/kuk202612120006?mtm_campaign=naver"
+      },
+      {
+       "title": "전기연구원, 첨단 방산 전기기술 공동개발 모색",
+       "source": "핀포인트뉴스",
+       "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513293"
+      },
+      {
+       "title": "한국전기연구원, 제3회 국방기술 발전 세미나… K-방산 원천기술 협력 ...",
+       "source": "한국일보",
+       "link": "https://www.hankookilbo.com/news/article/A2026121109150000708?did=NA"
+      },
+      {
+       "title": "[사이언스 리포트] KERI '국방 전기화 세미나'·KAIST '햅틱스 학회 7관왕...",
+       "source": "뉴스웍스",
+       "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906349"
+      },
+      {
+       "title": "전기연, 첨단무기체계 적용 유망 전기기술 공유",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261211_0003904711"
+      }
+     ]
+    }
+   ],
+   "note": null,
+   "candidates": 291
+  },
+  "여성과학기술인": {
+   "items": [],
+   "note": null,
+   "candidates": 35
+  },
+  "참고보도": {
+   "items": [
+    {
+     "title": "공공기관 109곳 줄인다는데⋯‘숫자’ 너머 개혁 효과는[공공기관 개혁...",
+     "desc": "공공기관 통폐합과 지방 이전은 일단 단행하면 되돌리기 어려운 만큼 감축·이전 기관 수보다는 공공서비스 개선과 운영 효율화, 지역경제 파급효과 등을 종합적으로 평가할 수 있는 성과관리 체계 수립이 불가피하다....",
+     "link": "https://www.etoday.co.kr/news/view/2660143",
+     "naver_link": "https://www.etoday.co.kr/news/view/2660143",
+     "source": "이투데이",
+     "pub": "2026-12-14T05:00+09:00",
+     "keyword": "공공기관+통폐합",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "정부가 공공기관 109곳을 줄이는 방안을 추진하는 가운데, 통폐합과 지방 이전의 실제 개혁 효과를 공공서비스 개선과 운영 효율화 등으로 평가해야 한다는 지적을 전했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "발전 5사 통합·LH 분리⋯전기·주택 서비스 바뀔까[공공기관 개혁 100일...",
+     "desc": "아울러 대구시가 2022년 공공기관 통폐합을 단행한 뒤 운영 부실과 실효성 논란으로 일부 기관을 다시 분리·재편한 사례를 거론하며 불필요한 통합과 분리가 반복되지 않도록 산업별 시장구조·경쟁체제 영향과 서비스...",
+     "link": "https://www.etoday.co.kr/news/view/2660146",
+     "naver_link": "https://www.etoday.co.kr/news/view/2660146",
+     "source": "이투데이",
+     "pub": "2026-12-14T05:00+09:00",
+     "keyword": "공공기관+통폐합",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "발전 5사 통합과 LH 분리 등 공공기관 재편 추진을 다루며, 대구시가 2022년 통폐합 후 일부 기관을 다시 분리한 사례를 들어 불필요한 통합과 분리의 반복을 경계했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "병력절벽 시대, 여성 인재를 품는 군대로 [장명선의 이슈와 쟁점]",
+     "desc": "규정하고, 과학기술 강군 육성에 맞추어 간부비율을 유연하게 편성하도록 규정했다. 따라서 여성징병제... 육아휴직 이용율(여군 45.7%, 남군 9.5%)은 국가공무원(여성 96.5%, 남성 45.6%)에 비하면 턱없이 낮고...",
+     "link": "https://www.womennews.co.kr/news/articleView.html?idxno=285634",
+     "naver_link": "https://n.news.naver.com/mnews/article/310/0000142617?sid=110",
+     "source": "여성신문",
+     "pub": "2026-12-13T23:00+09:00",
+     "keyword": "육아+과학기술",
+     "section": "참고보도",
+     "sub": "일·가정양립",
+     "alt_sections": {},
+     "summary": "병력 감소 시대에 여성 인재를 포용하는 군 제도 개편 필요성을 짚으며, 군 육아휴직 이용률이 여군 45.7%, 남군 9.5%로 집계됐다고 전했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "대구과학고 총학생회 명의 ‘대법원장 탄핵 비판’ 선언문 논란",
+     "desc": "전국 8개 영재학교 학생들이 참여한 당시 성명에는 2024년도 R&D 예산안 철회와 이공계 학생 및 연구자들과의 충분한 소통을 요구하는 내용이 담겼다.한편 경북대 총학생회는 지난 11일 중앙운영위원회를 거쳐 조 대법원장...",
+     "link": "https://www.yeongnam.com/web/view.php?key=20261213025446306",
+     "naver_link": "https://www.yeongnam.com/web/view.php?key=20261213025446306",
+     "source": "영남일보",
+     "pub": "2026-12-13T11:36+09:00",
+     "keyword": "이공계",
+     "section": "참고보도",
+     "sub": "인재·채용",
+     "alt_sections": {},
+     "summary": "대구과학고 총학생회 명의의 대법원장 탄핵 비판 선언문이 논란이 됐으며, 해당 성명에는 전국 영재학교 학생들이 참여해 R&D 예산안 철회와 연구자와의 소통을 요구한 내용이 담겼다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "2040년 85세 이상 여성 159만명… 노후소득·돌봄 과제",
+     "desc": "초고령 여성 인구의 증가는 성별 임금격차와 경력단절을 고려한 노후소득 보장과 함께 의료·요양 서비스, 지역사회 돌봄 체계 마련을 주요 정책 과제로 제기한다. ■ 용어 설명 - 장래인구추계 : 출산율...",
+     "link": "https://www.womennews.co.kr/news/articleView.html?idxno=285609",
+     "naver_link": "https://n.news.naver.com/mnews/article/310/0000142594?sid=102",
+     "source": "여성신문",
+     "pub": "2026-12-11T19:46+09:00",
+     "keyword": "성별 임금격차",
+     "section": "참고보도",
+     "sub": "다양성·포용",
+     "alt_sections": {},
+     "summary": "2040년 85세 이상 여성이 159만명에 이를 것으로 전망되며, 성별 임금격차와 경력단절을 고려한 노후소득 보장과 돌봄 체계 마련이 과제로 제기됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 97
+  },
+  "기고칼럼": {
+   "items": [],
+   "note": null,
+   "candidates": 7
+  }
+ }
+}
