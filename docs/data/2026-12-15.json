@@ -1,0 +1,1242 @@
+{
+ "generated": "2026-12-15T07:30:42.604834+09:00",
+ "start": "2026-12-14T07:30:39+09:00",
+ "end": "2026-12-15T07:30:42.604834+09:00",
+ "window_label": "12/14(월) 07:30 ~ 12/15(화) 07:30",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input": 178648,
+  "output": 30863,
+  "cache_read": 43827,
+  "cache_write": 6261,
+  "calls": 8,
+  "max_prompt": 72787,
+  "cost": 0.034517195,
+  "cost_usd": 0.03452
+ },
+ "sections": {
+  "WISET 직접 언급": {
+   "items": [
+    {
+     "title": "도망가는 암세포 잡자…석사 2년 차가 이끈 연구팀 ‘대상’",
+     "desc": "한국여성과학기술인육성재단(WISET)의 '여대학원생 공학연구팀제 지원사업' 심화과정 대상(부총리 겸... 홍 씨는 \"여성 대학원생이라면 분야와 관계없이 WISET 사업에 꼭 참여해 봤으면 좋겠다\"고 권했다. \"연구책임자로서...",
+     "link": "https://www.womennews.co.kr/news/articleView.html?idxno=285216",
+     "naver_link": "https://n.news.naver.com/mnews/article/310/0000142623?sid=102",
+     "source": "여성신문",
+     "pub": "2026-12-14T09:00+09:00",
+     "keyword": "WISET",
+     "section": "WISET 직접 언급",
+     "sub": "WISET 관련",
+     "alt_sections": {
+      "참고보도": "인재·채용"
+     },
+     "summary": "WISET '여대학원생 공학연구팀제 지원사업' 심화과정에서 석사 2년 차가 이끈 연구팀이 대상을 받았다. 같은 사업 수상 소식을 전한 기사 2건과 묶였다.",
+     "importance": "★★★",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "폐타이어·캐슈넛 껍질로 활성탄을…서울시립대 연구팀 부총리상",
+       "source": "여성신문",
+       "link": "https://www.womennews.co.kr/news/articleView.html?idxno=285678"
+      },
+      {
+       "title": "하늘 위 드론, 어딜 찍나 땅에서 알아낸다...전남대 연구팀 장관상",
+       "source": "여성신문",
+       "link": "https://www.womennews.co.kr/news/articleView.html?idxno=285630"
+      }
+     ]
+    }
+   ],
+   "note": null,
+   "candidates": 3
+  },
+  "정부정책동향": {
+   "items": [
+    {
+     "title": "[단독] '단기 육아휴직' 시행 3개월… 신청자 70%가 '아빠'",
+     "desc": "14일 고용노동부에 따르면 지난달 30일 기준 올해 단기 육아휴직 급여 수급자는 총 405명으로 집계됐다. 수급자 중 남성이 70%(282명)로 여성(123명)의 두 배 이상을 차지했다. 기업 규모별로 보면 대기업이 54%(217명)이고...",
+     "link": "https://www.segye.com/newsView/20261214515011?OutUrl=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/022/0004182937?sid=102",
+     "source": "세계일보",
+     "pub": "2026-12-14T17:48+09:00",
+     "keyword": "고용노동부+여성",
+     "section": "정부정책동향",
+     "sub": "고용노동부",
+     "alt_sections": {},
+     "summary": "고용노동부에 따르면 올해 단기 육아휴직 급여 수급자 405명 중 남성이 70%(282명)로 여성의 두 배 이상이었다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "\"나만 눈치 보며 휴직했나\"…육아휴직 '스펙 쌓기' 논란에 뿔난 부모들",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026121408204766286"
+      }
+     ]
+    },
+    {
+     "title": "7년간 5조2619억 투입해 AI·첨단 석박사 매년 2만5500명 키운다",
+     "desc": "교육부와 한국연구재단은 14일 이 같은 내용을 담은 '5단계 BK21 사업 기본계획 시안'을 공개했다. 1999년... 인문사회와 기초과학 등을 지원하는 '기초·핵심인재' 유형은 410개 내외를 선정한다. 인재양성 지원...",
+     "link": "https://www.fnnews.com/news/202612141141346256",
+     "naver_link": "https://n.news.naver.com/mnews/article/014/0005618741?sid=102",
+     "source": "파이낸셜뉴스",
+     "pub": "2026-12-14T12:01+09:00",
+     "keyword": "교육부+과학",
+     "section": "정부정책동향",
+     "sub": "교육부",
+     "alt_sections": {
+      "유관기관동향": "기타 유관기관"
+     },
+     "summary": "교육부와 한국연구재단은 5단계 BK21 사업 기본계획 시안을 발표했다. 7년간 5조2619억원을 투입해 AI·첨단 석박사 인재를 양성한다는 내용이다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "AI·융합인재 별도 키운다…BK21 사업에 7년간 5.3조원 투입",
+       "source": "동아일보",
+       "link": "https://www.donga.com/news/Society/article/all/20261214/135197128/1"
+      },
+      {
+       "title": "5단계 BK21, 7년간 5조2619억 투입… 4단계보다 52% 증액",
+       "source": "교수신문",
+       "link": "https://www.kyosu.net/news/articleView.html?idxno=213776"
+      },
+      {
+       "title": "교육부, BK21 5단계 사업에 연 7517억원 투입",
+       "source": "메트로신문",
+       "link": "https://www.metroseoul.co.kr/article/20261214501013"
+      },
+      {
+       "title": "BK21 5조원 시대…AI·지역인재 집중 육성",
+       "source": "아시아투데이",
+       "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005403"
+      },
+      {
+       "title": "대학원 진학 희망 학부생도 월 100만원…인재 양성에 7년간 5.3조 투입",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20126370?ref=naver"
+      },
+      {
+       "title": "교육부, 5단계 BK21 기본계획 시안 공청회…7년간 5.2조 투입·비수도권...",
+       "source": "아주경제",
+       "link": "https://www.ajunews.com/view/20261214130939827"
+      },
+      {
+       "title": "대학원 인재 양성에 7년간 5조3000억원 투입…학부생부터 박사후연구원...",
+       "source": "경향신문",
+       "link": "https://www.khan.co.kr/article/202612141205001"
+      },
+      {
+       "title": "지방대 박사생에 월 195만원…BK21 연구장학금 학부생까지 확대",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2660412"
+      },
+      {
+       "title": "대학원 인재 양성에 5.3조 투입…지역 대학 박사 월 195만 원 지원",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/society/education/6385657"
+      },
+      {
+       "title": "교육부, 5단계 BK21에 5조원 투입…비수도권 박사과정 장학금 월 195만원...",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261214000144"
+      }
+     ]
+    },
+    {
+     "title": "정부, '모두의 AI'에 내년 2500억 투입…성과 따라 지원금 차등",
+     "desc": "과학기술정보통신부가 국민 누구나 쓸 수 있는 '모두의 AI' 서비스에 내년 2500억원을 투입한다. 정부는 이 가운데 GPU 지원금 1700억원을 컨소시엄별 이용 실적에 따라 차등 배분할 계획이다. 에이전트 서비스의 외부...",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906682",
+     "naver_link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906682",
+     "source": "뉴스웍스",
+     "pub": "2026-12-14T17:36+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부가 모두의 AI에 내년 2500억원을 투입하며, 이 중 GPU 지원금 1700억원을 컨소시엄별 이용 실적에 따라 차등 배분한다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "이용자 늘면 연산비용 급증…참여기업 부담",
+       "source": "한국경제",
+       "link": "https://www.hankyung.com/article/2026121493641"
+      },
+      {
+       "title": "정부, ‘모두의 AI’ 최소 2030년까지 지원 … 이후 자생력 확보 관건",
+       "source": "뉴데일리경제",
+       "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450345.html"
+      },
+      {
+       "title": "정부, '모두의 AI' 내년에 1700억 차등 배분…이용자 선택 못 받으면 GPU...",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261214_0003908430"
+      },
+      {
+       "title": "'모두의 AI' 인프라 지원비 1700억원…이용자 수 따라 차등 배분",
+       "source": "IT조선",
+       "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003325"
+      }
+     ]
+    },
+    {
+     "title": "지난달 ICT 수출 ‘역대 최대’…반도체가 전체 수출 절반 넘어",
+     "desc": "과학기술정보통신부와 산업통상부는 올해 11월 ICT 수출액이 778억 9천만 달러(약 103조 원)로 지난해 같은 달보다 206.2% 증가했다고 오늘(14일) 밝혔습니다. 역대 최대 ICT 수출액을 기록했던 지난 9월의 751억 4천만...",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738026&ref=A",
+     "naver_link": "https://n.news.naver.com/mnews/article/056/0012312721?sid=105",
+     "source": "KBS",
+     "pub": "2026-12-14T15:25+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부와 산업통상부는 11월 ICT 수출액이 778억9천만달러로 206.2% 증가해 역대 최대를 기록했다고 14일 밝혔다. 반도체 수출은 전체 수출의 절반을 넘었다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "AI·메모리 수요 폭발… 반도체, 韓수출 절반 돌파",
+       "source": "세계일보",
+       "link": "https://www.segye.com/newsView/20261214515241?OutUrl=naver"
+      },
+      {
+       "title": "[그래픽] ICT 수출 역대 최대…반도체 600억달러 첫 돌파",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISI20261214_0002319102"
+      },
+      {
+       "title": "11월 ICT 수출 778억9천만 달러로 역대 최대, 반도체 수출 비중 첫 50% 돌...",
+       "source": "비즈니스포스트",
+       "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454438"
+      },
+      {
+       "title": "“반도체가 韓 수출 절반 넘어”…11월 ICT 수출 역대 최대",
+       "source": "디지털타임스",
+       "link": "https://www.dt.co.kr/article/12100536?ref=naver"
+      },
+      {
+       "title": "반도체, 사상 첫 전체 수출 절반 돌파... 중소·중견기업 ICT 수출은 뒷걸...",
+       "source": "한국일보",
+       "link": "https://www.hankookilbo.com/news/article/A2026121414100005666?did=NA"
+      },
+      {
+       "title": "반도체, 사상 처음 韓 전체 수출의 절반 넘어…11월 ICT 수출 역대 최대",
+       "source": "동아일보",
+       "link": "https://www.donga.com/news/Economy/article/all/20261214/135194718/1"
+      },
+      {
+       "title": "11월 ICT 수출 역대 최대…반도체가 韓 전체 수출의 절반",
+       "source": "TV조선",
+       "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/14/2026121490160.html"
+      },
+      {
+       "title": "11월 ICT 수출 778억 달러 '역대 최대'…반도체 월간 600억 달러 첫 돌파",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/economy/trend/6385687"
+      },
+      {
+       "title": "반도체, 사상 첫 전체 수출 과반 '독주'…ICT 역대 최대 속 대기업·AI 쏠...",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261214000300"
+      },
+      {
+       "title": "반도체 630억 달러 수출...한국 수출액 절반 첫 돌파",
+       "source": "지디넷코리아",
+       "link": "https://zdnet.co.kr/view/?no=20261214110130"
+      },
+      {
+       "title": "11월 ICT 수출 778억달러…역대 최대",
+       "source": "매일신문",
+       "link": "https://www.imaeil.com/page/view/2026121413210228037"
+      },
+      {
+       "title": "반도체가 수출 절반 넘었다 … 11월 ICT 수출 206% 폭증 속 쏠림 심화·中...",
+       "source": "뉴데일리경제",
+       "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450137.html"
+      },
+      {
+       "title": "11월 ICT 수출 779억달러 ‘역대 최대’… 반도체, 전체 수출 첫 절반 돌...",
+       "source": "조선비즈",
+       "link": "https://biz.chosun.com/science-chosun/science/2026/12/14/24RYXTUMRJAPTMNVZ2DCLQV2AY/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+      },
+      {
+       "title": "11월 ICT 수출 역대 최대…반도체가 韓수출 절반 이상",
+       "source": "SBS",
+       "link": "https://biz.sbs.co.kr/article_hub/20000352553?division=NAVER"
+      },
+      {
+       "title": "11월 ICT 수출 778.9억달러, 역대 최대…반도체가 전체 수출의 절반 이상",
+       "source": "부산일보",
+       "link": "https://www.busan.com/view/busan/view.php?code=2026121411074098596"
+      },
+      {
+       "title": "견고한 AI發 수요…11월 ICT 수출 778.9억 달러 ‘역대 최대’",
+       "source": "대한경제",
+       "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141001028920133"
+      },
+      {
+       "title": "반도체가 韓 수출 절반 넘었다…11월 ICT 수출 역대 최대",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=02086086645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "AI 훈풍에 11월 ICT 수출 780억 달러 육박…반도체 630억 달러",
+       "source": "아주경제",
+       "link": "https://www.ajunews.com/view/20261213102942082"
+      },
+      {
+       "title": "한계 모르는 정보통신산업 수출… 11월(778억 달러) 역대 최대 기록",
+       "source": "국제신문",
+       "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261214.99099004283"
+      },
+      {
+       "title": "11월 정보통신 무역수지 550.3억 달러, 역대 최대 실적",
+       "source": "더팩트",
+       "link": "https://news.tf.co.kr/read/economy/2400326.htm"
+      }
+     ]
+    },
+    {
+     "title": "정부에 돌아온 R&D 기술료 4년 새 44%↓…대기업은 87% 급감",
+     "desc": "과학기술정보통신부·KISTEP의 국가연구개발사업 조사·분석 통계를 수록한 '2025 과학기술 통계백서'에 따르면 기업 부문 집행액은 2020년 6조1784억원에서 2024년 6조9560억원으로 12.6% 증가했다. 연도별로는 2021년...",
+     "link": "https://www.newsis.com/view/NISX20261214_0003907392",
+     "naver_link": "https://n.news.naver.com/mnews/article/003/0014381857?sid=101",
+     "source": "뉴시스",
+     "pub": "2026-12-14T14:25+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {
+      "유관기관동향": "정부출연연구기관"
+     },
+     "summary": "과기정통부·KISTEP의 '2025 과학기술 통계백서'에 따르면 정부로 돌아온 R&D 기술료가 4년 새 44% 줄었고, 대기업은 87% 급감했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "국민 누구나 AI 쓰는 시대…모두의 AI '모두아이' 출범",
+     "desc": "과학기술정보통신부는 14일 서울 광진구 파이팩토리에서 배경훈 부총리 겸 과기정통부 장관과 SK텔레콤·KT·카카오 최고경영자(CEO), 일반 국민 등 300여명이 참석한 가운데 모두아이 출시 행사를 개최했다. 모두아이는...",
+     "link": "https://www.yna.co.kr/view/AKR20261214060300017?input=1195m",
+     "naver_link": "https://n.news.naver.com/mnews/article/001/0016497689?sid=105",
+     "source": "연합뉴스",
+     "pub": "2026-12-14T14:00+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부는 SKT·KT·카카오와 함께 전 국민 무료 AI 서비스 '모두의 AI' 출범 행사를 열었다. 배경훈 부총리 겸 장관이 참석했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "정부, ‘모두의 AI’ 출시 D-1…SKT·KT·카카오 주요 서비스 공개",
+       "source": "쿠키뉴스",
+       "link": "https://www.kukinews.com/article/view/kuk202612140111?mtm_campaign=naver"
+      },
+      {
+       "title": "전화·카톡으로 쓰는 '모두의 AI'…배경훈 \"아이처럼 키워달라\"",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=02538726645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "'모두의 AI' 써보니…안부 전화 걸고 전셋집 찾고 선물 결제까지",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/14/2026121413172284181"
+      },
+      {
+       "title": "SKT·KT·카카오 '모두의 AI' 국민 일상 바꾼다",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261214000290"
+      },
+      {
+       "title": "전 국민 무료 AI 이용 '모두의 AI' 오늘 공개",
+       "source": "YTN",
+       "link": "https://www.ytn.co.kr/_ln/0105_202612141401064684"
+      },
+      {
+       "title": "[현장] AI가 전화 걸고 매물 찾고 기차표 안내…'모두의 AI' 출격",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1727021/?sc=Naver"
+      },
+      {
+       "title": "베일 벗은 ‘국민 AI비서’ …“15일부터 공식 출범, 공공서비스·KTX 예...",
+       "source": "디지털데일리",
+       "link": "https://www.ddaily.co.kr/page/view/2026121410083141140"
+      },
+      {
+       "title": "AI가 내 번호로 식당에 전화건다...SKT ‘에이닷올’ 15일 출시",
+       "source": "지디넷코리아",
+       "link": "https://zdnet.co.kr/view/?no=20261214115024"
+      },
+      {
+       "title": "SKT, AI가 대신 전화하고 길 안내하는 ‘에이닷올’ 15일 출시",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1726996/?sc=Naver"
+      },
+      {
+       "title": "[모두의 AI] SKT '에이닷올' \"전화 대신 걸기⋯길 안내도\"",
+       "source": "아이뉴스24",
+       "link": "http://www.inews24.com/view/2037004"
+      },
+      {
+       "title": "전 국민 쓰는 ‘모두의 AI’ 출시…AI 에이전트 시대 열렸다",
+       "source": "경향신문",
+       "link": "https://www.khan.co.kr/article/202612141401001"
+      },
+      {
+       "title": "\"기차표 예매해줘\"…스마트폰 안 켜도 '진짜 비서'가 척척",
+       "source": "한국경제",
+       "link": "https://www.hankyung.com/article/202612148370g"
+      },
+      {
+       "title": "'모두의 AI' 15일 출시…전화·카톡·TV로 국산 AI 쓴다",
+       "source": "지디넷코리아",
+       "link": "https://zdnet.co.kr/view/?no=20261214093006"
+      },
+      {
+       "title": "SKT, 모두의 AI '에이닷올' 출시",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/photos/8262165"
+      },
+      {
+       "title": "전화·카톡·TV로 AI 활용한다 … 정부·SKT·KT·카카오, 공공서비스 기...",
+       "source": "뉴데일리경제",
+       "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450179.html"
+      },
+      {
+       "title": "AI가 내 번호로 대신 전화하고 증명서도 뗀다…SKT '에이닷올' 출시",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261214_0003907892"
+      },
+      {
+       "title": "전국민 AI 시대 첫발…민관 협력 프로젝트 '모두의 AI' 출격",
+       "source": "디지털투데이",
+       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722326"
+      },
+      {
+       "title": "\"특별번호로 누구나 쉽게\" SKT, 모두의 AI '에이닷올' 출시",
+       "source": "한국일보",
+       "link": "https://daily.hankooki.com/news/articleView.html?idxno=1435173"
+      },
+      {
+       "title": "SKT·KT·카카오, 국민 누구나 쓰는 ‘모두의 AI’ 공개…15일 정식 출시",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1726836/?sc=Naver"
+      },
+      {
+       "title": "내일부터 '모두의 AI' 무료로…공공서비스부터 KTX까지",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026121411451341454"
+      },
+      {
+       "title": "대신 전화걸고 기차예매도…SKT·KT·카카오, 국민 AI비서 3파전",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261214086000017?input=1195m"
+      },
+      {
+       "title": "전화로 기차표 예매, 카톡으로 증명서 발급…베일 벗은 '모두의 AI'",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261214_0003907373"
+      },
+      {
+       "title": "SKT·카카오·KT '모두의 AI' 15일 출시…전화·카톡·TV로 쓰는 생활 속...",
+       "source": "뉴스웍스",
+       "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906594"
+      },
+      {
+       "title": "\"전화 걸고 기차표도 예매\"…SKT, 대국민 AI '에이닷올' 출시",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/it-science/cc-newmedia/6385968"
+      },
+      {
+       "title": "'모두의 AI' 드디어 내일 첫 선…정부 \"국민과 함께 키우자\"",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/it-science/internet-platform/6385897"
+      },
+      {
+       "title": "전화·카톡으로 KTX 예매부터 증명서 발급까지…'모두의 AI' 공개",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/14/2026121409184475930"
+      },
+      {
+       "title": "전화·문자·카톡으로 AI 이용…‘모두의 AI’ 내일 정식 출시",
+       "source": "KBS",
+       "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737983&ref=A"
+      },
+      {
+       "title": "KTX 예매·연말정산 안내까지…카톡에 들어온 국민 AI '톡톡박사'",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261214_0003907817"
+      },
+      {
+       "title": "SKT·카카오·KT '모두의 AI', 서비스 차별점은...",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261214000255"
+      },
+      {
+       "title": "SKT·KT·카카오, ‘모두의 AI’ 첫 공개 … 각양각색 'AI 비서' 시대 열...",
+       "source": "뉴데일리경제",
+       "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450155.html"
+      },
+      {
+       "title": "전 국민 무료 '모두의 AI'‥ 출시 전 첫 공개",
+       "source": "MBC",
+       "link": "https://imnews.imbc.com/replay/2026/nw1200/article/10000364_36967.html"
+      },
+      {
+       "title": "피클 하루 이용자 120만명 돌파…정부도 '모두의 AI'로 에이전트 경쟁 가...",
+       "source": "아주경제",
+       "link": "https://www.ajunews.com/view/20261214110130735"
+      }
+     ]
+    },
+    {
+     "title": "韓, 15년만에 아태 전기통신협의체 의장단 진출…부의장 배출",
+     "desc": "과학기술정보통신부는 14∼15일 캄보디아 프놈펜에서 열린 제17차 APT 총회에서 최준호 중앙전파관리소장이 회원국의 지지를 받아 부의장으로 선출됐다고 밝혔다. APT는 아태지역 정보통신 발전과 역내 협력 증진을 위해...",
+     "link": "https://www.yna.co.kr/view/AKR20261214058600017?input=1195m",
+     "naver_link": "https://n.news.naver.com/mnews/article/001/0016497688?sid=105",
+     "source": "연합뉴스",
+     "pub": "2026-12-14T14:00+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부는 최준호 중앙전파관리소장이 APT 총회 부의장으로 선출됐다고 밝혔다. 15년 만의 의장단 진출이다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "韓, APT 총회 부의장 진출…15년만에 의장단 재입성",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261214000044"
+      },
+      {
+       "title": "최준호 중앙전파관리소장, 아태전기통신협의체 총회 부의장 선출",
+       "source": "지디넷코리아",
+       "link": "https://zdnet.co.kr/view/?no=20261214121756"
+      },
+      {
+       "title": "한국, APT 총회 부의장 진출…15년 만에 의장단 복귀",
+       "source": "디지털투데이",
+       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722333"
+      },
+      {
+       "title": "韓, 아태전기통신협의체 부의장으로…15년 만에 의장단 복귀",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261214_0003907365"
+      },
+      {
+       "title": "韓, APT 총회 부의장 진출…최준호 전파관리소장 선출",
+       "source": "디지털데일리",
+       "link": "https://www.ddaily.co.kr/page/view/2026121409250605913"
+      },
+      {
+       "title": "한국, 아태 정보통신 정책 논의 이끈다…APT 총회 부의장 선출",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/it-science/cc-newmedia/6385528"
+      },
+      {
+       "title": "한국, 아·태 전기통신협의체 부의장 선출…정보통신 주도력 강화",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/14/2026121409343659755"
+      },
+      {
+       "title": "한국, 15년 만에 아·태 전기통신 정책 국제기구 의장단 진출",
+       "source": "한국일보",
+       "link": "https://www.hankookilbo.com/news/article/A2026121415170004659?did=NA"
+      },
+      {
+       "title": "한국, 아태전기통신협의체 부의장 진출…15년 만에 의장단 복귀",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1726963/?sc=Naver"
+      }
+     ]
+    },
+    {
+     "title": "'전 국민 인공지능 경진대회' 500만 명 참여…\"AI, 국민들 삶에 본격 확...",
+     "desc": "과학기술정보통신부가 국산 AI 활용을 통한 기술 주권 확보를 위해 올해 진행한 '전 국민 인공지능 경진대회'의 성과를 공유했습니다. 배경훈 부총리는 올해는 각자의 눈높이에서 인공지능을 체험하고 활용하는 것에...",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891728&plink=ORI&cooper=NAVER",
+     "naver_link": "https://n.news.naver.com/mnews/article/055/0001410356?sid=102",
+     "source": "SBS",
+     "pub": "2026-12-14T12:38+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부는 국산 AI 활용을 위한 '전 국민 인공지능 경진대회'에 500만 명이 참여했다며 성과를 공유했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "AI·디지털트윈으로 감염병 관리…병원 현장서 실증",
+     "desc": "류제명 과학기술정보통신부 제2차관은 14일 충북 청주시 오송읍 베스티안병원을 방문해 AI·디지털트윈 기반 감염병 관리 시스템 실증 현장을 점검했다고 과기정통부가 밝혔다. 과기정통부는 'AI 기반 안전관리 분야...",
+     "link": "https://www.yna.co.kr/view/AKR20261213013700017?input=1195m",
+     "naver_link": "https://n.news.naver.com/mnews/article/001/0016496622?sid=105",
+     "source": "연합뉴스",
+     "pub": "2026-12-14T08:30+09:00",
+     "keyword": "과기정통부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "류제명 과기정통부 제2차관이 베스티안병원을 방문해 AI·디지털트윈 기반 감염병 관리 시스템 실증 현장을 점검했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "AI 디지털트윈 의료 실증 현장 방문한 류제명 차관",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261214000840"
+      },
+      {
+       "title": "류제명 차관, AI 디지털트윈 의료 실증 현장방문",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261214000839"
+      },
+      {
+       "title": "류제명 과기정통부 2차관, AI 디지털트윈 의료 실증 현장방문",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261214000837"
+      },
+      {
+       "title": "AI 디지털트윈 의료 실증 현장 찾은 류제명 과기정통부 2차관",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261214000838"
+      },
+      {
+       "title": "감염병 대응에 AI 투입…환자·의료진 안전 지킨다",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=02082806645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "감염병 위험 관리도 AI 기반으로…격리 병실 지응화 첫 사례",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/it-science/internet-platform/6385360"
+      },
+      {
+       "title": "과기정통부, AI·디지털트윈으로 감염병 관리…의료현장 확산 모색",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261214000006"
+      },
+      {
+       "title": "과기정통부, AI·디지털트윈 감염병 관리 실증 점검",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1726279/?sc=Naver"
+      },
+      {
+       "title": "공기 중 바이러스 감지해 병실 음압 조절…오송서 AI 실증",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026121114114030645"
+      },
+      {
+       "title": "격리병동에 들어온 AI·디지털트윈…과기정통부, 기술 실증 지원",
+       "source": "디지털투데이",
+       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722184"
+      }
+     ]
+    },
+    {
+     "title": "[AI기본법 개선 쟁점 ①] 집행 준비 충분한가…“계도 연장, 조항별로 따...",
+     "desc": "과기정통부에 따르면 연구반 논의와 국가AI전략위원회 검토를 거쳐 현재 제도개선 초안도 마련된 상태다.... 과기정통부 고위 관계자는 “계도기간 연장과 관련해서는 이견이 많아 의견을 들어보고 있다”고 말했다. 한...",
+     "link": "https://www.ddaily.co.kr/page/view/2026121315100496885",
+     "naver_link": "https://n.news.naver.com/mnews/article/138/0002251934?sid=105",
+     "source": "디지털데일리",
+     "pub": "2026-12-14T08:01+09:00",
+     "keyword": "과기정통부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부는 AI기본법 제도개선 초안을 마련했으나 계도기간 연장을 두고 이견이 많아 의견 수렴을 진행 중이라고 전했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 716
+  },
+  "유관기관동향": {
+   "items": [
+    {
+     "title": "산학연관 우주수송 역량 모은다···17일 대전서 첫 컨퍼런스",
+     "desc": "박순영 우주항공청 재사용발사체프로그램장이 국가 우주수송 역량 확대 전략을 발표하고, 한영민 한국항공우주연구원 우주발사체연구소장은 누리호에서 차세대발사체로 이어지는 국내 발사체 개발 방향을 소개한다....",
+     "link": "http://www.hellodd.com/news/articleView.html?idxno=114227",
+     "naver_link": "http://www.hellodd.com/news/articleView.html?idxno=114227",
+     "source": "대덕넷",
+     "pub": "2026-12-14T18:54+09:00",
+     "keyword": "한국항공우주연구원",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "우주항공청과 항공우주연구원 등이 17일 대전에서 국가 우주수송 역량 확대 전략을 논의하는 첫 컨퍼런스를 연다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "특구재단, 연구소기업 '아크로멧' 200억 추가 투자유치 성공",
+     "desc": "정부출연연구기관의 원천기술로 설립된 연구소기업 아크로멧이 200억원 규모의 시리즈B 투자 유치에... 의미\"라며 \"출연연 기술출자와 사업화 지원을 바탕으로 성장한 아크로멧 사례를 토대로 연구소기업의...",
+     "link": "https://www.newsis.com/view/NISX20261214_0003908291",
+     "naver_link": "https://n.news.naver.com/mnews/article/003/0014382484?sid=102",
+     "source": "뉴시스",
+     "pub": "2026-12-14T16:47+09:00",
+     "keyword": "출연연",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "정부출연연구기관의 원천기술로 설립된 연구소기업 아크로멧이 200억원 규모 시리즈B 투자를 유치했다고 특구재단이 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "출연연 기술로 창업한 아크로멧, 200억 원 투자 유치 성공",
+       "source": "뉴데일리",
+       "link": "https://cc.newdaily.co.kr/site/data/html/2026/12/14/2026121450299.html"
+      },
+      {
+       "title": "특구재단·재료연, 200억 규모 투자유치 결실",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20126474?ref=naver"
+      },
+      {
+       "title": "“터질게 결국 터졌다”…재료硏 연구소기업, 200억 투자유치 ‘잭팟’",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10968942?ref=naver"
+      },
+      {
+       "title": "재료연 기술출자 기업 아크로멧, 200억원 투자 유치",
+       "source": "중앙일보",
+       "link": "https://www.joongang.co.kr/article/25487357"
+      },
+      {
+       "title": "연구소기업 아크로멧, 200억 투자유치…글로벌 딥테크 기업 도약",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261214000091"
+      }
+     ]
+    },
+    {
+     "title": "[기후테크 솔루션데이 2027]“AI로 기후정보 분석”…데이터 기반 기후...",
+     "desc": "이어진 토론에서는 김형준 한국과학기술원(KAIST) 교수를 좌장으로 신동평 한국과학기술기획평가원 센터장, 정승현 한국건설기술연구원 연구위원, 양혜영 한국과학기술정보연구원 팀장 등이 참여해 데이터·플랫폼 기반...",
+     "link": "https://www.etnews.com/20261214000295",
+     "naver_link": "https://n.news.naver.com/mnews/article/030/0003496768?sid=105",
+     "source": "전자신문",
+     "pub": "2026-12-14T16:01+09:00",
+     "keyword": "KAIST",
+     "section": "유관기관동향",
+     "sub": "4대 과학기술원",
+     "alt_sections": {},
+     "summary": "기후테크 솔루션데이 2027에서 AI 기반 기후정보 분석과 데이터 기반 기후 대응 방안이 논의됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "폴리텍대·KAIST, 피지컬 AI 인재 양성 교육 속도낸다",
+     "desc": "한국폴리텍대학과 한국과학기술원(KAIST)이 피지컬 인공지능(AI) 시대에 필요한 제조 현장 인재를 양성하기... 지난 4월에는 KAIST에서 공동 포럼을 열고 피지컬 AI 확산이 일자리와 직무에 미칠 영향을 논의했다. 이날...",
+     "link": "https://www.newsis.com/view/NISX20261214_0003907755",
+     "naver_link": "https://n.news.naver.com/mnews/article/003/0014381791?sid=102",
+     "source": "뉴시스",
+     "pub": "2026-12-14T14:00+09:00",
+     "keyword": "KAIST",
+     "section": "유관기관동향",
+     "sub": "4대 과학기술원",
+     "alt_sections": {},
+     "summary": "한국폴리텍대학과 KAIST가 제조 현장의 피지컬 AI 인재 양성 교육을 확대하기로 했다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "폴리텍대학-카이스트 협력 지속…\"피지컬 AI 현장인재 육성\"",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612141604240915"
+      },
+      {
+       "title": "\"제조 현장 피지컬AI 인재 양성 필요\"…폴리텍대학, 교육 모델 논의",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261214000846"
+      },
+      {
+       "title": "로봇 도입부터 고장 복구까지…폴리텍·KAIST, ‘피지컬 AI’ 인재 키운...",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10968528?ref=naver"
+      },
+      {
+       "title": "폴리텍-KAIST, 피지컬 AI 인재상 논의…직업교육 미래 포럼 개최",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1726921/?sc=Naver"
+      }
+     ]
+    },
+    {
+     "title": "교육부, BK21에 7년간 5.3조 투입…AI 인재 양성 강화",
+     "desc": "교육부와 한국연구재단은 15일 서울 코엑스 마곡에서 '5단계 두뇌한국(BK)21 사업 기본계획 시안' 공청회를 개최하고 대학 현장 의견을 수렴한다고 14일 밝혔다. BK21은 석·박사급 우수 인재 양성과 세계적 수준의...",
+     "link": "https://www.etnews.com/20261214000156",
+     "naver_link": "https://n.news.naver.com/mnews/article/030/0003496567?sid=100",
+     "source": "전자신문",
+     "pub": "2026-12-14T12:01+09:00",
+     "keyword": "한국연구재단",
+     "section": "유관기관동향",
+     "sub": "기타 유관기관",
+     "alt_sections": {},
+     "summary": "교육부와 한국연구재단이 5단계 BK21 사업 기본계획 시안을 발표하고 7년간 5.3조원을 투입한다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "석·박사급 인재 양성에 7년간 5.3조 투입",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20126545?ref=naver"
+      },
+      {
+       "title": "교육부 ‘BK21 5단계 사업’ 공청회…연 7517억원 투입",
+       "source": "서울신문",
+       "link": "https://www.seoul.co.kr/news/society/2026/12/14/20261214500231?wlog_tag3=naver"
+      },
+      {
+       "title": "‘BK21 5단계’ 공개…지역 대학원 석·박사에 월 15만~35만원 추가 지원",
+       "source": "중앙일보",
+       "link": "https://www.joongang.co.kr/article/25487360"
+      },
+      {
+       "title": "교육부, 'BK21 5단계 사업' 기본계획 시안 공청회",
+       "source": "노컷뉴스",
+       "link": "https://www.nocutnews.co.kr/news/6621236?utm_source=naver&utm_medium=article&utm_campaign=20261214121100"
+      },
+      {
+       "title": "'5단계 BK21 사업' 시안 공개…내년 2월 기본계획 확정",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261214_0003907217"
+      },
+      {
+       "title": "교육부, 5단계 BK21 기본계획 시안 공청회",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/policy/2026/12/14/2026121410235842600"
+      },
+      {
+       "title": "5단계 BK21 사업 기본계획 시안 발표… 내년 2월 최종 확정",
+       "source": "한국대학신문",
+       "link": "https://news.unn.net/news/articleView.html?idxno=602441"
+      }
+     ]
+    },
+    {
+     "title": "‘빠른 통신’ 넘어 ‘생각하는 통신’으로…6G가 판도 바꾼다 [사이언...",
+     "desc": "한국전자통신연구원(ETRI)이 AI와 통신, 위성을 결합한 차세대 통신 원천기술 확보를 통해 글로벌 6G... ETRI는 지난 8일부터 11일까지 인천 송도컨벤시아에서 열리는 ‘6G 비전 페스트 2026’에서 차세대 이동통신과 AI 융합...",
+     "link": "https://biz.heraldcorp.com/article/10968604?ref=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/016/0002736623?sid=105",
+     "source": "헤럴드경제",
+     "pub": "2026-12-14T11:15+09:00",
+     "keyword": "ETRI",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "ETRI가 AI·통신·위성을 결합한 차세대 6G 원천기술 확보 방향을 밝히고 인천 송도 6G 행사에 참여한다고 전했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "“6G는 속도 아닌 산업 인프라…독자 원천기술·표준화 역량 확보해야”...",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10968623?ref=naver"
+      }
+     ]
+    },
+    {
+     "title": "'2026 AI동행 프로젝트' 피지컬 AI 성과공유회 개최… 학생들이 개발한 ...",
+     "desc": "과학기술정보통신부가 주최하고 한국과학창의재단이 주관하며 네패스 코코아팹이 운영하는 '2026 AI동행 프로젝트' 성과공유회가 지난 11일부터 13일까지 사흘간 서울 동대문디자인플라자(DDP)에서 열렸다. 이번...",
+     "link": "https://edu.donga.com/news/articleView.html?idxno=114406",
+     "naver_link": "https://edu.donga.com/news/articleView.html?idxno=114406",
+     "source": "동아일보",
+     "pub": "2026-12-14T10:50+09:00",
+     "keyword": "과학창의재단",
+     "section": "유관기관동향",
+     "sub": "한국과학창의재단",
+     "alt_sections": {},
+     "summary": "과기정통부 주최, 창의재단 주관의 AI동행 프로젝트 성과공유회가 서울 동대문디자인플라자에서 열려 학생들이 개발한 작품을 선보였다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "대전교육청, AI 동행 프로젝트 대상 4팀 등 10팀 수상",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261214000384"
+      },
+      {
+       "title": "[대전교육소식] '2026 AI 동행 프로젝트' 전국 최다 대상 수상 외",
+       "source": "한국일보",
+       "link": "https://daily.hankooki.com/news/articleView.html?idxno=1435038"
+      },
+      {
+       "title": "[교육소식]대전교육청 'AI 성과공유회' 4개팀 대상등",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261214_0003907394"
+      },
+      {
+       "title": "대전시교육청, '2026 AI 동행 프로젝트' 대상 4팀 등 10팀 수상",
+       "source": "충청투데이",
+       "link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2242053"
+      }
+     ]
+    },
+    {
+     "title": "GIST, AI교육에 사회문제 해결 접목…현장형 서비스 개발",
+     "desc": "광주과학기술원(GIST)이 카카오임팩트와 협력해 인공지능(AI) 기술로 실제 사회문제를 해결하는 프로젝트 기반 교육 모델을 선보였다. 14일 GIST에 따르면 이번 교육 모델 개발에는 AI정책전략대학원 공득조 교수가 올해...",
+     "link": "https://www.newsis.com/view/NISX20261214_0003907396",
+     "naver_link": "https://n.news.naver.com/mnews/article/003/0014381045?sid=102",
+     "source": "뉴시스",
+     "pub": "2026-12-14T10:02+09:00",
+     "keyword": "GIST",
+     "section": "유관기관동향",
+     "sub": "4대 과학기술원",
+     "alt_sections": {},
+     "summary": "GIST가 카카오임팩트와 협력해 AI로 실제 사회문제를 해결하는 프로젝트 기반 교육 모델을 선보였다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "GIST, 학생 24명 5개 팀 참여... 카카오임팩트와 'AI 기반 사회혁신 실증...",
+       "source": "뉴스워커",
+       "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=519412"
+      },
+      {
+       "title": "GIST-카카오임팩트, AI로 사회문제 해결하는 교육 모델 선보여",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261214000014"
+      }
+     ]
+    },
+    {
+     "title": "탈황석고·CO₂ 재활용 기술 현장 검증...국내 최초 CCUS 외부사업 방법...",
+     "desc": "또 한국화학연구원(원장 신석민)의 안진주 공정시스템연구센터장팀은 이 기술을 적용한 기업이 온실가스 감축실적을 공식 인정받는데 필요한 외부사업 방법론을 개발했다. 화학연 연구팀은 CO₂ 활용에 따른 온실가스...",
+     "link": "https://www.etnews.com/20261214000082",
+     "naver_link": "https://n.news.naver.com/mnews/article/030/0003496457?sid=105",
+     "source": "전자신문",
+     "pub": "2026-12-14T09:55+09:00",
+     "keyword": "한국화학연구원",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "한국화학연구원 연구팀이 탈황석고와 CO₂를 활용한 온실가스 감축실적 인정용 외부사업 방법론을 개발했다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "석탄화력발전소서 버려지는 '탈황석고'에 이산화탄소 저장",
+       "source": "동아사이언스",
+       "link": "https://www.dongascience.com/news/view/81389"
+      },
+      {
+       "title": "발전소 폐기물로 탄소 감축…배출권 확보 길 열렸다",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20126399?ref=naver"
+      },
+      {
+       "title": "“골칫거리 발전소 부산물의 대반전”…석회석 만들고 탄소배출 줄인다",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10968742?ref=naver"
+      },
+      {
+       "title": "[사이언스 리포트] KIGAM 'CO₂로 석회석 대체'·POSTECH '투명 초음파 지...",
+       "source": "뉴스웍스",
+       "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906569"
+      },
+      {
+       "title": "발전소 부산물로 석회석 대체…온실가스 감축 실적 인정기반도 마련",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/local/daejeon-chungnam/6385725"
+      }
+     ]
+    }
+   ],
+   "note": null,
+   "candidates": 238
+  },
+  "여성과학기술인": {
+   "items": [],
+   "note": null,
+   "candidates": 14
+  },
+  "참고보도": {
+   "items": [
+    {
+     "title": "공공입찰 심사 포기땐 제재…7년 만에 부활",
+     "desc": "내부 지침에 이를 반영할 계획이다. 국가철도공단과 한국도로공사 등도 법령 시행일에 맞춰 적용한다. 한 공기업 관계자는 “국가계약법에 따라 계약을 진행하기 때문에 바로 적용하고, 계약심의위원회에서 ‘공공기관의...",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141256206360168",
+     "naver_link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141256206360168",
+     "source": "대한경제",
+     "pub": "2026-12-15T06:22+09:00",
+     "keyword": "공공기관+지침",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "공공입찰에서 심사를 포기하면 제재하는 제도가 7년 만에 부활했으며, 국가철도공단 등도 법령 시행에 맞춰 적용한다고 보도했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "[사설] 인위적인 공공기관 통폐합 반복돼선 안 된다",
+     "desc": "정부는 공공기관 통폐합의 구체적인 내용을 2차 공공기관 지방이전 계획과 함께 이달 중 발표할 예정이어서 관심이 집중되고 있다. 공공기관의 기능 개혁 이후에도 고용이나 보수, 복리후생 등이 통폐합 이전과...",
+     "link": "https://www.ddaily.co.kr/page/view/2026121417290346835",
+     "naver_link": "https://n.news.naver.com/mnews/article/138/0002252068?sid=110",
+     "source": "디지털데일리",
+     "pub": "2026-12-15T06:01+09:00",
+     "keyword": "공공기관+통폐합",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "정부가 공공기관 통폐합 구체안을 이달 중 발표할 예정인 가운데, 인위적 통폐합의 반복을 경계했다.",
+     "importance": "★☆☆",
+     "author": "사설",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "\"규모보다 깊이, 핵심 고객 소통부터\"···中 기업 성공 분석 '밀도의 ...",
+     "desc": "한편, 이어진 강연에서는 '차이나 모멘텀' 저자인 이석봉 대덕넷 대표가 '중국 과학기술 도약의 성공 DNA'를 주제로 발표했다. 중국이 과학기술을 장기적인 성장의 기반으로 삼아온 과정과 현재의 기술 수준을 짚고 한국의...",
+     "link": "http://www.hellodd.com/news/articleView.html?idxno=114228",
+     "naver_link": "http://www.hellodd.com/news/articleView.html?idxno=114228",
+     "source": "대덕넷",
+     "pub": "2026-12-14T18:52+09:00",
+     "keyword": "대덕넷",
+     "section": "참고보도",
+     "sub": "주요 과학매체",
+     "alt_sections": {},
+     "summary": "대덕넷은 중국 기업의 성공 사례를 분석하며 중국 과학기술 도약의 특징을 소개했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "사비로 시작한 시니어과협 10주년 \"글로벌 기술 패권 시대 싱크탱크로\"",
+     "desc": "구축 △이공계지원 특별법 개정에 따른 고경력 과학기술인 활용 지원 전담 전문기관 지정 △대기업과의... 협회는 올해 이공계지원 특별법 개정으로 고경력 과학기술인 지원과 전문기관 지정의 법적 근거가 마련됨에...",
+     "link": "http://www.hellodd.com/news/articleView.html?idxno=114229",
+     "naver_link": "http://www.hellodd.com/news/articleView.html?idxno=114229",
+     "source": "대덕넷",
+     "pub": "2026-12-14T18:52+09:00",
+     "keyword": "이공계",
+     "section": "참고보도",
+     "sub": "인재·채용",
+     "alt_sections": {},
+     "summary": "시니어과학기술인협회 창립 10주년을 맞아 고경력 과학기술인 활용 지원 전문기관 지정 등을 과제로 제시했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "[단독] [2027국제고경쟁률] 8개교 1.81대1 '소폭 하락'.. 동탄 부산 서울...",
+     "desc": "국제고 경쟁률 하락의 요인으로는 이공계 쏠림이 꼽힌다. 반도체 호황으로 이공계 취업에 대한 관심이 커지면서 문과로 진로를 굳힌 중학교 상위권 자체가 줄었다는 분석이다. 국제고에 대한 선호가...",
+     "link": "https://www.veritas-a.com/news/articleView.html?idxno=642983",
+     "naver_link": "https://www.veritas-a.com/news/articleView.html?idxno=642983",
+     "source": "베리타스알파",
+     "pub": "2026-12-14T18:08+09:00",
+     "keyword": "이공계",
+     "section": "참고보도",
+     "sub": "인재·채용",
+     "alt_sections": {},
+     "summary": "2027 국제고 8개교 경쟁률이 1.81대1로 소폭 하락했으며, 이공계 쏠림과 반도체 호황이 요인으로 꼽혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "[단독] [2027외고경쟁률] 김해 1.15대1 '하락'.. 일반 1.07대1",
+       "source": "베리타스알파",
+       "link": "https://www.veritas-a.com/news/articleView.html?idxno=643092"
+      }
+     ]
+    },
+    {
+     "title": "\"정부 첫 인구전략 기본계획...백화점식 나열에 우선순위 실종\"",
+     "desc": "14일 한반도미래인구연구원(한미연)은 지난 11일 서울대학교 보건대학원에서 '인구전략기본계획, 인구의... 주거, 일·가정 양립에 집중 투자해야 하는 '완화'의 골든타임이라고 강조했다. 중장기적으로는 전체 예산의 1...",
+     "link": "https://www.mt.co.kr/policy/2026/12/14/2026121411101597881",
+     "naver_link": "https://n.news.naver.com/mnews/article/008/0005455102?sid=102",
+     "source": "머니투데이",
+     "pub": "2026-12-14T16:46+09:00",
+     "keyword": "일가정양립+연구",
+     "section": "참고보도",
+     "sub": "일·가정양립",
+     "alt_sections": {},
+     "summary": "한반도미래인구연구원은 정부 첫 인구전략 기본계획의 우선순위 부족을 지적하며 일·가정 양립 등 집중 투자를 강조했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "AI 전환기 '고용의 민낯'…청년만 비켜간 '일자리'",
+       "source": "뉴스토마토",
+       "link": "http://www.newstomato.com/ReadNews.aspx?no=1324070&inflow=N"
+      }
+     ]
+    },
+    {
+     "title": "[김용삼의 근대사] 미중 충돌 시대 한미 동맹 이탈의 종착역은?",
+     "desc": "연간 수백만 명씩 쏟아지는 이공계 인재 풀에 더해, 중국은 천인계획·만인계획을 통해 미국과 서방의 핵심 기술을 조직적으로 탈취해 자국 첨단산업의 자양분으로 삼았다. 그 위력이 폭발한 사건이 지난해 1월 중국...",
+     "link": "https://www.imaeil.com/page/view/2026121410124932528",
+     "naver_link": "https://n.news.naver.com/mnews/article/088/0001045739?sid=103",
+     "source": "매일신문",
+     "pub": "2026-12-14T14:31+09:00",
+     "keyword": "이공계",
+     "section": "참고보도",
+     "sub": "인재·채용",
+     "alt_sections": {},
+     "summary": "칼럼은 중국이 천인계획·만인계획으로 미국과 서방의 핵심 기술을 조직적으로 탈취했다고 주장했다.",
+     "importance": "★☆☆",
+     "author": "김용삼 칼럼니스트",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "울산시, 울산테크노파크 고강도 혁신 나선다",
+     "desc": "유사·중복 기능을 통폐합해 1실 1팀을 폐지하고, 확보한 인력은 미래산업을 이끌 핵심 전략 분야에 집중... 있는 공공기관, 산업 인공지능 전환(AX)과 에너지 대전환을 선도하는 혁신기관으로 거듭날 수 있도록 혁신과제...",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075115",
+     "naver_link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075115",
+     "source": "경상일보",
+     "pub": "2026-12-14T12:44+09:00",
+     "keyword": "공공기관+통폐합",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "울산시가 울산테크노파크의 유사·중복 기능을 통폐합해 1실 1팀을 폐지하는 등 고강도 혁신에 나섰다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "울산TP 고강도 체질 개선…‘깜깜이 지원’ 없애고 AI·에너지 조직 강...",
+       "source": "부산일보",
+       "link": "https://www.busan.com/view/busan/view.php?code=2026121411465670353"
+      },
+      {
+       "title": "\"산업 AI 전환 위해\"... 울산테크노파크 혁신한다",
+       "source": "오마이뉴스",
+       "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294158&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news"
+      },
+      {
+       "title": "울산시, 테크노파크 혁신방안 마련…'깜깜이 선정' 없앤다",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261214078400057?input=1195m"
+      }
+     ]
+    },
+    {
+     "title": "“아파트 특별공급 50%확대”…공공기관 유치에 사활건 대전시",
+     "desc": "2019년 지방 혁신도시에 1차로 공공기관이 이전할 당시에도 국토부 공급 지침을 통해 한시적으로 특별공급이 50%로 확대 시행된 적이 있다고 대전시는 설명했다. 2030년까지 대전지역 공동주택 입주 규모는 2만1000여가구...",
+     "link": "https://www.joongang.co.kr/article/25487271",
+     "naver_link": "https://n.news.naver.com/mnews/article/025/0003572290?sid=102",
+     "source": "중앙일보",
+     "pub": "2026-12-14T10:46+09:00",
+     "keyword": "공공기관+지침",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "대전시가 2차 이전 공공기관 직원의 아파트 특별공급을 50%로 확대 추진하며 공공기관 유치에 나섰다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "대전시, 2차 이전기관 직원 아파트 특별공급 50%로 확대 추진",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261214047000063?input=1195m"
+      }
+     ]
+    },
+    {
+     "title": "“한국 과학계엔 ‘덕후’가 없어요”...R&D 민낯 꼬집은 DGIST 총장",
+     "desc": "이건우 DGIST 총장 인터뷰 韓 연구개발 논문 실적에 매몰 개발 기술 10개 중 9개 안쓰여 학내 창업 전주기 체계 구축 유망 R&D는 국방·항공우주 이건우 대구경북과학기술원(DGIST) 총장은 매주 1~2시간을 비워놓는다. 총장실을...",
+     "link": "https://www.mk.co.kr/article/12234172",
+     "naver_link": "https://n.news.naver.com/mnews/article/009/0005777829?sid=105",
+     "source": "매일경제",
+     "pub": "2026-12-15T05:57+09:00",
+     "keyword": "DGIST",
+     "section": "참고보도",
+     "sub": "인재·채용",
+     "alt_sections": {
+      "참고보도": "인재·채용"
+     },
+     "summary": "이건우 DGIST 총장이 국내 연구개발이 논문 실적에 매몰돼 개발 기술 대부분이 쓰이지 않는다고 지적했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "참고보도",
+     "related": [
+      {
+       "title": "논문만 쓰는 R&D 이제 그만 … 창업으로 승부 봐야",
+       "source": "매일경제",
+       "link": "https://www.mk.co.kr/article/12233931"
+      }
+     ],
+     "moved_from": "유관기관동향"
+    }
+   ],
+   "note": null,
+   "candidates": 77
+  },
+  "기고칼럼": {
+   "items": [
+    {
+     "title": "[기고] 과도한 양자·AI 공포는 기우다",
+     "desc": "인공지능(AI)과 양자컴퓨터의 급속한 발전이 기존 암호체계를 무력화할 것이라는 공포가 투자 심리를... 임종인 디지털자산정책포럼 대표 고려대 정보보호대학원 명예교수 1990년대 고성능 컬러복사기와 스캐너가...",
+     "link": "https://www.segye.com/newsView/20261214513739?OutUrl=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/022/0004183031?sid=110",
+     "source": "세계일보",
+     "pub": "2026-12-15T00:16+09:00",
+     "keyword": "기고+인공지능+정책",
+     "section": "기고칼럼",
+     "sub": "과학기술 칼럼·기고",
+     "alt_sections": {},
+     "summary": "인공지능과 양자컴퓨터 발전이 기존 암호체계를 무력화할 것이라는 공포가 투자 심리를 흔드는 현상을 짚고, 이를 기우로 보는 시각을 제시했다.",
+     "importance": "★☆☆",
+     "author": "임종인 디지털자산정책포럼 대표 고려대 정보보호대학원 명예교수",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "[기고] 피지컬 AI는 현장에서 완성된다",
+     "desc": "피지컬 AI는 현장에서 완성된다. 로봇 활용과 첨단 제조 역량에서 앞선 한국입장에서는 좀처럼 오지 않는 기회다. 이제 그 현장의 힘을 산업의 경쟁력으로 바꿔 낼 때다. 최종화 과학기술정책연구원 연구위원",
+     "link": "https://www.fnnews.com/news/202612141813546029",
+     "naver_link": "https://n.news.naver.com/mnews/article/014/0005618987?sid=110",
+     "source": "파이낸셜뉴스",
+     "pub": "2026-12-14T18:14+09:00",
+     "keyword": "기고+과학기술",
+     "section": "기고칼럼",
+     "sub": "과학기술 칼럼·기고",
+     "alt_sections": {},
+     "summary": "로봇 활용과 첨단 제조 역량이 강한 한국이 피지컬 AI 기회를 현장에서 산업 경쟁력으로 바꿔야 한다고 주장했다.",
+     "importance": "★☆☆",
+     "author": "최종화",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 13
+  }
+ }
+}

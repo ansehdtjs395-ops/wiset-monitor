@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<title>주요 언론보도 · 12/15(화)</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2e3192">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="WISET 언론">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<style>
+:root {
+  --bg: #f6f7fb; --card: #ffffff; --text: #1d1f2a; --muted: #5f6475; --line: #e3e5ee;
+  --brand: #2e3192; --brand-soft: #eceefc; --link: #1f2a9c; --mark: #fff1a8;
+  --wiset: #6b2fa0; --wiset-soft: #f5eefc; --hi: #c2410c; --mid: #1d4ed8; --lo: #6b7280;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #14151c; --card: #1d1f29; --text: #e9eaf1; --muted: #a3a8ba; --line: #2e3140;
+    --brand: #9fa6ff; --brand-soft: #262a46; --link: #b5bbff; --mark: #5c4b00;
+    --wiset: #d4a8ff; --wiset-soft: #2c2140; --hi: #fb923c; --mid: #93b4ff; --lo: #9ca3af;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 64px; }
+body { margin: 0; background: var(--bg); color: var(--text); font-size: 16px; line-height: 1.6;
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+  overflow-wrap: anywhere; word-break: keep-all; }
+a { color: var(--link); }
+mark { background: var(--mark); color: inherit; padding: 0 2px; border-radius: 3px; }
+.wrap { max-width: 820px; margin: 0 auto; padding: 0 16px; }
+header.top { background: var(--brand); color: #fff; padding: 20px 0 16px; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) header.top { background: #23266b; } }
+header.top h1 { margin: 0; font-size: 24px; letter-spacing: -0.02em; }
+header.top .date { font-size: 17px; font-weight: 600; margin-top: 2px; }
+header.top .meta { margin-top: 8px; font-size: 15px; opacity: .92; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+header.top a { color: #fff; }
+.print-only { display: none; }
+footer { color: var(--muted); font-size: 14px; padding: 24px 0 40px; }
+footer a { color: var(--muted); }
+@media print {
+  :root { --bg: #fff; --card: #fff; --text: #000; --muted: #444; --line: #ccc; --mark: #fff1a8; }
+  body { font-size: 11pt; }
+  .no-print { display: none !important; }
+  .print-only { display: block; }
+  header.top { background: none !important; color: #000; padding: 0 0 8px; border-bottom: 2px solid #000; }
+  header.top a { color: #000; text-decoration: none; }
+  a { color: #000; text-decoration: none; }
+  .wrap { max-width: none; padding: 0; }
+}
+</style><style>
+nav.tabs { position: sticky; top: 0; z-index: 10; background: var(--card); border-bottom: 1px solid var(--line);
+  box-shadow: 0 1px 4px rgba(0,0,0,.04); }
+nav.tabs .wrap { display: flex; gap: 6px; overflow-x: auto; padding-top: 8px; padding-bottom: 8px;
+  scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+nav.tabs .wrap::-webkit-scrollbar { display: none; }
+nav.tabs a { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px;
+  border-radius: 999px; background: var(--brand-soft); color: var(--brand); text-decoration: none; font-size: 15px;
+  font-weight: 600; white-space: nowrap; }
+nav.tabs a .n { font-size: 13px; font-weight: 700; opacity: .8; }
+nav.tabs a.wiset { background: var(--wiset-soft); color: var(--wiset); }
+nav.tabs a.empty { opacity: .55; }
+nav.tabs .tools { margin-left: auto; padding-left: 6px; display: flex; gap: 6px; }
+nav.tabs button { min-height: 40px; padding: 0 12px; border: 1px solid var(--line); border-radius: 999px;
+  background: var(--card); color: var(--muted); font: inherit; font-size: 14px; cursor: pointer; white-space: nowrap; }
+main { padding: 16px 0 8px; }
+section.sec { background: var(--card); border: 1px solid var(--line); border-radius: 14px; margin: 0 0 14px; overflow: hidden; }
+section.sec.wiset { border: 2px solid var(--wiset); }
+section.sec > details > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 10px;
+  padding: 14px 16px; min-height: 52px; }
+section.sec > details > summary::-webkit-details-marker { display: none; }
+section.sec > details > summary h2 { margin: 0; font-size: 19px; letter-spacing: -0.01em; }
+section.sec > details > summary .cnt { color: var(--muted); font-size: 15px; }
+section.sec > details > summary .chev { margin-left: auto; color: var(--muted); transition: transform .15s; font-size: 14px; }
+section.sec > details:not([open]) > summary .chev { transform: rotate(-90deg); }
+section.sec.wiset > details > summary { background: var(--wiset-soft); }
+section.sec.wiset h2 { color: var(--wiset); }
+.note { margin: 0 16px 12px; padding: 10px 12px; border-radius: 10px; background: #fff4e5; color: #8a4b00; font-size: 15px; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .note { background: #3a2a12; color: #ffcf8a; } }
+.empty-msg { margin: 0; padding: 4px 16px 16px; color: var(--muted); font-size: 15px; }
+ol.items { list-style: none; margin: 0; padding: 0; }
+li.item { padding: 14px 16px 16px; border-top: 1px solid var(--line); }
+.item .title { font-size: 17px; font-weight: 700; line-height: 1.5; margin: 0; }
+.item .title a { text-decoration: none; display: inline; }
+.item .title a:hover { text-decoration: underline; }
+.item .src { color: var(--muted); font-weight: 600; }
+.item .summary { margin: 6px 0 0; font-size: 16px; }
+.item .meta { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; font-size: 14px; color: var(--muted); }
+.imp { font-weight: 700; letter-spacing: 1px; }
+.imp.h { color: var(--hi); } .imp.m { color: var(--mid); } .imp.l { color: var(--lo); }
+.imp small { font-weight: 600; letter-spacing: 0; margin-left: 2px; }
+.author { color: var(--text); font-weight: 600; }
+.sub { border: 1px solid var(--line); border-radius: 6px; padding: 0 6px; }
+details.rel { margin-top: 8px; font-size: 15px; }
+details.rel summary { cursor: pointer; color: var(--link); min-height: 32px; display: inline-flex; align-items: center; }
+details.rel ul { margin: 4px 0 0; padding-left: 18px; }
+details.rel li { margin: 4px 0; }
+@media (min-width: 900px) {
+  header.top h1 { font-size: 28px; }
+  .item .title { font-size: 18px; }
+}
+@media print {
+  section.sec { border: none; border-radius: 0; margin: 0 0 10pt; break-inside: auto; }
+  section.sec.wiset { border: none; }
+  section.sec > details > summary { padding: 6pt 0; min-height: 0; border-bottom: 1px solid #000; background: none !important; }
+  section.sec > details > summary h2 { font-size: 13pt; color: #000 !important; }
+  section.sec > details > summary h2::before { content: "◆ "; }
+  .chev, details.rel { display: none; }
+  li.item { padding: 5pt 0; border-top: none; break-inside: avoid; }
+  .item .title { font-size: 11pt; }
+  .item .summary { font-size: 10pt; margin-top: 1pt; }
+  .item .meta { font-size: 9pt; margin-top: 2pt; }
+  .note { background: none; border: 1px solid #999; color: #000; }
+  .empty-msg { display: none; }
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>주요 언론보도</h1>
+    <div class="date">2026년 12월 15일 화요일</div>
+    <div class="meta">
+      <span>수집 기간 12/14(월) 07:30 ~ 12/15(화) 07:30</span>
+      <span>총 32건</span>
+      <a class="no-print" href="../archive/">지난 리포트 ›</a>
+    </div>
+    <div class="print-only" style="font-size:9pt;margin-top:4pt">한국여성과학기술인육성재단 대외협력홍보팀 · AI 자동 선별·요약</div>
+  </div>
+</header>
+
+<nav class="tabs no-print" aria-label="섹션 바로가기">
+  <div class="wrap">
+    <a href="#s1" class="wiset ">WISET<span class="n">1</span></a>
+    <a href="#s2" class=" ">정부정책<span class="n">10</span></a>
+    <a href="#s3" class=" ">유관기관<span class="n">9</span></a>
+    <a href="#s4" class=" empty">여성과기인<span class="n">0</span></a>
+    <a href="#s5" class=" ">참고보도<span class="n">10</span></a>
+    <a href="#s6" class=" ">기고칼럼<span class="n">2</span></a>
+    <span class="tools">
+      <button type="button" id="toggleAll">모두 접기</button>
+      <button type="button" onclick="window.print()">인쇄</button>
+    </span>
+  </div>
+</nav>
+
+<main class="wrap">
+  <section class="sec wiset" id="s1">
+    <details open>
+      <summary><h2>WISET 직접 언급</h2><span class="cnt">1건</span><span class="chev" aria-hidden="true">▼</span></summary>
+      <ol class="items">
+        <li class="item">
+          <p class="title"><span class="src">(여성신문)</span> <a href="https://www.womennews.co.kr/news/articleView.html?idxno=285216" target="_blank" rel="noopener">도망가는 암세포 잡자…석사 2년 차가 이끈 연구팀 ‘대상’</a></p>
+<p class="summary"><mark>WISET</mark> &#39;여대학원생 공학연구팀제 지원사업&#39; 심화과정에서 석사 2년 차가 이끈 연구팀이 대상을 받았다. 같은 사업 수상 소식을 전한 기사 2건과 묶였다.</p>          <div class="meta">
+            <span class="imp h" title="중요도">★★★<small>즉시 대응</small></span>
+            <span class="sub">WISET 관련</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 2건</summary>
+            <ul>
+<li>(여성신문) <a href="https://www.womennews.co.kr/news/articleView.html?idxno=285678" target="_blank" rel="noopener">폐타이어·캐슈넛 껍질로 활성탄을…서울시립대 연구팀 부총리상</a></li><li>(여성신문) <a href="https://www.womennews.co.kr/news/articleView.html?idxno=285630" target="_blank" rel="noopener">하늘 위 드론, 어딜 찍나 땅에서 알아낸다...전남대 연구팀 장관상</a></li>            </ul>
+          </details>
+        </li>
+      </ol>
+    </details>
+  </section>
+  <section class="sec " id="s2">
+    <details open>
+      <summary><h2>정부정책동향</h2><span class="cnt">10건</span><span class="chev" aria-hidden="true">▼</span></summary>
+      <ol class="items">
+        <li class="item">
+          <p class="title"><span class="src">(세계일보)</span> <a href="https://www.segye.com/newsView/20261214515011?OutUrl=naver" target="_blank" rel="noopener">[단독] &#39;단기 육아휴직&#39; 시행 3개월… 신청자 70%가 &#39;아빠&#39;</a></p>
+<p class="summary">고용노동부에 따르면 올해 단기 육아휴직 급여 수급자 405명 중 남성이 70%(282명)로 여성의 두 배 이상이었다.</p>          <div class="meta">
+            <span class="imp m" title="중요도">★★☆<small>업무 참고</small></span>
+            <span class="sub">고용노동부</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 1건</summary>
+            <ul>
+<li>(아시아경제) <a href="https://view.asiae.co.kr/article/2026121408204766286" target="_blank" rel="noopener">&#34;나만 눈치 보며 휴직했나&#34;…육아휴직 &#39;스펙 쌓기&#39; 논란에 뿔난 부모들</a></li>            </ul>
+          </details>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(파이낸셜뉴스)</span> <a href="https://www.fnnews.com/news/202612141141346256" target="_blank" rel="noopener">7년간 5조2619억 투입해 AI·첨단 석박사 매년 2만5500명 키운다</a></p>
+<p class="summary">교육부와 한국연구재단은 5단계 BK21 사업 기본계획 시안을 발표했다. 7년간 5조2619억원을 투입해 AI·첨단 석박사 인재를 양성한다는 내용이다.</p>          <div class="meta">
+            <span class="imp m" title="중요도">★★☆<small>업무 참고</small></span>
+            <span class="sub">교육부</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 10건</summary>
+            <ul>
+<li>(동아일보) <a href="https://www.donga.com/news/Society/article/all/20261214/135197128/1" target="_blank" rel="noopener">AI·융합인재 별도 키운다…BK21 사업에 7년간 5.3조원 투입</a></li><li>(교수신문) <a href="https://www.kyosu.net/news/articleView.html?idxno=213776" target="_blank" rel="noopener">5단계 BK21, 7년간 5조2619억 투입… 4단계보다 52% 증액</a></li><li>(메트로신문) <a href="https://www.metroseoul.co.kr/article/20261214501013" target="_blank" rel="noopener">교육부, BK21 5단계 사업에 연 7517억원 투입</a></li><li>(아시아투데이) <a href="https://www.asiatoday.co.kr/kn/view.php?key=20261214010005403" target="_blank" rel="noopener">BK21 5조원 시대…AI·지역인재 집중 육성</a></li><li>(서울경제) <a href="https://www.sedaily.com/article/20126370?ref=naver" target="_blank" rel="noopener">대학원 진학 희망 학부생도 월 100만원…인재 양성에 7년간 5.3조 투입</a></li><li>(아주경제) <a href="https://www.ajunews.com/view/20261214130939827" target="_blank" rel="noopener">교육부, 5단계 BK21 기본계획 시안 공청회…7년간 5.2조 투입·비수도권...</a></li><li>(경향신문) <a href="https://www.khan.co.kr/article/202612141205001" target="_blank" rel="noopener">대학원 인재 양성에 7년간 5조3000억원 투입…학부생부터 박사후연구원...</a></li><li>(이투데이) <a href="https://www.etoday.co.kr/news/view/2660412" target="_blank" rel="noopener">지방대 박사생에 월 195만원…BK21 연구장학금 학부생까지 확대</a></li><li>(뉴스1) <a href="https://www.news1.kr/society/education/6385657" target="_blank" rel="noopener">대학원 인재 양성에 5.3조 투입…지역 대학 박사 월 195만 원 지원</a></li><li>(뉴스핌) <a href="https://www.newspim.com/news/view/20261214000144" target="_blank" rel="noopener">교육부, 5단계 BK21에 5조원 투입…비수도권 박사과정 장학금 월 195만원...</a></li>            </ul>
+          </details>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(뉴스웍스)</span> <a href="https://www.newsworks.co.kr/news/articleView.html?idxno=906682" target="_blank" rel="noopener">정부, &#39;모두의 AI&#39;에 내년 2500억 투입…성과 따라 지원금 차등</a></p>
+<p class="summary">과기정통부가 모두의 AI에 내년 2500억원을 투입하며, 이 중 GPU 지원금 1700억원을 컨소시엄별 이용 실적에 따라 차등 배분한다고 밝혔다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">과학기술정보통신부</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 4건</summary>
+            <ul>
+<li>(한국경제) <a href="https://www.hankyung.com/article/2026121493641" target="_blank" rel="noopener">이용자 늘면 연산비용 급증…참여기업 부담</a></li><li>(뉴데일리경제) <a href="https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450345.html" target="_blank" rel="noopener">정부, ‘모두의 AI’ 최소 2030년까지 지원 … 이후 자생력 확보 관건</a></li><li>(뉴시스) <a href="https://www.newsis.com/view/NISX20261214_0003908430" target="_blank" rel="noopener">정부, &#39;모두의 AI&#39; 내년에 1700억 차등 배분…이용자 선택 못 받으면 GPU...</a></li><li>(IT조선) <a href="https://it.chosun.com/news/articleView.html?idxno=3000000003325" target="_blank" rel="noopener">&#39;모두의 AI&#39; 인프라 지원비 1700억원…이용자 수 따라 차등 배분</a></li>            </ul>
+          </details>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(KBS)</span> <a href="https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738026&amp;ref=A" target="_blank" rel="noopener">지난달 ICT 수출 ‘역대 최대’…반도체가 전체 수출 절반 넘어</a></p>
+<p class="summary">과기정통부와 산업통상부는 11월 ICT 수출액이 778억9천만달러로 206.2% 증가해 역대 최대를 기록했다고 14일 밝혔다. 반도체 수출은 전체 수출의 절반을 넘었다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">과학기술정보통신부</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 20건</summary>
+            <ul>
+<li>(세계일보) <a href="https://www.segye.com/newsView/20261214515241?OutUrl=naver" target="_blank" rel="noopener">AI·메모리 수요 폭발… 반도체, 韓수출 절반 돌파</a></li><li>(뉴시스) <a href="https://www.newsis.com/view/NISI20261214_0002319102" target="_blank" rel="noopener">[그래픽] ICT 수출 역대 최대…반도체 600억달러 첫 돌파</a></li><li>(비즈니스포스트) <a href="https://www.businesspost.co.kr/BP?command=article_view&amp;num=454438" target="_blank" rel="noopener">11월 ICT 수출 778억9천만 달러로 역대 최대, 반도체 수출 비중 첫 50% 돌...</a></li><li>(디지털타임스) <a href="https://www.dt.co.kr/article/12100536?ref=naver" target="_blank" rel="noopener">“반도체가 韓 수출 절반 넘어”…11월 ICT 수출 역대 최대</a></li><li>(한국일보) <a href="https://www.hankookilbo.com/news/article/A2026121414100005666?did=NA" target="_blank" rel="noopener">반도체, 사상 첫 전체 수출 절반 돌파... 중소·중견기업 ICT 수출은 뒷걸...</a></li><li>(동아일보) <a href="https://www.donga.com/news/Economy/article/all/20261214/135194718/1" target="_blank" rel="noopener">반도체, 사상 처음 韓 전체 수출의 절반 넘어…11월 ICT 수출 역대 최대</a></li><li>(TV조선) <a href="https://news.tvchosun.com/site/data/html_dir/2026/12/14/2026121490160.html" target="_blank" rel="noopener">11월 ICT 수출 역대 최대…반도체가 韓 전체 수출의 절반</a></li><li>(뉴스1) <a href="https://www.news1.kr/economy/trend/6385687" target="_blank" rel="noopener">11월 ICT 수출 778억 달러 &#39;역대 최대&#39;…반도체 월간 600억 달러 첫 돌파</a></li><li>(전자신문) <a href="https://www.etnews.com/20261214000300" target="_blank" rel="noopener">반도체, 사상 첫 전체 수출 과반 &#39;독주&#39;…ICT 역대 최대 속 대기업·AI 쏠...</a></li><li>(지디넷코리아) <a href="https://zdnet.co.kr/view/?no=20261214110130" target="_blank" rel="noopener">반도체 630억 달러 수출...한국 수출액 절반 첫 돌파</a></li><li>(매일신문) <a href="https://www.imaeil.com/page/view/2026121413210228037" target="_blank" rel="noopener">11월 ICT 수출 778억달러…역대 최대</a></li><li>(뉴데일리경제) <a href="https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450137.html" target="_blank" rel="noopener">반도체가 수출 절반 넘었다 … 11월 ICT 수출 206% 폭증 속 쏠림 심화·中...</a></li><li>(조선비즈) <a href="https://biz.chosun.com/science-chosun/science/2026/12/14/24RYXTUMRJAPTMNVZ2DCLQV2AY/?utm_source=naver&amp;utm_medium=original&amp;utm_campaign=biz" target="_blank" rel="noopener">11월 ICT 수출 779억달러 ‘역대 최대’… 반도체, 전체 수출 첫 절반 돌...</a></li><li>(SBS) <a href="https://biz.sbs.co.kr/article_hub/20000352553?division=NAVER" target="_blank" rel="noopener">11월 ICT 수출 역대 최대…반도체가 韓수출 절반 이상</a></li><li>(부산일보) <a href="https://www.busan.com/view/busan/view.php?code=2026121411074098596" target="_blank" rel="noopener">11월 ICT 수출 778.9억달러, 역대 최대…반도체가 전체 수출의 절반 이상</a></li><li>외 5건</li>            </ul>
+          </details>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(뉴시스)</span> <a href="https://www.newsis.com/view/NISX20261214_0003907392" target="_blank" rel="noopener">정부에 돌아온 R&amp;D 기술료 4년 새 44%↓…대기업은 87% 급감</a></p>
+<p class="summary">과기정통부·<mark>KIST</mark>EP의 &#39;2025 과학기술 통계백서&#39;에 따르면 정부로 돌아온 R&amp;D 기술료가 4년 새 44% 줄었고, 대기업은 87% 급감했다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">과학기술정보통신부</span>
+          </div>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(연합뉴스)</span> <a href="https://www.yna.co.kr/view/AKR20261214060300017?input=1195m" target="_blank" rel="noopener">국민 누구나 AI 쓰는 시대…모두의 AI &#39;모두아이&#39; 출범</a></p>
+<p class="summary">과기정통부는 SKT·KT·카카오와 함께 전 국민 무료 AI 서비스 &#39;모두의 AI&#39; 출범 행사를 열었다. <mark>배경훈</mark> 부총리 겸 장관이 참석했다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">과학기술정보통신부</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 32건</summary>
+            <ul>
+<li>(쿠키뉴스) <a href="https://www.kukinews.com/article/view/kuk202612140111?mtm_campaign=naver" target="_blank" rel="noopener">정부, ‘모두의 AI’ 출시 D-1…SKT·KT·카카오 주요 서비스 공개</a></li><li>(이데일리) <a href="https://www.edaily.co.kr/News/Read?newsId=02538726645678520&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article" target="_blank" rel="noopener">전화·카톡으로 쓰는 &#39;모두의 AI&#39;…배경훈 &#34;아이처럼 키워달라&#34;</a></li><li>(머니투데이) <a href="https://www.mt.co.kr/tech/2026/12/14/2026121413172284181" target="_blank" rel="noopener">&#39;모두의 AI&#39; 써보니…안부 전화 걸고 전셋집 찾고 선물 결제까지</a></li><li>(전자신문) <a href="https://www.etnews.com/20261214000290" target="_blank" rel="noopener">SKT·KT·카카오 &#39;모두의 AI&#39; 국민 일상 바꾼다</a></li><li>(YTN) <a href="https://www.ytn.co.kr/_ln/0105_202612141401064684" target="_blank" rel="noopener">전 국민 무료 AI 이용 &#39;모두의 AI&#39; 오늘 공개</a></li><li>(데일리안) <a href="https://www.dailian.co.kr/news/view/1727021/?sc=Naver" target="_blank" rel="noopener">[현장] AI가 전화 걸고 매물 찾고 기차표 안내…&#39;모두의 AI&#39; 출격</a></li><li>(디지털데일리) <a href="https://www.ddaily.co.kr/page/view/2026121410083141140" target="_blank" rel="noopener">베일 벗은 ‘국민 AI비서’ …“15일부터 공식 출범, 공공서비스·KTX 예...</a></li><li>(지디넷코리아) <a href="https://zdnet.co.kr/view/?no=20261214115024" target="_blank" rel="noopener">AI가 내 번호로 식당에 전화건다...SKT ‘에이닷올’ 15일 출시</a></li><li>(데일리안) <a href="https://www.dailian.co.kr/news/view/1726996/?sc=Naver" target="_blank" rel="noopener">SKT, AI가 대신 전화하고 길 안내하는 ‘에이닷올’ 15일 출시</a></li><li>(아이뉴스24) <a href="http://www.inews24.com/view/2037004" target="_blank" rel="noopener">[모두의 AI] SKT &#39;에이닷올&#39; &#34;전화 대신 걸기⋯길 안내도&#34;</a></li><li>(경향신문) <a href="https://www.khan.co.kr/article/202612141401001" target="_blank" rel="noopener">전 국민 쓰는 ‘모두의 AI’ 출시…AI 에이전트 시대 열렸다</a></li><li>(한국경제) <a href="https://www.hankyung.com/article/202612148370g" target="_blank" rel="noopener">&#34;기차표 예매해줘&#34;…스마트폰 안 켜도 &#39;진짜 비서&#39;가 척척</a></li><li>(지디넷코리아) <a href="https://zdnet.co.kr/view/?no=20261214093006" target="_blank" rel="noopener">&#39;모두의 AI&#39; 15일 출시…전화·카톡·TV로 국산 AI 쓴다</a></li><li>(뉴스1) <a href="https://www.news1.kr/photos/8262165" target="_blank" rel="noopener">SKT, 모두의 AI &#39;에이닷올&#39; 출시</a></li><li>(뉴데일리경제) <a href="https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450179.html" target="_blank" rel="noopener">전화·카톡·TV로 AI 활용한다 … 정부·SKT·KT·카카오, 공공서비스 기...</a></li><li>외 17건</li>            </ul>
+          </details>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(연합뉴스)</span> <a href="https://www.yna.co.kr/view/AKR20261214058600017?input=1195m" target="_blank" rel="noopener">韓, 15년만에 아태 전기통신협의체 의장단 진출…부의장 배출</a></p>
+<p class="summary">과기정통부는 최준호 중앙전파관리소장이 APT 총회 부의장으로 선출됐다고 밝혔다. 15년 만의 의장단 진출이다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">과학기술정보통신부</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 9건</summary>
+            <ul>
+<li>(전자신문) <a href="https://www.etnews.com/20261214000044" target="_blank" rel="noopener">韓, APT 총회 부의장 진출…15년만에 의장단 재입성</a></li><li>(지디넷코리아) <a href="https://zdnet.co.kr/view/?no=20261214121756" target="_blank" rel="noopener">최준호 중앙전파관리소장, 아태전기통신협의체 총회 부의장 선출</a></li><li>(디지털투데이) <a href="https://www.digitaltoday.co.kr/news/articleView.html?idxno=722333" target="_blank" rel="noopener">한국, APT 총회 부의장 진출…15년 만에 의장단 복귀</a></li><li>(뉴시스) <a href="https://www.newsis.com/view/NISX20261214_0003907365" target="_blank" rel="noopener">韓, 아태전기통신협의체 부의장으로…15년 만에 의장단 복귀</a></li><li>(디지털데일리) <a href="https://www.ddaily.co.kr/page/view/2026121409250605913" target="_blank" rel="noopener">韓, APT 총회 부의장 진출…최준호 전파관리소장 선출</a></li><li>(뉴스1) <a href="https://www.news1.kr/it-science/cc-newmedia/6385528" target="_blank" rel="noopener">한국, 아태 정보통신 정책 논의 이끈다…APT 총회 부의장 선출</a></li><li>(머니투데이) <a href="https://www.mt.co.kr/tech/2026/12/14/2026121409343659755" target="_blank" rel="noopener">한국, 아·태 전기통신협의체 부의장 선출…정보통신 주도력 강화</a></li><li>(한국일보) <a href="https://www.hankookilbo.com/news/article/A2026121415170004659?did=NA" target="_blank" rel="noopener">한국, 15년 만에 아·태 전기통신 정책 국제기구 의장단 진출</a></li><li>(데일리안) <a href="https://www.dailian.co.kr/news/view/1726963/?sc=Naver" target="_blank" rel="noopener">한국, 아태전기통신협의체 부의장 진출…15년 만에 의장단 복귀</a></li>            </ul>
+          </details>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(SBS)</span> <a href="https://news.sbs.co.kr/news/endPage.do?news_id=N1008891728&amp;plink=ORI&amp;cooper=NAVER" target="_blank" rel="noopener">&#39;전 국민 인공지능 경진대회&#39; 500만 명 참여…&#34;AI, 국민들 삶에 본격 확...</a></p>
+<p class="summary">과기정통부는 국산 AI 활용을 위한 &#39;전 국민 인공지능 경진대회&#39;에 500만 명이 참여했다며 성과를 공유했다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">과학기술정보통신부</span>
+          </div>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(연합뉴스)</span> <a href="https://www.yna.co.kr/view/AKR20261213013700017?input=1195m" target="_blank" rel="noopener">AI·디지털트윈으로 감염병 관리…병원 현장서 실증</a></p>
+<p class="summary">류제명 과기정통부 제2차관이 베스티안병원을 방문해 AI·디지털트윈 기반 감염병 관리 시스템 실증 현장을 점검했다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">과학기술정보통신부</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 10건</summary>
+            <ul>
+<li>(뉴스핌) <a href="https://www.newspim.com/news/view/20261214000840" target="_blank" rel="noopener">AI 디지털트윈 의료 실증 현장 방문한 류제명 차관</a></li><li>(뉴스핌) <a href="https://www.newspim.com/news/view/20261214000839" target="_blank" rel="noopener">류제명 차관, AI 디지털트윈 의료 실증 현장방문</a></li><li>(뉴스핌) <a href="https://www.newspim.com/news/view/20261214000837" target="_blank" rel="noopener">류제명 과기정통부 2차관, AI 디지털트윈 의료 실증 현장방문</a></li><li>(뉴스핌) <a href="https://www.newspim.com/news/view/20261214000838" target="_blank" rel="noopener">AI 디지털트윈 의료 실증 현장 찾은 류제명 과기정통부 2차관</a></li><li>(이데일리) <a href="https://www.edaily.co.kr/News/Read?newsId=02082806645678520&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article" target="_blank" rel="noopener">감염병 대응에 AI 투입…환자·의료진 안전 지킨다</a></li><li>(뉴스1) <a href="https://www.news1.kr/it-science/internet-platform/6385360" target="_blank" rel="noopener">감염병 위험 관리도 AI 기반으로…격리 병실 지응화 첫 사례</a></li><li>(전자신문) <a href="https://www.etnews.com/20261214000006" target="_blank" rel="noopener">과기정통부, AI·디지털트윈으로 감염병 관리…의료현장 확산 모색</a></li><li>(데일리안) <a href="https://www.dailian.co.kr/news/view/1726279/?sc=Naver" target="_blank" rel="noopener">과기정통부, AI·디지털트윈 감염병 관리 실증 점검</a></li><li>(아시아경제) <a href="https://view.asiae.co.kr/article/2026121114114030645" target="_blank" rel="noopener">공기 중 바이러스 감지해 병실 음압 조절…오송서 AI 실증</a></li><li>(디지털투데이) <a href="https://www.digitaltoday.co.kr/news/articleView.html?idxno=722184" target="_blank" rel="noopener">격리병동에 들어온 AI·디지털트윈…과기정통부, 기술 실증 지원</a></li>            </ul>
+          </details>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(디지털데일리)</span> <a href="https://www.ddaily.co.kr/page/view/2026121315100496885" target="_blank" rel="noopener">[AI기본법 개선 쟁점 ①] 집행 준비 충분한가…“계도 연장, 조항별로 따...</a></p>
+<p class="summary">과기정통부는 AI기본법 제도개선 초안을 마련했으나 계도기간 연장을 두고 이견이 많아 의견 수렴을 진행 중이라고 전했다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">과학기술정보통신부</span>
+          </div>
+        </li>
+      </ol>
+    </details>
+  </section>
+  <section class="sec " id="s3">
+    <details open>
+      <summary><h2>유관기관동향</h2><span class="cnt">9건</span><span class="chev" aria-hidden="true">▼</span></summary>
+      <ol class="items">
+        <li class="item">
+          <p class="title"><span class="src">(대덕넷)</span> <a href="http://www.hellodd.com/news/articleView.html?idxno=114227" target="_blank" rel="noopener">산학연관 우주수송 역량 모은다···17일 대전서 첫 컨퍼런스</a></p>
+<p class="summary">우주항공청과 항공우주연구원 등이 17일 대전에서 국가 우주수송 역량 확대 전략을 논의하는 첫 컨퍼런스를 연다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">정부출연연구기관</span>
+          </div>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(뉴시스)</span> <a href="https://www.newsis.com/view/NISX20261214_0003908291" target="_blank" rel="noopener">특구재단, 연구소기업 &#39;아크로멧&#39; 200억 추가 투자유치 성공</a></p>
+<p class="summary">정부<mark>출연연</mark>구기관의 원천기술로 설립된 연구소기업 아크로멧이 200억원 규모 시리즈B 투자를 유치했다고 특구재단이 밝혔다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">정부출연연구기관</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 5건</summary>
+            <ul>
+<li>(뉴데일리) <a href="https://cc.newdaily.co.kr/site/data/html/2026/12/14/2026121450299.html" target="_blank" rel="noopener">출연연 기술로 창업한 아크로멧, 200억 원 투자 유치 성공</a></li><li>(서울경제) <a href="https://www.sedaily.com/article/20126474?ref=naver" target="_blank" rel="noopener">특구재단·재료연, 200억 규모 투자유치 결실</a></li><li>(헤럴드경제) <a href="https://biz.heraldcorp.com/article/10968942?ref=naver" target="_blank" rel="noopener">“터질게 결국 터졌다”…재료硏 연구소기업, 200억 투자유치 ‘잭팟’</a></li><li>(중앙일보) <a href="https://www.joongang.co.kr/article/25487357" target="_blank" rel="noopener">재료연 기술출자 기업 아크로멧, 200억원 투자 유치</a></li><li>(전자신문) <a href="https://www.etnews.com/20261214000091" target="_blank" rel="noopener">연구소기업 아크로멧, 200억 투자유치…글로벌 딥테크 기업 도약</a></li>            </ul>
+          </details>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(전자신문)</span> <a href="https://www.etnews.com/20261214000295" target="_blank" rel="noopener">[기후테크 솔루션데이 2027]“AI로 기후정보 분석”…데이터 기반 기후...</a></p>
+<p class="summary">기후테크 솔루션데이 2027에서 AI 기반 기후정보 분석과 데이터 기반 기후 대응 방안이 논의됐다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">4대 과학기술원</span>
+          </div>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(뉴시스)</span> <a href="https://www.newsis.com/view/NISX20261214_0003907755" target="_blank" rel="noopener">폴리텍대·<mark>KAIST</mark>, 피지컬 AI 인재 양성 교육 속도낸다</a></p>
+<p class="summary">한국폴리텍대학과 <mark>KAIST</mark>가 제조 현장의 피지컬 AI 인재 양성 교육을 확대하기로 했다고 밝혔다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">4대 과학기술원</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 4건</summary>
+            <ul>
+<li>(파이낸셜뉴스) <a href="https://www.fnnews.com/news/202612141604240915" target="_blank" rel="noopener">폴리텍대학-카이스트 협력 지속…&#34;피지컬 AI 현장인재 육성&#34;</a></li><li>(뉴스핌) <a href="https://www.newspim.com/news/view/20261214000846" target="_blank" rel="noopener">&#34;제조 현장 피지컬AI 인재 양성 필요&#34;…폴리텍대학, 교육 모델 논의</a></li><li>(헤럴드경제) <a href="https://biz.heraldcorp.com/article/10968528?ref=naver" target="_blank" rel="noopener">로봇 도입부터 고장 복구까지…폴리텍·KAIST, ‘피지컬 AI’ 인재 키운...</a></li><li>(데일리안) <a href="https://www.dailian.co.kr/news/view/1726921/?sc=Naver" target="_blank" rel="noopener">폴리텍-KAIST, 피지컬 AI 인재상 논의…직업교육 미래 포럼 개최</a></li>            </ul>
+          </details>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(전자신문)</span> <a href="https://www.etnews.com/20261214000156" target="_blank" rel="noopener">교육부, BK21에 7년간 5.3조 투입…AI 인재 양성 강화</a></p>
+<p class="summary">교육부와 한국연구재단이 5단계 BK21 사업 기본계획 시안을 발표하고 7년간 5.3조원을 투입한다고 밝혔다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">기타 유관기관</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 7건</summary>
+            <ul>
+<li>(서울경제) <a href="https://www.sedaily.com/article/20126545?ref=naver" target="_blank" rel="noopener">석·박사급 인재 양성에 7년간 5.3조 투입</a></li><li>(서울신문) <a href="https://www.seoul.co.kr/news/society/2026/12/14/20261214500231?wlog_tag3=naver" target="_blank" rel="noopener">교육부 ‘BK21 5단계 사업’ 공청회…연 7517억원 투입</a></li><li>(중앙일보) <a href="https://www.joongang.co.kr/article/25487360" target="_blank" rel="noopener">‘BK21 5단계’ 공개…지역 대학원 석·박사에 월 15만~35만원 추가 지원</a></li><li>(노컷뉴스) <a href="https://www.nocutnews.co.kr/news/6621236?utm_source=naver&amp;utm_medium=article&amp;utm_campaign=20261214121100" target="_blank" rel="noopener">교육부, &#39;BK21 5단계 사업&#39; 기본계획 시안 공청회</a></li><li>(뉴시스) <a href="https://www.newsis.com/view/NISX20261214_0003907217" target="_blank" rel="noopener">&#39;5단계 BK21 사업&#39; 시안 공개…내년 2월 기본계획 확정</a></li><li>(머니투데이) <a href="https://www.mt.co.kr/policy/2026/12/14/2026121410235842600" target="_blank" rel="noopener">교육부, 5단계 BK21 기본계획 시안 공청회</a></li><li>(한국대학신문) <a href="https://news.unn.net/news/articleView.html?idxno=602441" target="_blank" rel="noopener">5단계 BK21 사업 기본계획 시안 발표… 내년 2월 최종 확정</a></li>            </ul>
+          </details>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(헤럴드경제)</span> <a href="https://biz.heraldcorp.com/article/10968604?ref=naver" target="_blank" rel="noopener">‘빠른 통신’ 넘어 ‘생각하는 통신’으로…6G가 판도 바꾼다 [사이언...</a></p>
+<p class="summary">ETRI가 AI·통신·위성을 결합한 차세대 6G 원천기술 확보 방향을 밝히고 인천 송도 6G 행사에 참여한다고 전했다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">정부출연연구기관</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 1건</summary>
+            <ul>
+<li>(헤럴드경제) <a href="https://biz.heraldcorp.com/article/10968623?ref=naver" target="_blank" rel="noopener">“6G는 속도 아닌 산업 인프라…독자 원천기술·표준화 역량 확보해야”...</a></li>            </ul>
+          </details>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(동아일보)</span> <a href="https://edu.donga.com/news/articleView.html?idxno=114406" target="_blank" rel="noopener">&#39;2026 AI동행 프로젝트&#39; 피지컬 AI 성과공유회 개최… 학생들이 개발한 ...</a></p>
+<p class="summary">과기정통부 주최, 창의재단 주관의 AI동행 프로젝트 성과공유회가 서울 동대문디자인플라자에서 열려 학생들이 개발한 작품을 선보였다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">한국과학창의재단</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 4건</summary>
+            <ul>
+<li>(뉴스핌) <a href="https://www.newspim.com/news/view/20261214000384" target="_blank" rel="noopener">대전교육청, AI 동행 프로젝트 대상 4팀 등 10팀 수상</a></li><li>(한국일보) <a href="https://daily.hankooki.com/news/articleView.html?idxno=1435038" target="_blank" rel="noopener">[대전교육소식] &#39;2026 AI 동행 프로젝트&#39; 전국 최다 대상 수상 외</a></li><li>(뉴시스) <a href="https://www.newsis.com/view/NISX20261214_0003907394" target="_blank" rel="noopener">[교육소식]대전교육청 &#39;AI 성과공유회&#39; 4개팀 대상등</a></li><li>(충청투데이) <a href="https://www.cctoday.co.kr/news/articleView.html?idxno=2242053" target="_blank" rel="noopener">대전시교육청, &#39;2026 AI 동행 프로젝트&#39; 대상 4팀 등 10팀 수상</a></li>            </ul>
+          </details>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(뉴시스)</span> <a href="https://www.newsis.com/view/NISX20261214_0003907396" target="_blank" rel="noopener">GIST, AI교육에 사회문제 해결 접목…현장형 서비스 개발</a></p>
+<p class="summary">GIST가 카카오임팩트와 협력해 AI로 실제 사회문제를 해결하는 프로젝트 기반 교육 모델을 선보였다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">4대 과학기술원</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 2건</summary>
+            <ul>
+<li>(뉴스워커) <a href="https://www.newsworker.co.kr/news/articleView.html?idxno=519412" target="_blank" rel="noopener">GIST, 학생 24명 5개 팀 참여... 카카오임팩트와 &#39;AI 기반 사회혁신 실증...</a></li><li>(전자신문) <a href="https://www.etnews.com/20261214000014" target="_blank" rel="noopener">GIST-카카오임팩트, AI로 사회문제 해결하는 교육 모델 선보여</a></li>            </ul>
+          </details>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(전자신문)</span> <a href="https://www.etnews.com/20261214000082" target="_blank" rel="noopener">탈황석고·CO₂ 재활용 기술 현장 검증...국내 최초 CCUS 외부사업 방법...</a></p>
+<p class="summary">한국화학연구원 연구팀이 탈황석고와 CO₂를 활용한 온실가스 감축실적 인정용 외부사업 방법론을 개발했다고 밝혔다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">정부출연연구기관</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 5건</summary>
+            <ul>
+<li>(동아사이언스) <a href="https://www.dongascience.com/news/view/81389" target="_blank" rel="noopener">석탄화력발전소서 버려지는 &#39;탈황석고&#39;에 이산화탄소 저장</a></li><li>(서울경제) <a href="https://www.sedaily.com/article/20126399?ref=naver" target="_blank" rel="noopener">발전소 폐기물로 탄소 감축…배출권 확보 길 열렸다</a></li><li>(헤럴드경제) <a href="https://biz.heraldcorp.com/article/10968742?ref=naver" target="_blank" rel="noopener">“골칫거리 발전소 부산물의 대반전”…석회석 만들고 탄소배출 줄인다</a></li><li>(뉴스웍스) <a href="https://www.newsworks.co.kr/news/articleView.html?idxno=906569" target="_blank" rel="noopener">[사이언스 리포트] KIGAM &#39;CO₂로 석회석 대체&#39;·POSTECH &#39;투명 초음파 지...</a></li><li>(뉴스1) <a href="https://www.news1.kr/local/daejeon-chungnam/6385725" target="_blank" rel="noopener">발전소 부산물로 석회석 대체…온실가스 감축 실적 인정기반도 마련</a></li>            </ul>
+          </details>
+        </li>
+      </ol>
+    </details>
+  </section>
+  <section class="sec " id="s4">
+    <details open>
+      <summary><h2>여성과학기술인</h2><span class="cnt">0건</span><span class="chev" aria-hidden="true">▼</span></summary>
+      <p class="empty-msg">이번 수집 기간에 해당 기사가 없습니다.</p>
+    </details>
+  </section>
+  <section class="sec " id="s5">
+    <details open>
+      <summary><h2>참고보도</h2><span class="cnt">10건</span><span class="chev" aria-hidden="true">▼</span></summary>
+      <ol class="items">
+        <li class="item">
+          <p class="title"><span class="src">(대한경제)</span> <a href="https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141256206360168" target="_blank" rel="noopener">공공입찰 심사 포기땐 제재…7년 만에 부활</a></p>
+<p class="summary">공공입찰에서 심사를 포기하면 제재하는 제도가 7년 만에 부활했으며, 국가철도공단 등도 법령 시행에 맞춰 적용한다고 보도했다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">공공기관</span>
+          </div>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(디지털데일리)</span> <a href="https://www.ddaily.co.kr/page/view/2026121417290346835" target="_blank" rel="noopener">[사설] 인위적인 공공기관 통폐합 반복돼선 안 된다</a></p>
+<p class="summary">정부가 공공기관 통폐합 구체안을 이달 중 발표할 예정인 가운데, 인위적 통폐합의 반복을 경계했다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+<span class="author">✎ 사설</span>            <span class="sub">공공기관</span>
+          </div>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(대덕넷)</span> <a href="http://www.hellodd.com/news/articleView.html?idxno=114228" target="_blank" rel="noopener">&#34;규모보다 깊이, 핵심 고객 소통부터&#34;···中 기업 성공 분석 &#39;밀도의 ...</a></p>
+<p class="summary">대덕넷은 중국 기업의 성공 사례를 분석하며 중국 과학기술 도약의 특징을 소개했다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">주요 과학매체</span>
+          </div>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(대덕넷)</span> <a href="http://www.hellodd.com/news/articleView.html?idxno=114229" target="_blank" rel="noopener">사비로 시작한 시니어과협 10주년 &#34;글로벌 기술 패권 시대 싱크탱크로&#34;</a></p>
+<p class="summary">시니어과학기술인협회 창립 10주년을 맞아 고경력 과학기술인 활용 지원 전문기관 지정 등을 과제로 제시했다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">인재·채용</span>
+          </div>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(베리타스알파)</span> <a href="https://www.veritas-a.com/news/articleView.html?idxno=642983" target="_blank" rel="noopener">[단독] [2027국제고경쟁률] 8개교 1.81대1 &#39;소폭 하락&#39;.. 동탄 부산 서울...</a></p>
+<p class="summary">2027 국제고 8개교 경쟁률이 1.81대1로 소폭 하락했으며, <mark>이공계</mark> 쏠림과 반도체 호황이 요인으로 꼽혔다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">인재·채용</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 1건</summary>
+            <ul>
+<li>(베리타스알파) <a href="https://www.veritas-a.com/news/articleView.html?idxno=643092" target="_blank" rel="noopener">[단독] [2027외고경쟁률] 김해 1.15대1 &#39;하락&#39;.. 일반 1.07대1</a></li>            </ul>
+          </details>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(머니투데이)</span> <a href="https://www.mt.co.kr/policy/2026/12/14/2026121411101597881" target="_blank" rel="noopener">&#34;정부 첫 인구전략 기본계획...백화점식 나열에 우선순위 실종&#34;</a></p>
+<p class="summary">한반도미래인구연구원은 정부 첫 인구전략 기본계획의 우선순위 부족을 지적하며 일·가정 양립 등 집중 투자를 강조했다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">일·가정양립</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 1건</summary>
+            <ul>
+<li>(뉴스토마토) <a href="http://www.newstomato.com/ReadNews.aspx?no=1324070&amp;inflow=N" target="_blank" rel="noopener">AI 전환기 &#39;고용의 민낯&#39;…청년만 비켜간 &#39;일자리&#39;</a></li>            </ul>
+          </details>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(매일신문)</span> <a href="https://www.imaeil.com/page/view/2026121410124932528" target="_blank" rel="noopener">[김용삼의 근대사] 미중 충돌 시대 한미 동맹 이탈의 종착역은?</a></p>
+<p class="summary">칼럼은 중국이 천인계획·만인계획으로 미국과 서방의 핵심 기술을 조직적으로 탈취했다고 주장했다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+<span class="author">✎ 김용삼 칼럼니스트</span>            <span class="sub">인재·채용</span>
+          </div>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(경상일보)</span> <a href="https://www.ksilbo.co.kr/news/articleView.html?idxno=1075115" target="_blank" rel="noopener">울산시, 울산테크노파크 고강도 혁신 나선다</a></p>
+<p class="summary">울산시가 울산테크노파크의 유사·중복 기능을 통폐합해 1실 1팀을 폐지하는 등 고강도 혁신에 나섰다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">공공기관</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 3건</summary>
+            <ul>
+<li>(부산일보) <a href="https://www.busan.com/view/busan/view.php?code=2026121411465670353" target="_blank" rel="noopener">울산TP 고강도 체질 개선…‘깜깜이 지원’ 없애고 AI·에너지 조직 강...</a></li><li>(오마이뉴스) <a href="https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294158&amp;CMPT_CD=P0010&amp;utm_source=naver&amp;utm_medium=newsearch&amp;utm_campaign=naver_news" target="_blank" rel="noopener">&#34;산업 AI 전환 위해&#34;... 울산테크노파크 혁신한다</a></li><li>(연합뉴스) <a href="https://www.yna.co.kr/view/AKR20261214078400057?input=1195m" target="_blank" rel="noopener">울산시, 테크노파크 혁신방안 마련…&#39;깜깜이 선정&#39; 없앤다</a></li>            </ul>
+          </details>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(중앙일보)</span> <a href="https://www.joongang.co.kr/article/25487271" target="_blank" rel="noopener">“아파트 특별공급 50%확대”…공공기관 유치에 사활건 대전시</a></p>
+<p class="summary">대전시가 2차 이전 공공기관 직원의 아파트 특별공급을 50%로 확대 추진하며 공공기관 유치에 나섰다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">공공기관</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 1건</summary>
+            <ul>
+<li>(연합뉴스) <a href="https://www.yna.co.kr/view/AKR20261214047000063?input=1195m" target="_blank" rel="noopener">대전시, 2차 이전기관 직원 아파트 특별공급 50%로 확대 추진</a></li>            </ul>
+          </details>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(매일경제)</span> <a href="https://www.mk.co.kr/article/12234172" target="_blank" rel="noopener">“한국 과학계엔 ‘덕후’가 없어요”...R&amp;D 민낯 꼬집은 DGIST 총장</a></p>
+<p class="summary">이건우 DGIST 총장이 국내 연구개발이 논문 실적에 매몰돼 개발 기술 대부분이 쓰이지 않는다고 지적했다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">인재·채용</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 1건</summary>
+            <ul>
+<li>(매일경제) <a href="https://www.mk.co.kr/article/12233931" target="_blank" rel="noopener">논문만 쓰는 R&amp;D 이제 그만 … 창업으로 승부 봐야</a></li>            </ul>
+          </details>
+        </li>
+      </ol>
+    </details>
+  </section>
+  <section class="sec " id="s6">
+    <details open>
+      <summary><h2>기고칼럼</h2><span class="cnt">2건</span><span class="chev" aria-hidden="true">▼</span></summary>
+      <ol class="items">
+        <li class="item">
+          <p class="title"><span class="src">(세계일보)</span> <a href="https://www.segye.com/newsView/20261214513739?OutUrl=naver" target="_blank" rel="noopener">[기고] 과도한 양자·AI 공포는 기우다</a></p>
+<p class="summary">인공지능과 양자컴퓨터 발전이 기존 암호체계를 무력화할 것이라는 공포가 투자 심리를 흔드는 현상을 짚고, 이를 기우로 보는 시각을 제시했다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+<span class="author">✎ 임종인 디지털자산정책포럼 대표 고려대 정보보호대학원 명예교수</span>            <span class="sub">과학기술 칼럼·기고</span>
+          </div>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(파이낸셜뉴스)</span> <a href="https://www.fnnews.com/news/202612141813546029" target="_blank" rel="noopener">[기고] 피지컬 AI는 현장에서 완성된다</a></p>
+<p class="summary">로봇 활용과 첨단 제조 역량이 강한 한국이 피지컬 AI 기회를 현장에서 산업 경쟁력으로 바꿔야 한다고 주장했다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+<span class="author">✎ 최종화</span>            <span class="sub">과학기술 칼럼·기고</span>
+          </div>
+        </li>
+      </ol>
+    </details>
+  </section>
+</main>
+
+<footer class="wrap">
+  <div>생성 2026-12-15 07:30 (KST) · 네이버 뉴스 검색 + AI(claude-haiku-5-5) 자동 선별·요약. 요약은 제목·첫 문단 기준이니 원문을 확인하세요.</div>
+  <div class="no-print" style="margin-top:6px"><a href="../archive/">지난 리포트 보기</a> · <a href="../">최신 리포트</a></div>
+</footer>
+
+<script>
+(function () {
+  var all = document.querySelectorAll('section.sec > details');
+  var btn = document.getElementById('toggleAll');
+  function sync() { var anyOpen = [].some.call(all, function (d) { return d.open; }); btn.textContent = anyOpen ? '모두 접기' : '모두 펼치기'; }
+  btn.addEventListener('click', function () {
+    var open = ![].some.call(all, function (d) { return d.open; });
+    all.forEach(function (d) { d.open = open; }); sync();
+  });
+  all.forEach(function (d) { d.addEventListener('toggle', sync); });
+  document.querySelectorAll('nav.tabs a[href^="#"]').forEach(function (a) {
+    a.addEventListener('click', function () { var d = document.querySelector(a.getAttribute('href') + ' > details'); if (d) d.open = true; });
+  });
+  window.addEventListener('beforeprint', function () { all.forEach(function (d) { d.open = true; }); });
+})();
+</script>
+</body>
+</html>
