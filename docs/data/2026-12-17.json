@@ -1,0 +1,675 @@
+{
+ "generated": "2026-12-17T07:30:47.951613+09:00",
+ "start": "2026-12-16T07:30:38+09:00",
+ "end": "2026-12-17T07:30:47.951613+09:00",
+ "window_label": "12/16(수) 07:30 ~ 12/17(목) 07:30",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input": 149559,
+  "output": 12360,
+  "cache_read": 37566,
+  "cache_write": 6261,
+  "calls": 7,
+  "max_prompt": 73445,
+  "cost": 0.022294184999999998,
+  "cost_usd": 0.02229
+ },
+ "sections": {
+  "WISET 직접 언급": {
+   "items": [],
+   "note": null,
+   "candidates": 0
+  },
+  "정부정책동향": {
+   "items": [
+    {
+     "title": "‘숙제를 갑자기 척척 해내는 학생들’ 학생도 교사도 너도나도 AI…검...",
+     "desc": "16일 교육부에 따르면 교육부와 과학기술정보통신부는 최근 AI 인재양성 협력 전담팀 회의를 열고 초·중등 생성형 AI 활용 가이드 마련 방안을 논의했다. 가이드는 2027학년도 1학기부터 학교 현장에 보급하는 것을...",
+     "link": "https://biz.heraldcorp.com/article/10970973?ref=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/016/0002737670?sid=102",
+     "source": "헤럴드경제",
+     "pub": "2026-12-16T10:46+09:00",
+     "keyword": "교육부+과학",
+     "section": "정부정책동향",
+     "sub": "교육부",
+     "alt_sections": {},
+     "summary": "교육부와 과기정통부가 AI 인재양성 협력 전담팀 회의를 열고 초·중등 생성형 AI 활용 가이드 마련 방안을 논의했다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "제조업 중소기업 AI 도입률 1.4%... 기업 규모 따른 격차 점점 커져",
+     "desc": "중소벤처기업부·과학기술정보통신부·산업통상부가 각각 제조 중소기업 AX 사업을 운영하면서 지원 사업은 해마다 늘고 있지만, 중소기업 입장에서는 여러 부처 공고를 일일이 비교해야 해 접근성이 떨어진다는...",
+     "link": "https://www.hankookilbo.com/news/article/A2026121614070000807?did=NA",
+     "naver_link": "https://n.news.naver.com/mnews/article/469/0000971793?sid=105",
+     "source": "한국일보",
+     "pub": "2026-12-16T15:36+09:00",
+     "keyword": "중소벤처기업부+과학",
+     "section": "정부정책동향",
+     "sub": "중소벤처기업부",
+     "alt_sections": {},
+     "summary": "중기부·과기정통부·산업부가 각각 운영하는 제조 중소기업 AX 사업이 많아 기업이 여러 공고를 비교해야 하는 문제가 제기됐다. 제조 중소기업의 AI 도입률은 1.4%로 나타났다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 436
+  },
+  "유관기관동향": {
+   "items": [
+    {
+     "title": "한국공학한림원 회장에 오세철",
+     "desc": "한국공학한림원이 지난 15일 열린 제59차 정기총회에서 오세철 삼성물산 상근고문을 신임 회장으로 선출했다고 16일 밝혔다. 총회에서는 명재민 연세대 교수와 송재혁 삼성전자 고문, 윤병석 SK디스커버리 사장, 윤지웅...",
+     "link": "https://www.seoul.co.kr/news/peoples/2026/12/17/20261217023006?wlog_tag3=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/081/0003709642?sid=102",
+     "source": "서울신문",
+     "pub": "2026-12-17T05:04+09:00",
+     "keyword": "공학한림원",
+     "section": "유관기관동향",
+     "sub": "과학기술한림원",
+     "alt_sections": {},
+     "summary": "한국공학한림원이 제59차 정기총회에서 오세철 삼성물산 상근고문을 신임 회장으로 선출했다고 밝혔다. 임기는 2027년 1월 1일부터 2년이다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "공학한림원 신임 회장 오세철씨",
+       "source": "동아일보",
+       "link": "https://www.donga.com/news/People/article/all/20261217/135214791/2"
+      },
+      {
+       "title": "한국공학한림원 회장에 오세철 삼성물산 고문",
+       "source": "국민일보",
+       "link": "https://www.kmib.co.kr/article/20261216502246"
+      },
+      {
+       "title": "오세철 한국공학한림원 회장",
+       "source": "조선일보",
+       "link": "https://www.chosun.com/economy/science/2026/12/17/3RPLGJC6UFEBXMRTOHNVSOMXBU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
+      },
+      {
+       "title": "공학한림원 신임 회장에 오세철 고문",
+       "source": "중앙일보",
+       "link": "https://www.joongang.co.kr/article/25488272"
+      },
+      {
+       "title": "12월17일 알림",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/society/ngo/1292350.html"
+      },
+      {
+       "title": "한국공학한림원 회장에 오세철 삼성물산 고문 선임",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612161835481713"
+      },
+      {
+       "title": "오세철 삼성물산 고문, 공학한림원 차기 회장 선출",
+       "source": "대덕넷",
+       "link": "http://www.hellodd.com/news/articleView.html?idxno=114260"
+      },
+      {
+       "title": "오세철 삼성물산 고문, 한국공학한림원 회장 선출…\"공학 싱크탱크 기능...",
+       "source": "동아사이언스",
+       "link": "https://www.dongascience.com/news/view/81439"
+      },
+      {
+       "title": "오세철 삼성물산 고문, 한국공학한림원 신임 회장",
+       "source": "한국일보",
+       "link": "https://www.hankookilbo.com/news/article/A2026121615140000405?did=NA"
+      },
+      {
+       "title": "한국공학한림원 신임 회장에 오세철 삼성물산 고문 선출",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=03749046645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "오세철 삼성물산 고문, 한국공학한림원 신임 회장 선출",
+       "source": "매일경제",
+       "link": "https://www.mk.co.kr/article/12235606"
+      },
+      {
+       "title": "한국공학한림원 차기 회장에 오세철 삼성물산 고문",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20127422?ref=naver"
+      },
+      {
+       "title": "공학한림원 신임 회장에 오세철 삼성물산 고문",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261216000197"
+      },
+      {
+       "title": "오세철 삼성물산 고문, 한국공학한림원 차기 회장 선임",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/industry/2026/12/17/2026121611485513430"
+      }
+     ]
+    },
+    {
+     "title": "[과학스냅] 대한전자공학회 등 10곳, 올해 과학기술 우수학회 선정",
+     "desc": "▲ 한국과학기술단체총연합회(과총)는 16일 서울 강남구 과학기술컨벤션센터에서 '2026년 학술활동... 한국미생물생명공학회, 한국원자력학회, 한국응용생명화학회 등 5개 학회는 과총 회장상을 받았다.",
+     "link": "https://www.yna.co.kr/view/AKR20261216151700017?input=1195m",
+     "naver_link": "https://n.news.naver.com/mnews/article/001/0016503466?sid=105",
+     "source": "연합뉴스",
+     "pub": "2026-12-16T16:49+09:00",
+     "keyword": "과총",
+     "section": "유관기관동향",
+     "sub": "과총·단체",
+     "alt_sections": {},
+     "summary": "한국과학기술단체총연합회가 2026년 학술활동 평가를 거쳐 대한전자공학회 등 10곳을 올해의 과학기술 우수학회로 선정했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "창의재단, 공공데이터 품질인증 '최우수' 등급 획득",
+     "desc": "한국과학창의재단이 행정안전부 주관 '2026년 공공데이터 품질인증'에서 최우수 등급을 획득했다고 16일 밝혔다. 재단은 지난해 우수 등급에 이어 올해 최우수 등급으로 2년 연속 공공데이터 품질인증을 받았다....",
+     "link": "https://www.etnews.com/20261216000333",
+     "naver_link": "https://n.news.naver.com/mnews/article/030/0003497651?sid=105",
+     "source": "전자신문",
+     "pub": "2026-12-16T14:57+09:00",
+     "keyword": "과학창의재단",
+     "section": "유관기관동향",
+     "sub": "한국과학창의재단",
+     "alt_sections": {},
+     "summary": "한국과학창의재단이 행정안전부 주관 2026년 공공데이터 품질인증에서 최우수 등급을 받았다고 밝혔다. 2년 연속 우수 이상 등급이다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "과학창의재단, 공공데이터 품질 99.9점…‘최우수’ 등급 획득",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10971418?ref=naver"
+      }
+     ]
+    },
+    {
+     "title": "KAIST 나노종합기술원장에 조태제 성균관대 산학교수",
+     "desc": "KAIST 부설 나노종합기술원 제8대 원장에 조태제 성균관대 반도체융합공학과 산학교수가 선임됐다. 임기는 임명일로부터 3년간이다. KAIST는 이사회가 15일 서울 KAIST 도곡캠퍼스에서 정기이사회를 열고 조 산학교수를...",
+     "link": "https://www.dongascience.com/news/view/81426",
+     "naver_link": "https://n.news.naver.com/mnews/article/584/0000040607?sid=105",
+     "source": "동아사이언스",
+     "pub": "2026-12-16T11:11+09:00",
+     "keyword": "KAIST",
+     "section": "유관기관동향",
+     "sub": "4대 과학기술원",
+     "alt_sections": {},
+     "summary": "KAIST 이사회가 조태제 성균관대 산학교수를 나노종합기술원 제8대 원장으로 선임했다. 임기는 임명일로부터 3년이다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "KAIST 나노종합기술원장에 조태제 성균관대 산학교수 선임",
+       "source": "교수신문",
+       "link": "https://www.kyosu.net/news/articleView.html?idxno=213838"
+      },
+      {
+       "title": "조태제 성균관대 산학교수, 카이스트 부설 나노종합기술원 제8대 원장 ...",
+       "source": "한국강사신문",
+       "link": "https://www.lecturernews.com/news/articleView.html?idxno=215488"
+      },
+      {
+       "title": "‘삼성 반도체 베테랑’ 조태제, 나노종합기술원 원장 선임",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10971201?ref=naver"
+      },
+      {
+       "title": "조태제 성균관대 교수, KAIST 나노종합기술원 제8대 원장 선임",
+       "source": "한국대학신문",
+       "link": "https://news.unn.net/news/articleView.html?idxno=602635"
+      },
+      {
+       "title": "KAIST 나노종합기술원 신임 원장에 조태제 성균관대 산학교수 선임",
+       "source": "한국일보",
+       "link": "https://www.hankookilbo.com/news/article/A2026121608530000585?did=NA"
+      },
+      {
+       "title": "KAIST 부설 나노종합기술원 신임 원장에 '조태제 성균관대 산학교수 임...",
+       "source": "뉴데일리",
+       "link": "https://cc.newdaily.co.kr/site/data/html/2026/12/16/2026121650081.html"
+      },
+      {
+       "title": "조태제 성균관대 교수, KAIST 부설 나노종기원 신임 원장 선임",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261216000019"
+      }
+     ]
+    },
+    {
+     "title": "구글과 대등한 국산 기상예측 AI 모델 개발…연산 소모 10분의 1",
+     "desc": "과학기술정보통신부와 한국연구재단은 홍영준 서울대 수리과학부 교수 연구팀이 AI 기반 전 지구 확률예보 모델 ‘아스트라 웨더’(Astra Weather)를 개발했다고 밝혔다. 아스트라 웨더는 지구 전체를 위도와 경도 0.25도...",
+     "link": "https://www.sedaily.com/article/20127633?ref=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/011/0004693693?sid=105",
+     "source": "서울경제",
+     "pub": "2026-12-17T07:28+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "유관기관동향",
+     "sub": "기타 유관기관",
+     "alt_sections": {
+      "유관기관동향": "기타 유관기관"
+     },
+     "summary": "과학기술정보통신부와 한국연구재단은 홍영준 서울대 수리과학부 교수 연구팀이 AI 기반 전 지구 확률예보 모델 ‘아스트라 웨더’(Astra Weather)를 개발했다…",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "유관기관동향",
+     "related": [
+      {
+       "title": "서버 한 대면 날씨 예측 '뚝딱'… 연산자원은 10분의 1로 줄였다",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612161831150809"
+      },
+      {
+       "title": "서버 한 대로 구글 따라잡았다…서울대 연구진, 날씨 예측 AI 모델 개발",
+       "source": "매일경제",
+       "link": "https://www.mk.co.kr/article/12235776"
+      },
+      {
+       "title": "[AI정책노트] GPU 8장으로 구글 딥마인드에 비견…국산 날씨예측 AI 개발",
+       "source": "디지털데일리",
+       "link": "https://www.ddaily.co.kr/page/view/2026121609580101258"
+      },
+      {
+       "title": "홍영준 서울대 교수팀, 연산 효율 획기적으로 개선한 AI 기상 예측 모델...",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261216000196"
+      },
+      {
+       "title": "국산 AI 기상예측 모델, 구글 딥마인드 모델 앞섰다...고해상도 전 지구...",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612160939272251"
+      },
+      {
+       "title": "구글 '젠캐스트' 맞먹는 예측 성능…국산 AI 기상예측 모델 나왔다",
+       "source": "디지털투데이",
+       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722912"
+      },
+      {
+       "title": "서버 한 대로 구글 AI 기상예측 성능 구현…학습 연산자원 90% 절감[과학...",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026121610535478014"
+      },
+      {
+       "title": "'구글급' 성능에 비용은 10분의 1…AI모델로 한반도 폭우 예측",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261216065900017?input=1195m"
+      },
+      {
+       "title": "GPU 하나로 15일치 전세계 날씨 예측…서울대, 구글급 예보 AI 개발",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261216_0003910907"
+      },
+      {
+       "title": "구글보다 연산자원 90% 절감…국내 연구진, 고성능 AI 날씨 모델 개발",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/16/2026121610592214883"
+      }
+     ],
+     "moved_from": "정부정책동향"
+    }
+   ],
+   "note": null,
+   "candidates": 305
+  },
+  "여성과학기술인": {
+   "items": [],
+   "note": null,
+   "candidates": 23
+  },
+  "참고보도": {
+   "items": [
+    {
+     "title": "연구는 미국서, 상용화는 중국서…美 과학인재 유출 가속",
+     "desc": "과거에는 중국 정부의 파격적인 인재 유치 정책이 귀국을 이끄는 주요 동력이었다면 최근에는 중국의 제조업 경쟁력과 거대한 내수 시장, 기술 상용화 속도 등이 과학기술 인재들을 끌어들이는 요인으로 부상하고...",
+     "link": "https://www.sedaily.com/article/20127459?ref=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/011/0004693654?sid=104",
+     "source": "서울경제",
+     "pub": "2026-12-17T06:01+09:00",
+     "keyword": "과학기술인재",
+     "section": "참고보도",
+     "sub": "인재·채용",
+     "alt_sections": {},
+     "summary": "과학기술 인재가 미국에서 연구하고 중국에서 상용화하는 흐름이 가속화되고 있다는 내용을 다뤘다. 중국의 제조 경쟁력과 내수 시장이 인재를 끌어들이는 요인으로 제시됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "2차 공공기관이전계획, 23일 발표…국책은행 등 금융기관 이전에 관심",
+     "desc": "아울러 공공기관 통폐합 여부에도 관심이 몰린다. 정부는 지난 9월 공공기관 109곳을 감축하는 기능개혁 방안을 내놨다. 발전 5사는 '한국발전(가칭)'으로, 부산·인천·울산·여수광양항만공사는 '한국항만공사'(가칭)로...",
+     "link": "https://www.newspim.com/news/view/20261216001181",
+     "naver_link": "https://www.newspim.com/news/view/20261216001181",
+     "source": "뉴스핌",
+     "pub": "2026-12-16T19:46+09:00",
+     "keyword": "공공기관+통폐합",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "정부가 2차 공공기관 이전계획을 23일 발표할 예정이며, 공공기관 109곳 감축 기능개혁 방안과 맞물려 있다고 보도했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "국토부, 2차 공공기관 이전계획 23일 발표…350여 곳 대상",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261216_0003912168"
+      },
+      {
+       "title": "2차 공공기관 이전 계획 23일 발표… 금융권 잔류 막판 변수",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612161812013791"
+      }
+     ]
+    },
+    {
+     "title": "기업은행 노조, 쟁의행위 91% 찬성…21일 결의대회·총파업 추진",
+     "desc": "있지만 공공기관 수준의 임금 인상률을 적용받으면서 시중은행과의 임금 격차가 30%에 달한다고 주장하고 있다. 이에 노조는 업적성과급 증액과 이익배분제 도입 등을 요구했다. 그러나 사측은 국책은행으로서 정부 지침...",
+     "link": "https://www.dailian.co.kr/news/view/1728293/?sc=Naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/119/0003167290?sid=101",
+     "source": "데일리안",
+     "pub": "2026-12-16T18:45+09:00",
+     "keyword": "공공기관+지침",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "기업은행 노조가 쟁의행위 찬성 91%를 얻어 총파업을 추진하며 시중은행과의 임금 격차 30%를 주장했다. 공공기관 총인건비 지침과 충돌하고 있다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "IBK기업은행 노조 파업권 확보, 21일 조합원 결의대회 열기로",
+       "source": "비즈니스포스트",
+       "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454652"
+      },
+      {
+       "title": "\"시중은행보다 임금 30% 적다\"…기업은행, 3년 연속 총파업 기로",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/finance/bank/6389282"
+      },
+      {
+       "title": "한은 세종 이전설에 신현송 총재까지 반발…금감원·기업은행 노조도 대...",
+       "source": "한국일보",
+       "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7199227"
+      }
+     ]
+    },
+    {
+     "title": "신현송, 세종 이전설에 반발 “한은은 행정기관 아니다”",
+     "desc": "신 총재는 이날 “정부가 다음 주 한은을 포함한 공공기관의 지방 이전 계획을 발표한다”는 이전설이... 행정기관이 아니다”라고 밝혔다. 한은이 정부의 지침에 따라 움직이는 기관이 아니라는 점을 명확히 한 것이다....",
+     "link": "https://www.sedaily.com/article/20127580?ref=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/011/0004693564?sid=101",
+     "source": "서울경제",
+     "pub": "2026-12-16T17:54+09:00",
+     "keyword": "공공기관+지침",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "신현송 한국은행 총재가 공공기관 지방 이전 계획에 반발하며 한은은 행정기관이 아니라고 밝혔다. 정부 지침 준수 여부가 쟁점으로 떠올랐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "한은 세종 이전설에 신현송 총재까지 반발…금감원·기업은행 노조도 대...",
+       "source": "한국일보",
+       "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7199227"
+      }
+     ]
+    },
+    {
+     "title": "법조인 양성 17년, 다양성 넓혔지만…공급·교육 개혁 과제 [로스쿨의 미...",
+     "desc": "로스쿨 제도의 대표적인 성과로는 법조인 구성의 다양성 확대가 꼽힌다. 사법시험 체제에서는 법학 전공자와 시험 준비에 집중한 수험생이 주로 법조계에 진입했지만 로스쿨 도입 이후 공학·자연과학·의약학·경영 등...",
+     "link": "https://www.dailian.co.kr/news/view/1728190/?sc=Naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/119/0003167234?sid=102",
+     "source": "데일리안",
+     "pub": "2026-12-16T16:48+09:00",
+     "keyword": "다양성+과학",
+     "section": "참고보도",
+     "sub": "다양성·포용",
+     "alt_sections": {
+      "기고칼럼": "사설·시평"
+     },
+     "summary": "로스쿨 17년의 성과로 법조인 구성 다양성 확대가 꼽혔으나 공급·교육 개혁이 과제로 남았다는 분석이다. 이공계 출신 진입 확대도 언급됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "빚더미 LH, 내년엔 숨통 트이나…경평 부담 덜었지만 조직분리 숙제",
+     "desc": "16일 재정경제부의 ‘2026년도 공공기관 경영평가편람’ 수정본에 따르면 LH의 부채비율 평가에서 정부의 주택공급 촉진정책 이행에 따른 부채액을 차감하는 규정이 신설됐다. 국토교통부의 확인을...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=03578486645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "naver_link": "https://n.news.naver.com/mnews/article/018/0006426390?sid=101",
+     "source": "이데일리",
+     "pub": "2026-12-16T15:00+09:00",
+     "keyword": "공공기관 경영평가",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "재정경제부의 2026년도 공공기관 경영평가편람 수정본에서 LH 부채비율 평가 시 주택공급 촉진정책 부채를 차감하는 규정이 신설됐다고 전했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "자녀 둘이면 보육수당 월 40만원 비과세…‘13월의 월급’ 늘어난다",
+     "desc": "아울러 내국인 우수인력 국내복귀 소득세 감면 제도도 2028년까지로 늘어, 자연·이공계 박사학위 소지 내국인이 해외에서 5년 이상 근무 후 국내로 복귀했을 때 10년간 소득세 50%를 감면받을 수 있다. 야간근로수당...",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1292257.html",
+     "naver_link": "https://n.news.naver.com/mnews/article/028/0002837126?sid=101",
+     "source": "한겨레",
+     "pub": "2026-12-16T13:48+09:00",
+     "keyword": "이공계",
+     "section": "참고보도",
+     "sub": "인재·채용",
+     "alt_sections": {},
+     "summary": "내국인 우수인력 국내복귀 소득세 감면 제도가 2028년까지로 연장돼, 해외 근무 자연·이공계 박사의 국내 복귀 유인이 확대된다는 내용이다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "[똘똘한 연말정산①] 대학생 자녀 알바해도 등록금 공제…국민성장펀드...",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261216_0003912082"
+      }
+     ]
+    },
+    {
+     "title": "공공 건설공사 안전관리 '미흡 이하' 40.7%→23.0%…17.7%P 하락",
+     "desc": "안전관리 수준평가 결과는 공공기관 경영평가에 반영된다. 시공자의 경우 시공능력평가액 산정 과정에서 신인도평가 항목으로 활용된다. 김명준 국토부 기술안전정책관은 \"건설현장의 안전은 모든 참여자가 각자의...",
+     "link": "https://www.news1.kr/realestate/general/6388253",
+     "naver_link": "https://n.news.naver.com/mnews/article/421/0009347954?sid=101",
+     "source": "뉴스1",
+     "pub": "2026-12-16T11:00+09:00",
+     "keyword": "공공기관 경영평가",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "공공 건설현장 안전관리 평가에서 미흡 이하 비율이 40.7%에서 23.0%로 낮아졌다고 국토부가 발표했다. 평가 결과는 공공기관 경영평가와 시공능력평가에 반영된다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "공공 건설현장 안전 '미흡' 이하 40.7%→23%로 줄어",
+       "source": "노컷뉴스",
+       "link": "https://www.nocutnews.co.kr/news/6622981?utm_source=naver&utm_medium=article&utm_campaign=20261216175727"
+      },
+      {
+       "title": "공공 건설현장 안전관리 평가해보니···LH·서울시 등 ‘매우 미흡’",
+       "source": "경향신문",
+       "link": "https://www.khan.co.kr/article/202612161741001"
+      },
+      {
+       "title": "공공공사 안전관리 나아졌지만…LH·서울시는 ‘매우 미흡’",
+       "source": "메트로신문",
+       "link": "https://www.metroseoul.co.kr/article/20261216500845"
+      },
+      {
+       "title": "공공 건설현장 안전평가 개선…LH·서울시·HJ중공업 '최하위'",
+       "source": "아이뉴스24",
+       "link": "http://www.inews24.com/view/2038114"
+      },
+      {
+       "title": "건설사 안전관리 ‘미흡’ 비중 절반 이하로…호반산업 시공사 유일 최...",
+       "source": "매일경제",
+       "link": "https://www.mk.co.kr/article/12235464"
+      },
+      {
+       "title": "공공 건설현장 안전관리 수준 개선…미흡 이하 23.0%",
+       "source": "BBS",
+       "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125158"
+      },
+      {
+       "title": "공공 건설공사 안전관리 ‘미흡’ 이하 40.7%→23%…서울시 2년 연속 최...",
+       "source": "세계일보",
+       "link": "https://www.segye.com/newsView/20261216506783?OutUrl=naver"
+      },
+      {
+       "title": "공공 건설현장 안전관리 개선…서울시청은 2년 연속 '매우 미흡'",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=02758486645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "공공 건설현장 안전관리 개선 속 서울시·LH ‘최하위’…호반산업 ‘매...",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2661418"
+      },
+      {
+       "title": "국토부, 357곳 안전관리 수준평가 공개… ‘미흡’ 이하 17.7%p 줄어",
+       "source": "조선비즈",
+       "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/16/CZV5RTCOWJHX7ESYL2PWV3HXZ4/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+      },
+      {
+       "title": "공공 건설현장 안전관리 최우수기업에 호반산업",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10970842?ref=naver"
+      },
+      {
+       "title": "공공 건설공사 안전관리 개선에도…서울시 2년 연속 '매우 미흡'",
+       "source": "더팩트",
+       "link": "https://news.tf.co.kr/read/economy/2401566.htm"
+      },
+      {
+       "title": "공공 건설현장 안전 '낙제' 23%로 뚝…LH는 '매우 미흡'",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612160745031615"
+      },
+      {
+       "title": "공공 건설현장 안전관리 수준 개선…LH·서울시는 '매우 미흡'",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261216039500003?input=1195m"
+      },
+      {
+       "title": "공공공사 안전관리, LH·서울시청 등 11개 기관 '매우 미흡'",
+       "source": "한국일보",
+       "link": "https://www.hankookilbo.com/news/article/A2026121609430005762?did=NA"
+      },
+      {
+       "title": "LH·서울시·HJ중공업, 공공건설 안전관리 '매우 미흡'… 최하위",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/estate/2026/12/16/2026121608263574299"
+      },
+      {
+       "title": "공공건설현장 안전관리, 한국전력·호반산업 '매우 우수'…서울시 '매우...",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261216000362"
+      },
+      {
+       "title": "인천공항·한전·호반산업, 공공건설 안전관리 '매우 우수'",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261216_0003910835"
+      }
+     ]
+    },
+    {
+     "title": "이병철 前 삼성전자 부사장 \"中 반도체 추격에 국가적 대응 필요\"",
+     "desc": "이 전 부사장은 그러면서 반도체 분야에서 중국이 당초 예상보다 빠르게 추격해온 배경으로 정부 주도의 경제체제와 체계적인 이공계 인재 육성 전략을 꼽았습니다. 또 단기 성과에 연연하지 않는 이른바 '인내자본'과...",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125140",
+     "naver_link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125140",
+     "source": "BBS",
+     "pub": "2026-12-16T10:52+09:00",
+     "keyword": "이공계",
+     "section": "참고보도",
+     "sub": "인재·채용",
+     "alt_sections": {},
+     "summary": "이병철 전 삼성전자 부사장이 중국의 반도체 추격에 국가적 대응이 필요하다고 밝혔다. 중국의 체계적인 이공계 인재 육성 전략을 추격 배경으로 꼽았다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 115
+  },
+  "기고칼럼": {
+   "items": [
+    {
+     "title": "[기고] AI시대 경쟁력, 설명력과 언어IQ",
+     "desc": "한자 알아야 국어의 뜻 이해 명확한 설명과 표현력 통해 인공지능 활용 능력 키워야 인공지능(AI)이 사회... 이 차이를 놓치면 정책을 잘못 읽고, AI에도 잘못된 일을 맡기게 된다. 여기에 한자 교육의 실용적 가치가 있다....",
+     "link": "https://www.mk.co.kr/article/12235842",
+     "naver_link": "https://n.news.naver.com/mnews/article/009/0005778840?sid=110",
+     "source": "매일경제",
+     "pub": "2026-12-16T17:31+09:00",
+     "keyword": "기고+인공지능+정책",
+     "section": "기고칼럼",
+     "sub": "과학기술 칼럼·기고",
+     "alt_sections": {},
+     "summary": "AI 시대의 경쟁력으로 명확한 설명력과 언어 능력을 꼽고, 이를 키워야 AI를 제대로 활용할 수 있다고 주장했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "[김경진 칼럼] 말은 달리는데 고삐는 누가 쥐는가?",
+     "desc": "제20대 국회의원으로(광주 북갑) 과학기술·정보통신 분야에서 의정활동을 펼쳤다. 법률과 정책 경험을 바탕으로 AI 기술의 사회적 영향과 제도적 대응을 연구하고 집필하고 있다. 대학과 기관 등을 대상으로 생성형 AI...",
+     "link": "https://www.ajunews.com/view/20261211102525311",
+     "naver_link": "https://www.ajunews.com/view/20261211102525311",
+     "source": "아주경제",
+     "pub": "2026-12-16T15:46+09:00",
+     "keyword": "칼럼+과학기술",
+     "section": "기고칼럼",
+     "sub": "과학기술 칼럼·기고",
+     "alt_sections": {},
+     "summary": "전 국회의원이 AI 기술의 사회적 영향과 제도적 대응 필요성을 다뤘다. 과학기술·정보통신 정책 경험을 바탕으로 한 칼럼이다.",
+     "importance": "★☆☆",
+     "author": "김경진 전 국회의원",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "[이덕환의 과학세상] '겨울장마' 처음 아냐…호들갑보다 차분히 적응해...",
+     "desc": "2012년 대한화학회 회장을 역임하고 과학기술, 교육, 에너지, 환경, 보건위생 등 사회 문제에 관한 칼럼과 논문 3200여 편을 발표했다. 《같기도 하고, 아니 같기도 하고》 《거의 모든 것의 역사》《우리 몸을 만드는...",
+     "link": "https://www.dongascience.com/news/view/81421",
+     "naver_link": "https://n.news.naver.com/mnews/article/584/0000040608?sid=105",
+     "source": "동아사이언스",
+     "pub": "2026-12-16T12:01+09:00",
+     "keyword": "칼럼+과학기술",
+     "section": "기고칼럼",
+     "sub": "과학기술 칼럼·기고",
+     "alt_sections": {},
+     "summary": "겨울장마가 처음이 아니라는 점을 짚으며 호들갑보다 차분한 적응을 제언했다. 과학 칼럼으로 기후 현상을 다룬다.",
+     "importance": "★☆☆",
+     "author": "이덕환 전 대한화학회 회장",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 9
+  }
+ }
+}
