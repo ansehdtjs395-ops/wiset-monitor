@@ -1,0 +1,1277 @@
+{
+ "generated": "2026-12-22T07:30:56.010837+09:00",
+ "start": "2026-12-21T07:30:38+09:00",
+ "end": "2026-12-22T07:30:56.010837+09:00",
+ "window_label": "12/21(월) 07:30 ~ 12/22(화) 07:30",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input": 142070,
+  "output": 25503,
+  "cache_read": 43827,
+  "cache_write": 6261,
+  "calls": 8,
+  "max_prompt": 74324,
+  "cost": 0.028179395,
+  "cost_usd": 0.02818
+ },
+ "sections": {
+  "WISET 직접 언급": {
+   "items": [
+    {
+     "title": "[AI 시대, 여성에게 기회인가 위기인가?] ⑤AI를 만드는 사람들, 여성은...",
+     "desc": "한국여성과학기술인육성재단(WISET)이 발표한 2025년 자료를 인용한 서울시여성가족재단의 분석에 따르면, 2024년 기준 전 세계 AI 인력 가운데 여성 비율은 30.5%였다. 반면 한국은 15.3%에 그쳤다. 세계 평균의 절반...",
+     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108985",
+     "naver_link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108985",
+     "source": "womentimes.co.kr",
+     "pub": "2026-12-21T10:00+09:00",
+     "keyword": "WISET",
+     "section": "WISET 직접 언급",
+     "sub": "WISET 관련",
+     "alt_sections": {},
+     "summary": "서울시여성가족재단이 WISET 발표 2025년 자료를 인용해 분석했다. 2024년 기준 전 세계 AI 인력 중 여성 비율은 30.5%였다.",
+     "importance": "★★★",
+     "author": "",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 2
+  },
+  "정부정책동향": {
+   "items": [
+    {
+     "title": "정년연장 해법 떠오른 公기관 정원 확대…별도인력·예산 빗장 풀리나",
+     "desc": "21일 정치권과 정부부처에 따르면 이형일 부총리 겸 재정경제부 장관과 김영훈 고용노동부 장관은 전날 서울... 상생고용 추진단' 출범을 공공기관 정원과 총액인건비 조정을 위한 논의의 출발점으로 보고 있다. 추진단은...",
+     "link": "https://view.asiae.co.kr/article/2026122109570974682",
+     "naver_link": "https://n.news.naver.com/mnews/article/277/0005859079?sid=101",
+     "source": "아시아경제",
+     "pub": "2026-12-21T11:50+09:00",
+     "keyword": "고용노동부+공공기관",
+     "section": "정부정책동향",
+     "sub": "고용노동부",
+     "alt_sections": {},
+     "summary": "이형일 부총리 겸 재정경제부 장관과 김영훈 고용노동부 장관이 공공기관 정원과 총액인건비 조정을 논의하는 상생고용 추진단 출범이 거론됐다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "부산 여성새로일하기센터, ‘여성경력온센터’로 간판 바꿨다",
+     "desc": "부산시는 성평등가족부 계획에 따라 지역 내 여성새로일하기센터 11곳의 명칭을 여성경력온센터로 변경했다고 21일 밝혔다. 새 이름에는 경력을 지속적으로 켜 나간다는 ‘온(ON)’, 전 생애와 경력을 아우른다는...",
+     "link": "https://www.sedaily.com/article/20129031?ref=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/011/0004694878?sid=102",
+     "source": "서울경제",
+     "pub": "2026-12-21T08:23+09:00",
+     "keyword": "성평등가족부",
+     "section": "정부정책동향",
+     "sub": "성평등가족부·여성가족부",
+     "alt_sections": {},
+     "summary": "성평등가족부 계획에 따라 부산시가 여성새로일하기센터 11곳의 명칭을 여성경력온센터로 바꾸고 기능을 확대했다고 밝혔다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "부산여성새로일하기센터→여성경력온센터…취창업 지원",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261221_0003916801"
+      },
+      {
+       "title": "[부산소식] 적십자사, 혹한기 재난취약계층에 지원물품 전달",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261221019100051?input=1195m"
+      }
+     ]
+    },
+    {
+     "title": "정부, 감염병 R&D 5개년 전략 확정⋯AI로 백신ㆍ치료제 국산화",
+     "desc": "과학기술정보통신부와 보건복지부, 농림축산식품부, 산업통상부 등 8개 부처·청이 공동으로 수립했다. 정부는 최근 신·변종 감염병 발생과 복합적인 보건안보 위협에 대응하기 위해 국가 차원의 연구개발 역량을...",
+     "link": "https://www.etoday.co.kr/news/view/2663580",
+     "naver_link": "https://www.etoday.co.kr/news/view/2663580",
+     "source": "이투데이",
+     "pub": "2026-12-22T06:00+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {
+      "유관기관동향": "과총·단체"
+     },
+     "summary": "과기정통부 등 8개 부처·청이 공동 수립한 감염병 R&D 5개년 전략을 확정했다. AI 활용 백신·치료제 국산화와 신속대응 체계 구축이 골자다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "AI백신·치료제 개발…감염병 대응체계 강화",
+       "source": "데일리메디",
+       "link": "https://www.dailymedi.com/news/news_view.php?wr_id=943931"
+      },
+      {
+       "title": "다음 팬데믹엔 국산 백신·치료제 100·200일 내 확보 목표",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1730105/?sc=Naver"
+      },
+      {
+       "title": "정부, 감염병 백신·치료제 개발에 AI 도입…100일 신속대응 체계 구축",
+       "source": "조선비즈",
+       "link": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/22/WICAK6AS4RC7FNSZHOJHDYRFNE/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+      },
+      {
+       "title": "팬데믹 시 최대 200일 내 국산 백신 확보…AI로 개발 앞당긴다",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261221_0003917974"
+      },
+      {
+       "title": "감염병 위기시 200일 내 국산 백신·치료제 확보 추진",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261221151100530?input=1195m"
+      },
+      {
+       "title": "백신·치료제 신속개발 추진하고 기술주권 확보…AI로 감염병 대응 혁신",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261221001100"
+      },
+      {
+       "title": "AI로 감염병 백신·치료제 신속 개발…정부, 5년간 기술주권 확보",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/bio/general/6394230"
+      },
+      {
+       "title": "팬데믹 발생 100일 내 백신 개발·생산 준비 … 政, AI로 감염병 대응 속...",
+       "source": "뉴데일리경제",
+       "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150405.html"
+      }
+     ]
+    },
+    {
+     "title": "내년 5080억 투자… 피지컬AI 세계 톱 도전",
+     "desc": "과학기술정보통신부는 21일 서울 더그랜드롯데에서 열린 '피지컬 AI 얼라이언스 총회 및 성과보고회'에서 △2027년 피지컬 AI 트레이닝센터 구축(400억원) △피지컬 AI 데이터 라이브러리 구축(230억원) △핵심기술 개발...",
+     "link": "https://www.mt.co.kr/tech/2026/12/22/2026122119434690572",
+     "naver_link": "https://n.news.naver.com/mnews/article/008/0005458491?sid=105",
+     "source": "머니투데이",
+     "pub": "2026-12-22T04:10+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부는 피지컬 AI 얼라이언스 총회에서 2027년 트레이닝센터 구축(400억원) 등 내년 피지컬 AI 투자 계획을 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "목표는 피지컬AI 세계 1강… 첫 승부처인 '데이터' 투자 집중",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612211826125643"
+      },
+      {
+       "title": "피지컬 AI 얼라이언스에 490개 기관·기업 참여…'민관 협력 생태계' 확...",
+       "source": "정책브리핑",
+       "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148978434&call_from=naver_news"
+      },
+      {
+       "title": "\"2030년 피지컬 AI 1강 목표\"…정부, 데이터 구축 위한 가이드라인 만든...",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/22/2026122115370438900"
+      },
+      {
+       "title": "\"2030년까지 피지컬AI 1강\"…과기정통부, 내년 5080억 투입",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/it-science/internet-platform/6393645"
+      }
+     ]
+    },
+    {
+     "title": "내년도 공공부문 AI 투자 확대…정보통신 사업 7.3조 원 육박",
+     "desc": "과학기술정보통신부는 오늘(21일) 공공기관 등 2천2백여 곳을 대상으로 조사한 결과, 내년 관련 사업 규모가 7조 2천931억 원으로 집계됐다고 밝혔습니다. 사업 유형별로는 소프트웨어 구축이 5조 2천77억 원으로 가장...",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744282&ref=A",
+     "naver_link": "https://n.news.naver.com/mnews/article/056/0012317381?sid=105",
+     "source": "KBS",
+     "pub": "2026-12-21T17:22+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부가 공공기관 2200여 곳 조사 결과, 내년 공공 SW·ICT 장비 사업 규모가 7조 2931억원으로 집계됐다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "내년 공공 SW·장비 사업 7.3조원…증가분 절반은 '서버 구매'",
+       "source": "블로터",
+       "link": "https://www.bloter.net/news/articleView.html?idxno=682030"
+      },
+      {
+       "title": "새해 국가·공공·지역 정보보호 구매 예산 첫 1조 돌파...상용SW 1042억",
+       "source": "지디넷코리아",
+       "link": "https://zdnet.co.kr/view/?no=20261221170725"
+      },
+      {
+       "title": "공공 AX 확대로 내년 SW·ICT 장비사업 규모 7.3조원 전망",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026122116531379989"
+      },
+      {
+       "title": "새해 공공 AI 사업 2배 넘게 늘어난다…SW·장비 투자 동반 확대",
+       "source": "지디넷코리아",
+       "link": "https://zdnet.co.kr/view/?no=20261221161658"
+      },
+      {
+       "title": "내년 공공SW 5.6조…AI 예산 첫 '1조 돌파'…\"연초 준비가 승부\"",
+       "source": "디지털데일리",
+       "link": "https://www.ddaily.co.kr/page/view/2026122114461263032"
+      },
+      {
+       "title": "공공 SW·ICT 장비 수요 늘어난다…내년 사업 규모 7조원대",
+       "source": "아주경제",
+       "link": "https://www.ajunews.com/view/20261221121449950"
+      },
+      {
+       "title": "새해 공공 SW·ICT장비 수요 7조 3000억원…AI 구축 사업 1조 돌파",
+       "source": "지디넷코리아",
+       "link": "https://zdnet.co.kr/view/?no=20261221091933"
+      },
+      {
+       "title": "내년 공공 SW·ICT 사업 7.3조원…AI 관련 사업 첫 1조원",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=02499366645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "내년 공공 SW·ICT 장비 사업 7.3조원…서버 수요 189.8% 급증",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2663346"
+      },
+      {
+       "title": "내년 공공 SW·ICT 장비 수요 7.3조원 전망…AI 관련 사업 1조원 넘어",
+       "source": "EBN",
+       "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734913"
+      },
+      {
+       "title": "내년 공공 SW·ICT 장비 사업 규모 7.3조…서버 수요 3배 가까이 늘어",
+       "source": "뉴스웍스",
+       "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907480"
+      },
+      {
+       "title": "내년 공공 SW·ICT 사업 수요 약 7.3조 원…서버 구매 3배로",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/it-science/cc-newmedia/6393384"
+      },
+      {
+       "title": "공공부문 AI 투자 확대…내년 SW·ICT 장비사업 7.3조원 전망",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261221065500017?input=1195m"
+      },
+      {
+       "title": "내년 공공부문 SW·ICT 장비 수요 7조2931억원…전년比 22.1%↑",
+       "source": "디지털투데이",
+       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724095"
+      },
+      {
+       "title": "내년 공공 SW·ICT 시장 7.3조원 규모…AI 사업만 1조원 돌파",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261221_0003916948"
+      }
+     ]
+    },
+    {
+     "title": "내년 집단기초연구에 4693억 투입…505개 과제 지원",
+     "desc": "과학기술정보통신부는 개인기초연구 1차 신규과제 공모에 이어 21일부터 집단기초연구 사업의 신규 과제 공모를 시작한다고 전했다. 내년 과기정통부 기초연구사업 예산은 2조 9126억 원으로 확정됐다. 이 중...",
+     "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148978419&call_from=naver_news",
+     "naver_link": "https://www.korea.kr/news/policyNewsView.do?newsId=148978419&call_from=naver_news",
+     "source": "정책브리핑",
+     "pub": "2026-12-21T17:07+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {
+      "유관기관동향": "기타 유관기관"
+     },
+     "summary": "과기정통부는 2027년 기초연구사업 시행계획을 확정하고 집단기초연구 신규 과제 공모를 시작했다. 집단연구에 총 4693억원을 투입하며 미래연구센터를 신설한다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "집단 기초연구에 4693억원 투입···과기정통부, 142개 과제 신규 선정",
+       "source": "대덕넷",
+       "link": "http://www.hellodd.com/news/articleView.html?idxno=114312"
+      },
+      {
+       "title": "과기정통부, 집단 기초연구에 4천693억 투입…선도연구센터는 '미래연구...",
+       "source": "교수신문",
+       "link": "https://www.kyosu.net/news/articleView.html?idxno=214072"
+      },
+      {
+       "title": "[사이언스게시판] 2027년도 집단기초연구에 4693억원…미래연구센터 신...",
+       "source": "동아사이언스",
+       "link": "https://www.dongascience.com/news/view/81513"
+      },
+      {
+       "title": "내년 집단 기초연구에 4천 693억 지원…142개 과제 신규 선정",
+       "source": "KBS",
+       "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744260&ref=A"
+      },
+      {
+       "title": "과기정통부 집단연구에 4693억 투입, 집단기초연구 신규 과제 공모 시작",
+       "source": "비즈니스포스트",
+       "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454973"
+      },
+      {
+       "title": "과기정통부, 선도연구센터→미래연구센터 개편…중장기 연구 지원 확대",
+       "source": "아주경제",
+       "link": "https://www.ajunews.com/view/20261221142500284"
+      },
+      {
+       "title": "내년 집단 기초연구에 4천600억 투입…'미래연구트랙' 신설",
+       "source": "SBS",
+       "link": "https://biz.sbs.co.kr/article_hub/20000354092?division=NAVER"
+      },
+      {
+       "title": "과기정통부, 내년 집단기초연구에 4700억 투입...\"미래 트랙 신설\"",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2663437"
+      },
+      {
+       "title": "과기정통부, 기초연구에 3조원 투입…미래연구센터 신설",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1729763/?sc=Naver"
+      },
+      {
+       "title": "과기정통부, 선도연구센터 개편…국가 임무 수행 강화",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261221000241"
+      },
+      {
+       "title": "내년 집단기초연구에 4693억원… 융합연구 과제 선정 방식 개편",
+       "source": "조선비즈",
+       "link": "https://biz.chosun.com/science-chosun/science/2026/12/21/EYNCTDWUKZGIBLE7KOD3G63JXQ/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+      },
+      {
+       "title": "내년 집단기초연구에 4693억 지원…신규 과제 142개 선정",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261221_0003917006"
+      },
+      {
+       "title": "정부, 집단기초연구에 4693억원 투입…내년 142개 과제 신규 선정",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026122111541343716"
+      },
+      {
+       "title": "과기정통부, 내년 집단기초연구에 4693억원 투입…미래연구센터 신설",
+       "source": "디지털투데이",
+       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724054"
+      },
+      {
+       "title": "정부, 내년 집단 기초연구에 4693억 투입…미래연구센터 신설",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/it-science/general-science/6393592"
+      }
+     ]
+    },
+    {
+     "title": "과기정통부, 우수과학자 17명 포상…심흥선·김동욱 등 8명 대통령상",
+     "desc": "과학기술정보통신부는 21일 한국과학기술회관에서 한국과학기술한림원, 한국연구재단, 대한수학회와 함께 '2026년 우수과학자 포상 통합시상식'을 개최하고 4개 분야 총 17명의 과학기술인을 포상했다. 과기정통부는...",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724101",
+     "naver_link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724101",
+     "source": "디지털투데이",
+     "pub": "2026-12-21T16:30+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {
+      "유관기관동향": "정부출연연구기관"
+     },
+     "summary": "과기정통부는 한국과학기술한림원 등과 함께 2026년 우수과학자 포상 통합시상식을 열고 4개 분야 17명을 시상했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "과기부, 우수 과학기술인 17명 시상",
+       "source": "세계일보",
+       "link": "https://www.segye.com/newsView/20261221514961?OutUrl=naver"
+      },
+      {
+       "title": "2026 우수과학자포상 통합시상식",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/PYH20261221206200013?input=1196m"
+      },
+      {
+       "title": "배경훈 부총리, 2026 우수과학자포상 통합시상식",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISI20261221_0021576146"
+      },
+      {
+       "title": "배경훈 부총리, 2026 우수과학자포상 통합시상식 축사",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/PYH20261221205500013?input=1196m"
+      },
+      {
+       "title": "대한민국 '우수과학자 포상' 통합시상식",
+       "source": "대전일보",
+       "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2322270"
+      },
+      {
+       "title": "심흥선·김동욱·심재윤·강기석 교수, 2026년 대한민국 과학상·공학상...",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261221000153"
+      },
+      {
+       "title": "심흥선·김동욱·심재윤·강기석 교수, 대한민국 과학·공학상 수상",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=03220966645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "‘대한민국 과학상·공학상’에 심흥선·김동욱·심재윤·강기석 교수",
+       "source": "조선비즈",
+       "link": "https://biz.chosun.com/science-chosun/science/2026/12/21/BAGC5522SFDB3ME6DQWMWQ6JXE/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+      },
+      {
+       "title": "대한민국 과학상에 심흥선·김동욱, 공학상에 심재윤·강기석",
+       "source": "조선일보",
+       "link": "https://www.chosun.com/economy/science/2026/12/21/GMUZKCU54ZFALOVXKATXLGHW6I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
+      },
+      {
+       "title": "과기정통부, 세계 과학기술 발전 이끈 한국 과학자 17명 포상",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1729848/?sc=Naver"
+      },
+      {
+       "title": "대한민국 과학상·공학상에 '애니온' 입증 기여한 심흥선 교수 등 4인",
+       "source": "동아사이언스",
+       "link": "https://www.dongascience.com/news/view/81509"
+      },
+      {
+       "title": "줄기세포 원천기술·이차전지 원천 소재 개발...과기정통부, 우수과학자...",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2663440"
+      },
+      {
+       "title": "올해 대한민국 과학상·공학상에 심흥선 KAIST 교수 등 4명",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/22/2026122115101312724"
+      },
+      {
+       "title": "양자·바이오·이차전지 혁신 이끌었다…우수과학자 17명 포상",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261221_0003917063"
+      },
+      {
+       "title": "심흥선·김동욱·심재윤·강기석 교수, 대한민국 과학상·공학상 수상",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026122112100578116"
+      },
+      {
+       "title": "'애니온' 증명한 심흥선 교수 등 17명, 2026 대한민국 우수과학자 포상",
+       "source": "뉴스웍스",
+       "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907484"
+      }
+     ]
+    },
+    {
+     "title": "출시 일주일 맞은 '모두의 AI'…\"사업자 수익 운영비로 환류해야\"",
+     "desc": "한편 과학기술정보통신부에 따르면 15일 출시된 모두의 AI는 출시 후 3일간 일평균 전체 이용자 203만 3000명, 활성 이용자 63만 1000명을 기록했다. 누적 앱 다운로드 수는 120만 1000건이다.",
+     "link": "https://www.news1.kr/it-science/cc-newmedia/6393965",
+     "naver_link": "https://n.news.naver.com/mnews/article/421/0009357247?sid=105",
+     "source": "뉴스1",
+     "pub": "2026-12-21T15:41+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부에 따르면 '모두의 AI'는 출시 후 3일간 일평균 전체 이용자 203만 3000명, 활성 이용자 63만 1000명을 기록했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "'모두의 AI' 출시 일주일…이용자 확보 경쟁 가열",
+       "source": "뉴스토마토",
+       "link": "http://www.newstomato.com/ReadNews.aspx?no=1324955&inflow=N"
+      },
+      {
+       "title": "등본 발급부터 KTX 예매까지…'모두의 AI' 일상 속으로",
+       "source": "이로운넷",
+       "link": "https://www.eroun.net/news/articleView.html?idxno=99855"
+      },
+      {
+       "title": "AI 에이전트 이용자 확보전…네이버, ‘버드’ 친구 초대하면 포인트 지...",
+       "source": "경향신문",
+       "link": "https://www.khan.co.kr/article/202612211301001"
+      },
+      {
+       "title": "AI 에이전트 시장, 피클 독주에 뮤즈 가세…국내 서비스도 추격",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261221080700017?input=1195m"
+      }
+     ]
+    },
+    {
+     "title": "“기업 해킹 막아라” 사이버침해 기술유출 대응 정부TF 출범",
+     "desc": "산업통상부와 과학기술정보통신부는 오늘(21일) 박동일 산업부 차관을 단장으로 하는 ‘사이버 침해 기술 유출 대응 태스크포스(TF)’를 출범했습니다. 이는 최근 인공지능(AI)을 활용한 해킹 등 사이버 위협이 고도화되고...",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744084&ref=A",
+     "naver_link": "https://n.news.naver.com/mnews/article/056/0012317170?sid=101",
+     "source": "KBS",
+     "pub": "2026-12-21T11:13+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "산업통상부와 과기정통부가 AI 활용 해킹에 따른 핵심기술 유출을 막기 위해 사이버침해 기술유출 대응 TF를 출범했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "기술유출, AI 해킹으로 진화…처벌은 제자리",
+       "source": "뉴스토마토",
+       "link": "http://www.newstomato.com/ReadNews.aspx?no=1324967&inflow=N"
+      },
+      {
+       "title": "반도체·배터리 등 79개 핵심기술 해킹 막는다…현장점검·기술지원 TF ...",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/economy/economy_general/1292988.html"
+      },
+      {
+       "title": "‘사이버침해 기술유출 대응 정부TF’ 출범…“기업 핵심기술 유출 선제...",
+       "source": "부산일보",
+       "link": "https://www.busan.com/view/busan/view.php?code=2026122113015674233"
+      },
+      {
+       "title": "산업부·과기정통부, 사이버 기술 유출 막을 전담 TF 출범",
+       "source": "매일신문",
+       "link": "https://www.imaeil.com/page/view/2026122114202679362"
+      },
+      {
+       "title": "정부, 범부처 협력으로 사이버 위협에 적극적으로 맞선다",
+       "source": "국제신문",
+       "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261221.99099006658"
+      },
+      {
+       "title": "정부, 사이버침해 기술유출 대응 TF' 출범…주요기업 AI·클라우드부터...",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261221000181"
+      },
+      {
+       "title": "AI 해킹에 국가핵심기술 유출 우려…정부, 반도체·車 기업 보안 집중점...",
+       "source": "아주경제",
+       "link": "https://www.ajunews.com/view/20261221101143487"
+      },
+      {
+       "title": "협력사와 공유한 기술자료, 해커 손에 넘어갈라…정부, 보안 점검 나선...",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20129146?ref=naver"
+      },
+      {
+       "title": "산업부·과기부, 사이버 기술유출 차단…반도체·자동차 보안 집중점검",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612210917574179"
+      },
+      {
+       "title": "국가핵심기술 AI 해킹 막는다⋯정부, 기술유출 전담 TF 가동",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2663355"
+      },
+      {
+       "title": "해킹 기술유출 막는다…정부, 반도체 등 핵심기술 기업 보안점검",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/economy/trend/6393053"
+      },
+      {
+       "title": "산업부, 기술유출 대응 TF 출범…\"핵심기술 보호 강화\"",
+       "source": "한국경제TV",
+       "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612210036&t=NN"
+      },
+      {
+       "title": "사이버침해 기술유출 대응 정부TF 출범…보안 취약점 발굴·개선",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261221034800003?input=1195m"
+      },
+      {
+       "title": "협력사 해킹이 핵심기술 유출로…산업부, 기술유출 TF 출범",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261221_0003916810"
+      }
+     ]
+    }
+   ],
+   "note": null,
+   "candidates": 535
+  },
+  "유관기관동향": {
+   "items": [
+    {
+     "title": "[인사] 한국과학기술기획평가원(KISTEP)",
+     "desc": "보직 인사 ▲ 부원장 류영수 ▲ 경영기획본부장 이희권 (서울=연합뉴스)",
+     "link": "https://www.yna.co.kr/view/AKR20261221143500017?input=1195m",
+     "naver_link": "https://n.news.naver.com/mnews/article/001/0016512372?sid=105",
+     "source": "연합뉴스",
+     "pub": "2026-12-21T17:04+09:00",
+     "keyword": "KISTEP",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "한국과학기술기획평가원(KISTEP)에 부원장 류영수, 경영기획본부장 이희권이 보직 인사로 발령됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "[12월21일 인사종합] 방송미디어통신위원회 외",
+       "source": "디지털타임스",
+       "link": "https://www.dt.co.kr/article/12101800?ref=naver"
+      },
+      {
+       "title": "[인사] 통일부 ; 국세청 ; 한국과학기술기획평가원(KISTEP) 등",
+       "source": "한국경제",
+       "link": "https://www.hankyung.com/article/2026122137541"
+      },
+      {
+       "title": "[인사] 방송통신위원회 외",
+       "source": "한국일보",
+       "link": "https://www.hankookilbo.com/news/article/A2026122115540001780?did=NA"
+      },
+      {
+       "title": "오늘의 인사-지식재산처, 산림청, 한국도로공사 외",
+       "source": "경향신문",
+       "link": "https://www.khan.co.kr/article/202612211523001"
+      }
+     ]
+    },
+    {
+     "title": "UST 항우연 스쿨, KAIST와 힘 합쳐 '2026 스페이스 해커톤' 대상 쾌거",
+     "desc": "과학기술연합대학원대학교(UST·총장 강대임) 한국항공우주연구원(KARI·원장 이상철) 스쿨이 스페이스 해커톤에서 대상을 받는 쾌거를 거뒀다. 초소형위성 편대의 자율항법 기술 실증 아이디어를 선보였다. UST는...",
+     "link": "https://www.etnews.com/20261221000246",
+     "naver_link": "https://n.news.naver.com/mnews/article/030/0003499152?sid=105",
+     "source": "전자신문",
+     "pub": "2026-12-21T13:35+09:00",
+     "keyword": "한국항공우주연구원",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "UST 항우연 스쿨이 KAIST 학생과 팀을 이뤄 '2026 스페이스 해커톤'에서 대상을 받았으며, 초소형위성 편대 자율항법 기술 실증을 주제로 했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "“위성으로 달 남극 탐사”...UST·KAIST 연합팀, ‘스페이스 해커톤’ ...",
+       "source": "중앙일보",
+       "link": "https://www.joongang.co.kr/article/25489506"
+      },
+      {
+       "title": "[과기원NOW] KAIST, 불순물 섞인 수소도 골라 저장하는 보호막 개발 外",
+       "source": "동아사이언스",
+       "link": "https://www.dongascience.com/news/view/81512"
+      },
+      {
+       "title": "UST·카이스트팀 '스페이스 해커톤' 대상",
+       "source": "대전일보",
+       "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2322198"
+      }
+     ]
+    },
+    {
+     "title": "어촌 소멸 막을 교육 역할은… 수산해양교육학회 창립 40주년 학술대회",
+     "desc": "학회와 국립부경대 수산해양교육연구소, 강원대 강릉캠퍼스 글로컬 학·연 플랫폼센터(센터장 박우정 교수)가 공동 주최하고 한국과학기술단체총연합회가 후원했다. '지역 소멸 위기 대응과 수산해양교육의 미래'를...",
+     "link": "https://view.asiae.co.kr/article/2026122113340522917",
+     "naver_link": "https://n.news.naver.com/mnews/article/277/0005859118?sid=102",
+     "source": "아시아경제",
+     "pub": "2026-12-21T13:34+09:00",
+     "keyword": "한국과학기술단체총연합회",
+     "section": "유관기관동향",
+     "sub": "과총·단체",
+     "alt_sections": {},
+     "summary": "수산해양교육학회 창립 40주년 학술대회가 열렸으며, 한국과학기술단체총연합회가 후원해 지역 소멸 대응 교육 역할을 논의했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "생명硏 'BioIN'·'BICS', 웹어워드코리아 2026서 대상 동시 수상",
+     "desc": "한국생명공학연구원은 국가생명공학정책연구센터가 운영하는 생명공학 정보포털 '바이오인(BioIN)'과 온라인 플랫폼 '바이오혁신 연계서비스(BICS'가 '웹어워드코리아 2026'에서 각 공공정보 분야 대상과 전문정보 분야...",
+     "link": "https://www.newsis.com/view/NISX20261221_0003917478",
+     "naver_link": "https://n.news.naver.com/mnews/article/003/0014396686?sid=102",
+     "source": "뉴시스",
+     "pub": "2026-12-21T13:25+09:00",
+     "keyword": "한국생명공학연구원",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "한국생명공학연구원 국가생명공학정책연구센터가 운영하는 'BioIN'과 'BICS'가 웹어워드코리아 2026에서 대상을 동시에 수상했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "생명연 운영 생명공학 정보포털·플랫폼, '웹어워드코리아 2026' 대상 동...",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261221000180"
+      }
+     ]
+    },
+    {
+     "title": "전원 꺼도 빛의 색 기억한다…차세대 광학 메모리 반도체 원리 규명",
+     "desc": "한국연구재단은 심우영 연세대 신소재공학과 교수 연구팀이 층상 질화갈륨(GaN) 반도체 내부 이온을 전기적으로 제어해 발광 색상을 바꾸고 장시간 유지하는 데 성공했다고 21일 밝혔다. 기존 전자식 메모리 반도체는...",
+     "link": "https://www.etnews.com/20261221000047",
+     "naver_link": "https://n.news.naver.com/mnews/article/030/0003499116?sid=105",
+     "source": "전자신문",
+     "pub": "2026-12-21T12:01+09:00",
+     "keyword": "한국연구재단",
+     "section": "유관기관동향",
+     "sub": "기타 유관기관",
+     "alt_sections": {},
+     "summary": "한국연구재단은 심우영 연세대 교수팀이 층상 질화갈륨 내 이온을 전기로 제어해 발광 색을 바꾸고 장시간 유지하는 광학 메모리 원리를 규명했다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "빛깔 바꿔 정보 쓰고 지운다…차세대 광메모리 반도체 소재 개발",
+       "source": "동아사이언스",
+       "link": "https://www.dongascience.com/news/view/81500"
+      }
+     ]
+    },
+    {
+     "title": "ETRI, 400억원대 반도체 극자외선 검사장비를 가상으로 구현",
+     "desc": "희귀결함 포함 21종 검사 영상 생성…AI 학습용 정답 데이터 제공 한국전자통신연구원(ETRI)은 극자외선(EUV)... ETRI 연구진은 실제 블랭크마스크의 구조와 빛의 반사·산란 현상, 검사장비의 영상 생성 원리를 컴퓨터에서...",
+     "link": "https://www.yna.co.kr/view/AKR20261221069400063?input=1195m",
+     "naver_link": "https://n.news.naver.com/mnews/article/001/0016511146?sid=105",
+     "source": "연합뉴스",
+     "pub": "2026-12-21T11:35+09:00",
+     "keyword": "ETRI",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "한국전자통신연구원(ETRI)이 400억원대 EUV 블랭크마스크 검사장비를 컴퓨터로 구현해 희귀 결함 포함 21종 검사 영상과 AI 학습용 정답 데이터를 제공한다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "수백억 검사 장비 없어도…반도체 소재 결함 잡는다",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20129391?ref=naver"
+      },
+      {
+       "title": "400억 EUV 검사장비, ETRI가 컴퓨터 속에 재현",
+       "source": "금강일보",
+       "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200898"
+      },
+      {
+       "title": "ETRI, 400억원 반도체 검사장비 가상 구현…\"결함 영상 생성\"",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261221_0003917666"
+      },
+      {
+       "title": "ETRI, 400억 원대 반도체 검사장비 가상 구현…AI 연구 새 길",
+       "source": "쿠키뉴스",
+       "link": "https://www.kukinews.com/article/view/kuk202612210076?mtm_campaign=naver"
+      },
+      {
+       "title": "[통신 풍향계] LG유플러스 'U+tv 쑥쑥찰칵' 서비스·SKT '연말 혜택'·SKB...",
+       "source": "뉴스웍스",
+       "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907452"
+      },
+      {
+       "title": "ETRI, 400억 원대 극자외선 검사장비 가상 구현",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20129154?ref=naver"
+      },
+      {
+       "title": "400억 장비 없이 반도체 결함 영상 구현…ETRI 기술 개발",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1729721/?sc=Naver"
+      },
+      {
+       "title": "ETRI, 초고가 반도체 검사장비 가상 구현 기술 개발...검사 AI 기술개발...",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261221000056"
+      },
+      {
+       "title": "ETRI, 수백억 대 반도체 검사장비 가상 구현…희귀 결함 잡는다",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/it-science/cc-newmedia/6393126"
+      },
+      {
+       "title": "\"400억원짜리 반도체 검사, 컴퓨터로 한다\"…ETRI 기술 개발",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=01535046645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      }
+     ]
+    },
+    {
+     "title": "한국과학창의재단, 데이원컴퍼니와 ‘모두의 AI 챌린지’ 진행",
+     "desc": "이투데이=윤이나 기자 | -스토리텔링과 퀘스트 결합한 몰입형 AI 교육 콘텐츠 4종 제공 한국과학창의재단이 데이원컴퍼니(패스트캠퍼스)와 함께 국민의 AI 활용 역량을 높이고 AI 교육 저변을 확대하기 위해 ‘모두의 AI...",
+     "link": "https://www.etoday.co.kr/news/view/2663284",
+     "naver_link": "https://www.etoday.co.kr/news/view/2663284",
+     "source": "이투데이",
+     "pub": "2026-12-21T09:40+09:00",
+     "keyword": "과학창의재단",
+     "section": "유관기관동향",
+     "sub": "한국과학창의재단",
+     "alt_sections": {},
+     "summary": "한국과학창의재단이 데이원컴퍼니(패스트캠퍼스)와 '모두의 AI 챌린지'를 진행해 스토리텔링과 퀘스트를 결합한 몰입형 AI 교육 콘텐츠 4종을 제공한다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 163
+  },
+  "여성과학기술인": {
+   "items": [],
+   "note": null,
+   "candidates": 14
+  },
+  "참고보도": {
+   "items": [
+    {
+     "title": "통폐합 공공기관 직원, 2년간 480만원 특별수당 받는다",
+     "desc": "정부가 공공기관 통폐합에 협조하는 대상 기관 직원에게 내년부터 2년간 매달 20만원의 특별수당을 준다. 21일 재정경제부에 따르면 정부는 통폐합 공공기관 직원에게 내년을 시작으로 2년간 매달 20만원씩 총...",
+     "link": "https://www.khan.co.kr/article/202612211738001",
+     "naver_link": "https://n.news.naver.com/mnews/article/032/0003490317?sid=101",
+     "source": "경향신문",
+     "pub": "2026-12-21T17:38+09:00",
+     "keyword": "공공기관+통폐합",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "정부가 공공기관 통폐합에 협조하는 대상 기관 직원에게 2년간 매달 20만원, 총 480만원의 특별수당을 지급하기로 했다. 통폐합 지원 제도의 변화를 보여준다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "회삿돈으로 뉴욕에 수백억 집 구입…2.8조 역외탈세 세무조사 [한강로 ...",
+       "source": "세계일보",
+       "link": "https://www.segye.com/newsView/20261221516846?OutUrl=naver"
+      },
+      {
+       "title": "[사설] 국민 세금으로 인센티브까지 주면서 억지로 통폐합할 필요 있나",
+       "source": "디지털데일리",
+       "link": "https://www.ddaily.co.kr/page/view/2026122114574011183"
+      },
+      {
+       "title": "[사설] 통폐합 공공기관 직원에 480만원씩 준다고?… 이게 개혁인가",
+       "source": "디지털타임스",
+       "link": "https://www.dt.co.kr/article/12101780?ref=naver"
+      },
+      {
+       "title": "통폐합 공공기관 직원에 특별수당 480만원…'나쁜 선례'될 것 [사설]",
+       "source": "매일경제",
+       "link": "https://www.mk.co.kr/article/12239468"
+      },
+      {
+       "title": "공공기관 통폐합 협조한 직원에 2년간 480만 원 수당",
+       "source": "TV조선",
+       "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/21/2026122190195.html"
+      },
+      {
+       "title": "공공기관 통폐합 협조하면 480만원…‘현금 당근’ 꺼낸 정부",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10976106?ref=naver"
+      },
+      {
+       "title": "공공기관 통폐합 대상 직원들에게 월 20만원 2년간 지급",
+       "source": "부산일보",
+       "link": "https://www.busan.com/view/busan/view.php?code=2026122114281439818"
+      },
+      {
+       "title": "공공기관 통폐합 반발에 ‘당근’…직원들 480만원 받는다",
+       "source": "매일경제",
+       "link": "https://www.mk.co.kr/article/12239125"
+      },
+      {
+       "title": "정부 \"통폐합 공공기관 직원에 2년간 480만 원 특별수당\"",
+       "source": "YTN",
+       "link": "https://www.ytn.co.kr/_ln/0102_202612211141352619"
+      },
+      {
+       "title": "정부, 통폐합 공공기관 직원에 2년간 480만원 특별수당 지급",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612211138533403"
+      },
+      {
+       "title": "李 정부 공공기관 2차 이전 '험로' … '균형' 명분에 가려진 '현장 경고...",
+       "source": "뉴데일리경제",
+       "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150128.html"
+      },
+      {
+       "title": "공공기관 통폐합 특별수당만 6000억대…인건비 인상률도 최대 2%p 가산",
+       "source": "아주경제",
+       "link": "https://www.ajunews.com/view/20261221104342587"
+      },
+      {
+       "title": "\"통폐합 협조 땐 480만 원\"… 정부, 공공기관 직원에 특별수당",
+       "source": "한국일보",
+       "link": "https://www.hankookilbo.com/news/article/A2026122109310004521?did=NA"
+      },
+      {
+       "title": "정부, 공공기관 통폐합 직원에 480만 원 특별수당…인건비 인센티브도 ...",
+       "source": "노컷뉴스",
+       "link": "https://www.nocutnews.co.kr/news/6624696?utm_source=naver&utm_medium=article&utm_campaign=20261221104037"
+      },
+      {
+       "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261221050900011?input=1195m"
+      },
+      {
+       "title": "정부, 통폐합 공공기관 직원들에 2년간 매달 20만원씩 총 480만원 특별수...",
+       "source": "강원일보",
+       "link": "https://www.kwnews.co.kr/article/20261221500092"
+      },
+      {
+       "title": "정부, 통폐합 공공기관 직원에 특별수당 480만원",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2663297"
+      },
+      {
+       "title": "공공기관 통폐합 직원에 연 240만원 특별수당…세금으로 ‘당근’",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20129073?ref=naver"
+      },
+      {
+       "title": "정부, 공공기관 통폐합 직원에 480만원 특별수당 추진",
+       "source": "디지털타임스",
+       "link": "https://www.dt.co.kr/article/12101592?ref=naver"
+      },
+      {
+       "title": "정부, 통폐합 공공기관 직원에 2년간 특별수당 480만원 지급",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/economy/trend/6393147"
+      },
+      {
+       "title": "“공공기관 통폐합 이행시 인당 480 특별수당”",
+       "source": "문화일보",
+       "link": "https://www.munhwa.com/article/11640074?ref=naver"
+      },
+      {
+       "title": "공공기관 통폐합 협조하면 인건비 최대 5.5% 인상…노조 반발 달랠 당근...",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1729642/?sc=Naver"
+      },
+      {
+       "title": "공공기관 통폐합을 세금으로 유인?…2년 간 특별수당 지급",
+       "source": "한국경제",
+       "link": "https://magazine.hankyung.com/business/article/202612211815b"
+      },
+      {
+       "title": "공공기관 직원 12만7천명에 ‘480만원’ 특별수당…누가 받나",
+       "source": "경기일보",
+       "link": "https://www.kyeonggi.com/article/20261221580016"
+      },
+      {
+       "title": "“2년간 480만원 추가로 입금해 드립니다”…정부가 공공기관 특별수당...",
+       "source": "매일경제",
+       "link": "https://www.mk.co.kr/article/12238896"
+      },
+      {
+       "title": "정부 \"통폐합 공공기관 직원에 1인당 480만원 특별수당\"",
+       "source": "국제신문",
+       "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261221.99099006657"
+      },
+      {
+       "title": "정부 \"통폐합 공공기관 직원에 2년간 총 480만 원 특별수당\"",
+       "source": "부산일보",
+       "link": "https://www.busan.com/view/busan/view.php?code=2026122107354866353"
+      },
+      {
+       "title": "정부, 통폐합 공공기관 직원에 특별수당 480만원 지급한다",
+       "source": "서울신문",
+       "link": "https://www.seoul.co.kr/news/politics/2026/12/21/20261221500012?wlog_tag3=naver"
+      },
+      {
+       "title": "공공기관 통폐합 속도내는 정부…\"직원 2년간 480만원 특별수당\"",
+       "source": "MBN",
+       "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005988169"
+      },
+      {
+       "title": "정부, 통폐합 공공기관 직원에 2년간 480만원 수당 '당근책'",
+       "source": "SBS",
+       "link": "https://biz.sbs.co.kr/article_hub/20000353984?division=NAVER"
+      },
+      {
+       "title": "\"통폐합 협조하면 480만 원\"…정부, 공공기관 직원에 특별수당",
+       "source": "매일경제",
+       "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5237410"
+      }
+     ]
+    },
+    {
+     "title": "지역인재 채용 '5명 이하 예외' 원칙 남용 정황, 공공기관 2차 이전 앞두...",
+     "desc": "소재 공공기관들에 개선 방안을 요구했다. 이에 한국주택금융공사와 한국자산관리공사는 내년 채용계획을 수립할 때 소규모 채용을 최소화하겠다고 답했다. 한국예탁결제원은 모집인원이 5명 이하인 직렬의 통폐합을...",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454970",
+     "naver_link": "https://www.businesspost.co.kr/BP?command=article_view&num=454970",
+     "source": "비즈니스포스트",
+     "pub": "2026-12-21T17:02+09:00",
+     "keyword": "공공기관+통폐합",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "공공기관들이 지역인재 채용에서 '5명 이하 예외' 규정을 남용한 정황이 드러났다. 공공기관 2차 이전을 앞두고 개선 방안이 요구됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "수당도 휴가도 아닌 보상, 공공기관 보상휴가제의 민낯",
+     "desc": "노사가 임금교섭에서 합의해도, 법원이 판결을 내려도, 총인건비 한도와 공공기관 경영평가 앞에서는 그 합의와 판결이 힘을 잃는 일이 적지 않다. 여기서는 공공기관 초과근무가 왜 늘어나는지, 그 보상은 왜 제대로...",
+     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296062&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "naver_link": "https://n.news.naver.com/mnews/article/047/0002540255?sid=102",
+     "source": "오마이뉴스",
+     "pub": "2026-12-21T15:32+09:00",
+     "keyword": "공공기관 경영평가",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "공공기관 보상휴가제가 총인건비 한도와 경영평가 때문에 실효성을 잃는 문제를 다뤘다. 초과근무가 늘어나는 원인을 짚었다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "공공부문 비정규직 감독했더니…200곳 중 162곳 '노동법 위반'",
+     "desc": "노동부에 따르면, 감독 대상 200곳은 공공기관, 지방공기업, 지방정부 출연·출자기관, 중앙부처 등이다.... 16개 기관은 제도를 두고도 일부 인원을 심사 없이 채용했다. 민간위탁·용역 분야에서도 보호지침을 지키지...",
+     "link": "https://www.nocutnews.co.kr/news/6624627?utm_source=naver&utm_medium=article&utm_campaign=20261221120037",
+     "naver_link": "https://n.news.naver.com/mnews/article/079/0004222329?sid=102",
+     "source": "노컷뉴스",
+     "pub": "2026-12-21T12:01+09:00",
+     "keyword": "공공기관+지침",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "노동부가 공공기관 등 200곳을 점검한 결과 162곳에서 노동관계법 위반이 확인됐다. 기간제 계약 관행 등 공공부문 고용 실태를 보여준다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "공공부문 162곳 노동관계법 위반…'364일 계약'으로 퇴직금 회피도",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261221000420"
+      }
+     ]
+    },
+    {
+     "title": "공공기관 10곳 중 8곳 노동법 위반…‘364일 쪼개기 계약’도 345건",
+     "desc": "고용노동부는 오늘(21일) 지난 8월 18일부터 10월 30일까지 공공기관과 지방공기업, 지방정부 출연·출자기관, 중앙부처 등 공공부문 200곳을 대상으로 실시한 비정규직 근로조건 집중감독 결과를 발표했습니다. 감독...",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744279&ref=A",
+     "naver_link": "https://n.news.naver.com/mnews/article/056/0012317377?sid=101",
+     "source": "KBS",
+     "pub": "2026-12-21T17:18+09:00",
+     "keyword": "고용노동부+공공기관",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {
+      "참고보도": "공공기관"
+     },
+     "summary": "고용노동부가 8~10월 공공부문 200곳을 집중 감독한 결과 162곳(81%)에서 노동법 위반이 확인됐고, 364일 쪼개기 계약 345건이 적발됐다고 21일 발표했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "참고보도",
+     "related": [
+      {
+       "title": "“부도덕” 대통령 질타 1년 지났지만… 공공부문 ‘364일 쪼개기 계약...",
+       "source": "서울신문",
+       "link": "https://www.seoul.co.kr/news/economy/2026/12/22/20261222008001?wlog_tag3=naver"
+      },
+      {
+       "title": "공공기관이 퇴직금 안 주려 ‘364일 꼼수’",
+       "source": "경향신문",
+       "link": "https://www.khan.co.kr/article/202612212046005"
+      },
+      {
+       "title": "공공부문 10곳 중 8곳 노동법 위반",
+       "source": "세계일보",
+       "link": "https://www.segye.com/newsView/20261221514739?OutUrl=naver"
+      },
+      {
+       "title": "‘공공기관’ 모범 보여도 모자랄판에…퇴직금 못 받게 ‘364일’ 계약",
+       "source": "농민신문",
+       "link": "https://www.nongmin.com/article/20261221500419"
+      },
+      {
+       "title": "공공기관 10곳 중 8곳 노동법 위반…‘364일 쪼개기 계약’도",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20129421?ref=naver"
+      },
+      {
+       "title": "모범 보여야 할 공공기관들이…퇴직금 안 주려 '364일' 계약했다",
+       "source": "아시아투데이",
+       "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261221010008665"
+      },
+      {
+       "title": "퇴직금 안 주려 '364일 계약'... 공공기관 10곳 중 8곳 노동법 위반",
+       "source": "한국일보",
+       "link": "https://www.hankookilbo.com/news/article/A2026122114380004216?did=NA"
+      },
+      {
+       "title": "“정부 부도덕하다” 대통령 질타 1년…공공부문 ‘364일 쪼개기 계약’...",
+       "source": "서울신문",
+       "link": "https://www.seoul.co.kr/news/society/2026/12/21/20261221500165?wlog_tag3=naver"
+      },
+      {
+       "title": "공공기관 10곳中 8곳'비정규직 법 위반'…'364일 계약' 꼼수 여전",
+       "source": "BBS",
+       "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126206"
+      },
+      {
+       "title": "\"1월2일부터 출근하세요\"…공공기관의 364일 '꼼수 계약'",
+       "source": "한국경제",
+       "link": "https://www.hankyung.com/article/202612212737i"
+      },
+      {
+       "title": "공공부문 200곳 중 162곳 노동법 위반…비정규직 퇴직금·수당 미지급",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/economy/2026/12/21/2026122110572040318"
+      },
+      {
+       "title": "공공기관 10곳 중 8곳 노동법 위반 … 퇴직금 피하려 '364일 계약'",
+       "source": "뉴데일리경제",
+       "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150112.html"
+      },
+      {
+       "title": "퇴직금 안 주려고 ‘364일 꼼수계약’까지···공공부문 10곳 중 8곳서 ...",
+       "source": "경향신문",
+       "link": "https://www.khan.co.kr/article/202612211258001"
+      },
+      {
+       "title": "퇴직금 떼먹고 '364일 계약' 꼼수…공공부문 10곳 중 8곳 노동법 위반",
+       "source": "대한경제",
+       "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612210906255860098"
+      },
+      {
+       "title": "공공기관도 퇴직금 떼먹고 364일 쪼개기 계약도…정부 집중감독서 162곳...",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10975924?ref=naver"
+      },
+      {
+       "title": "퇴직금 안 주려고 ‘364일’짜리 근로계약…‘모범’ 못 된 공공부문의...",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/society/labor/1292917.html"
+      },
+      {
+       "title": "1년이 365일이 아니라 364일이라고?…공공기관의 꼼수 ‘쪼개기 계약’",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1729821/?sc=Naver"
+      },
+      {
+       "title": "공공부문 200곳 중 162곳 노동법 위반…'364일 계약'도 345건",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261221000175"
+      },
+      {
+       "title": "‘364일 꼼수 계약’까지… 공공부문 10곳 중 8곳서 노동법 위반 적발",
+       "source": "조선비즈",
+       "link": "https://biz.chosun.com/topics/topics_social/2026/12/21/OPZVCKNTDZAIPJYLF36EZOMMNU/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+      },
+      {
+       "title": "공공부문 10곳 중 8곳 노동법 위반⋯364일 쪼개기 계약 여전",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2663385"
+      },
+      {
+       "title": "364일 계약·수당 차별…공공부문 10곳 중 8곳 노동법 위반",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261221_0003917165"
+      },
+      {
+       "title": "공공부문 200곳중 162곳 비정규직 처우 위법…364일 계약 꼼수도",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261221064500530?input=1195m"
+      }
+     ],
+     "moved_from": "정부정책동향"
+    },
+    {
+     "title": "기계는 증명했고, 인간은 이해하지 못했다",
+     "desc": "젠더혁신과 성차 연구의 글로벌 흐름부터 데이터 편향 극복, 연구진실성과 AI 윤리, 국가 R&D 제도 개선까지 과학기술 정책·공학·철학 분야 전문가들이 차례로 짚는다. <편집자주> 1,700만 줄 코드로 풀린 160년 난제 '리만...",
+     "link": "https://www.kyosu.net/news/articleView.html?idxno=214012",
+     "naver_link": "https://www.kyosu.net/news/articleView.html?idxno=214012",
+     "source": "교수신문",
+     "pub": "2026-12-21T08:52+09:00",
+     "keyword": "젠더혁신",
+     "section": "참고보도",
+     "sub": "기타 동향",
+     "alt_sections": {},
+     "summary": "교수신문 기획으로 젠더혁신과 성차 연구, 데이터 편향, 연구진실성과 AI 윤리, 국가 R&D 제도 개선을 과학기술 정책·공학·철학 전문가들이 짚는다고 소개했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "참고보도",
+     "related": [],
+     "moved_from": "여성과학기술인"
+    }
+   ],
+   "note": null,
+   "candidates": 107
+  },
+  "기고칼럼": {
+   "items": [
+    {
+     "title": "[오세정 칼럼] 병오년(丙午年)을 보내며",
+     "desc": "글을 기고했다. 올해 핵심 트렌드로 인공지능(AI) 기술의 발전과 미중 갈등의 격화를 들고 우리나라의 당면... 새해에는 기성세대가 앞장서서 은은하고 끈기있게 미래 세대를 위한 정책을 차근차근 준비해 나갔으면 한다.",
+     "link": "https://www.sedaily.com/article/20129254?ref=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/011/0004695228?sid=110",
+     "source": "서울경제",
+     "pub": "2026-12-22T05:01+09:00",
+     "keyword": "기고+인공지능+정책",
+     "section": "기고칼럼",
+     "sub": "과학기술 칼럼·기고",
+     "alt_sections": {},
+     "summary": "오세정 전 서울대 총장이 병오년을 보내며 AI 기술 발전과 미중 갈등 격화를 올해의 핵심 트렌드로 짚고, 미래 세대를 위한 정책과 준비를 강조했다.",
+     "importance": "★☆☆",
+     "author": "오세정 전 서울대 총장",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "[사설]규제-주민 반대 등에 데이터센터 39곳 철회… AI 속도전 될까",
+     "desc": "정부가 과학적 근거로 주민 불안을 해소하고 협의 절차를 마련해야 속도가 난다. 전력, 용수와 같은 인프라는 물론이고 주민 참여를 끌어내는 갈등 조정 체계 없이는 ‘AI 3대 강국’으로 나아갈 수 없다.",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261221/135242605/2",
+     "naver_link": "https://n.news.naver.com/mnews/article/020/0003771427?sid=110",
+     "source": "동아일보",
+     "pub": "2026-12-21T23:28+09:00",
+     "keyword": "사설+과학",
+     "section": "기고칼럼",
+     "sub": "사설·시평",
+     "alt_sections": {},
+     "summary": "데이터센터 39곳이 규제와 주민 반대로 철회된 가운데, 사설은 과학적 근거에 따른 주민 불안 해소와 협의 절차 마련이 AI 인프라 확충의 전제라고 지적했다.",
+     "importance": "★☆☆",
+     "author": "사설",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "[기고] 반도체 개발과 생산, 현장에 맞는 근로시간이 필요하다",
+     "desc": "정부는 2025년 3월 반도체 연구개발 특별연장근로의 1회 인가기간을 최장 6개월로 늘렸다. 다만 주 64시간까지 허용되는 것은 첫 3개월뿐이고, 나머지 3개월은 주 60시간이 상한이다. 더 큰 문제는 사유와 기간, 대상 근로자...",
+     "link": "https://www.etnews.com/20261221000256",
+     "naver_link": "https://n.news.naver.com/mnews/article/030/0003499255?sid=110",
+     "source": "전자신문",
+     "pub": "2026-12-21T16:01+09:00",
+     "keyword": "기고+연구개발",
+     "section": "기고칼럼",
+     "sub": "과학기술 칼럼·기고",
+     "alt_sections": {},
+     "summary": "정부가 반도체 연구개발 특별연장근로 인가기간을 최장 6개월로 늘렸지만 주 64시간 허용은 첫 3개월뿐이라며, 반도체 개발과 생산 현장에 맞는 근로시간 제도가 필요하다는 주장이 제기됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 9
+  }
+ }
+}
