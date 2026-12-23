@@ -1,0 +1,1709 @@
+{
+ "generated": "2026-12-24T07:30:44.702891+09:00",
+ "start": "2026-12-23T07:30:46+09:00",
+ "end": "2026-12-24T07:30:44.702891+09:00",
+ "window_label": "12/23(수) 07:30 ~ 12/24(목) 07:30",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input": 226653,
+  "output": 40561,
+  "cache_read": 56349,
+  "cache_write": 6261,
+  "calls": 10,
+  "max_prompt": 73544,
+  "cost": 0.04429191500000001,
+  "cost_usd": 0.04429
+ },
+ "sections": {
+  "WISET 직접 언급": {
+   "items": [
+    {
+     "title": "[올해의 여성과학자, 그 후] ③\"상 받고 애국자 됐다\"…신약 개발 후배...",
+     "desc": "여성이 과학 연구 현장에 있다는 사실이 더 이상 특별하거나 새삼스럽게 여겨지지 않기를 바라며 동아사이언스는 한국여성과학기술인육성재단(WISET)과 함께 역대 수상자들이 걸어온 연구의 길을 돌아보고 이들의...",
+     "link": "https://www.dongascience.com/news/view/81556",
+     "naver_link": "https://n.news.naver.com/mnews/article/584/0000040711?sid=105",
+     "source": "동아사이언스",
+     "pub": "2026-12-23T17:07+09:00",
+     "keyword": "WISET",
+     "section": "WISET 직접 언급",
+     "sub": "WISET 관련",
+     "alt_sections": {
+      "유관기관동향": "4대 과학기술원",
+      "여성과학기술인": "여성 과학자·연구자",
+      "참고보도": "주요 과학매체"
+     },
+     "summary": "동아사이언스가 한국여성과학기술인육성재단(WISET)과 함께 역대 올해의 여성과학자 수상자들의 연구 현장과 이후 행보를 추적하는 기획 기사다.",
+     "importance": "★★★",
+     "author": "",
+     "move_to": "여성과학기술인",
+     "related": []
+    },
+    {
+     "title": "과기정통부 산하 14개 기관, 대전·대구·충북·경북·전북 이전",
+     "desc": "구체적으로는 △(대전) 국가녹색기술연구소, 한국건설기술연구원, 한국과학기술연구원(KIST), 한국과학창의재단, 한국여성과학기술인육성재단(WISET), 과학기술사업화진흥원 △(충북) 한국철도기술연구원...",
+     "link": "https://www.news1.kr/it-science/general-science/6396265",
+     "naver_link": "https://n.news.naver.com/mnews/article/421/0009360967?sid=105",
+     "source": "뉴스1",
+     "pub": "2026-12-23T10:43+09:00",
+     "keyword": "WISET",
+     "section": "WISET 직접 언급",
+     "sub": "WISET 관련",
+     "alt_sections": {
+      "정부정책동향": "과학기술정보통신부",
+      "유관기관동향": "정부출연연구기관"
+     },
+     "summary": "과기정통부 산하 14개 기관을 대전·대구·충북·경북·전북 등으로 이전하는 계획을 전했으며, 한국여성과학기술인육성재단도 대전 이전 대상에 포함됐다.",
+     "importance": "★★★",
+     "author": "",
+     "move_to": "정부정책동향",
+     "related": [
+      {
+       "title": "충청권에 74개 기관 이전…행정·과학·국방·항공기관 새 둥지",
+       "source": "대전일보",
+       "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2322899"
+      },
+      {
+       "title": "과학기술분야 출연연 4곳 지방이전…\"KIST는 단계적 추진\"",
+       "source": "동아사이언스",
+       "link": "https://www.dongascience.com/news/view/81557"
+      },
+      {
+       "title": "충청지역, 2차 공공기관 이전 대상 74곳 유치",
+       "source": "ccdailynews.com",
+       "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2458325"
+      },
+      {
+       "title": "60년만에 대전행 KIST·세종행 방미심위…갑작스런 이전에 '술렁'",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/it-science/general-science/6396942"
+      },
+      {
+       "title": "대전, 공공기관 19곳 유치 쾌거… 미래 성장동력 확보",
+       "source": "중도일보",
+       "link": "https://www.joongdo.co.kr/web/view.php?key=20261223010008380"
+      },
+      {
+       "title": "공공기관 174곳 지방 이전… 여성·성평등·가족 기관 10곳 어디로?",
+       "source": "여성신문",
+       "link": "https://www.womennews.co.kr/news/articleView.html?idxno=286038"
+      },
+      {
+       "title": "서울대·한예종은 남고 한중연은 전남광주로 통합 추진…학계 45곳 \"재검...",
+       "source": "교수신문",
+       "link": "https://www.kyosu.net/news/articleView.html?idxno=214129"
+      },
+      {
+       "title": "허태정 시장 \"19개 공공기관 대전 이전, 대한민국 혁신성장 거점 도약 전...",
+       "source": "chungnamilbo.co.kr",
+       "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=928743"
+      },
+      {
+       "title": "[공공기관 이전] 조승래 의원, 19곳 대전 이전 환영…\"과학수도 도약 전...",
+       "source": "ccdn.co.kr",
+       "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119577"
+      },
+      {
+       "title": "2차 공공기관 19곳·4000명 대전 이전 확정…혁신도시 지정 6년 만에 본...",
+       "source": "프레시안",
+       "link": "https://www.pressian.com/pages/articles/2026122311432168090?utm_source=naver&utm_medium=search"
+      },
+      {
+       "title": "\"충북·충남 제치고 19개 공공기관 한보따리 유치한 대전\"… 허태정 시장...",
+       "source": "뉴데일리",
+       "link": "https://cc.newdaily.co.kr/site/data/html/2026/12/23/2026122350229.html"
+      },
+      {
+       "title": "KIST 등 9개 기관, 대전 이전…명실상부 ‘과학수도’ 도약",
+       "source": "디지털타임스",
+       "link": "https://www.dt.co.kr/article/12102158?ref=naver"
+      },
+      {
+       "title": "[종합] 공공기관 174곳 지방 이전 확정…3만5000명 이동, 최대 2510만원 ...",
+       "source": "newsian.co.kr",
+       "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103735"
+      },
+      {
+       "title": "[전문] 2차 공공기관 지방이전 174곳 및 배치 지역",
+       "source": "브레이크뉴스",
+       "link": "http://www.breaknews.com/1263231"
+      },
+      {
+       "title": "한국건설기술연구원 대전 이전 확정, 고양시 어쩌나",
+       "source": "mygoyang.com",
+       "link": "http://www.mygoyang.com/news/articleView.html?idxno=91822"
+      },
+      {
+       "title": "\"연구개발부터 창업·투자까지\" 대전시, 19개 공공기관 이전 환영",
+       "source": "한국일보",
+       "link": "https://www.hankookilbo.com/news/article/A2026122308450001028?did=NA"
+      },
+      {
+       "title": "대전시, 2차 공공기관 이전 '쾌거'…허태정 시장 6년 집념 마침내 결실",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/policy/2026/12/23/2026122311323452528"
+      },
+      {
+       "title": "대전시, 대한민국 성장 거점 도약…19개 기관 이전 확정",
+       "source": "cctimes.kr",
+       "link": "http://www.cctimes.kr/news/articleView.html?idxno=943930"
+      },
+      {
+       "title": "허태정 대전시장, 혁신도시법 개정 6년 만에 '19곳 유치' 결실",
+       "source": "ccnnews.co.kr",
+       "link": "http://www.ccnnews.co.kr/news/articleView.html?idxno=419962"
+      },
+      {
+       "title": "대전, 공공기관 19곳·4000명 온다…'과학기술 혁신수도' 도약",
+       "source": "bzeronews.com",
+       "link": "https://www.bzeronews.com/news/articleView.html?idxno=827147"
+      },
+      {
+       "title": "정부 2차 공공기관 지방이전 계획 발표…대전·세종·충남·충북에 74개...",
+       "source": "chungnamilbo.co.kr",
+       "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=928630"
+      },
+      {
+       "title": "정용래 유성구청장 \"공공기관 19곳 대전 이전…'과학수도' 완성 앞장\"",
+       "source": "bzeronews.com",
+       "link": "https://www.bzeronews.com/news/articleView.html?idxno=827144"
+      },
+      {
+       "title": "'제2차 공공기관 지방이전 계획'…한은·금융위→세종, 3대 국책은행·금...",
+       "source": "sejungilbo.com",
+       "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61711"
+      },
+      {
+       "title": "배경훈 “모두의 AI, 이용자 20% 증가…웬만한 서비스보다 사용자 잘 모...",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20130187?ref=naver"
+      },
+      {
+       "title": "수도권 174개 공공기관 이전 계획 내년 하반기 '본격 시작'",
+       "source": "engdaily.com",
+       "link": "http://www.engdaily.com/news/articleView.html?idxno=24197"
+      },
+      {
+       "title": "한은·농협·수협은 지방으로, 국책은행은 서울에…고무줄 잣대 논란",
+       "source": "4th.kr",
+       "link": "http://www.4th.kr/news/articleView.html?idxno=2124777"
+      },
+      {
+       "title": "공공기관 19곳 품은 대전시…허태정 \"2032년까지 이전\"(종합)[공공기관 ...",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261223_0003921012"
+      },
+      {
+       "title": "허태정 대전시장 \"KIST 등 19개 기관 이전 환영\"... 과학수도 위상 강화",
+       "source": "goodmorningcc.com",
+       "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=458233"
+      },
+      {
+       "title": "[2차 공공기관 이전] 세종 27·대전 19·충북 16·충남 12곳… 174곳 중 충...",
+       "source": "오마이뉴스",
+       "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296680&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news"
+      },
+      {
+       "title": "\"대전 집적은 긍정적이지만\"…출연연 이전에 연구 공백 우려",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261223080400017?input=1195m"
+      },
+      {
+       "title": "2차 공공기관 지방이전 발표…철도연 청주, 코레일유통·네트웍스 대전",
+       "source": "redaily.co.kr",
+       "link": "https://www.redaily.co.kr/news/articleView.html?idxno=18623"
+      },
+      {
+       "title": "제2차 공공기관 지방이전 지역별 명단",
+       "source": "farminsight.net",
+       "link": "https://www.farminsight.net/news/articleView.html?idxno=17421"
+      },
+      {
+       "title": "대전 혁신도시에 KIST·한국벤처투자 등 19개 공공기관 이전 확정",
+       "source": "jbnews.com",
+       "link": "https://www.jbnews.com/news/articleView.html?idxno=1518819"
+      },
+      {
+       "title": "공공기관 174곳 기능별로 묶어 13개 시도로 보낸다",
+       "source": "smedaily.co.kr",
+       "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367952"
+      },
+      {
+       "title": "대전시 공공기관 19곳 이전… 4000명 규모, 과학기술·연구개발 8곳, 창...",
+       "source": "newscj.com",
+       "link": "https://www.newscj.com/news/articleView.html?idxno=3459859"
+      },
+      {
+       "title": "KIST 등 공공기관 19곳 대전으로...과학도시 도약 발판",
+       "source": "ccnnews.co.kr",
+       "link": "http://www.ccnnews.co.kr/news/articleView.html?idxno=419958"
+      },
+      {
+       "title": "대전 '과학기술·창업·지식재산·철도' 집중 유치[공공기관 이전]",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261223_0003920835"
+      },
+      {
+       "title": "2차 공공기관 이전, 우리 지역엔 어디 오나…174곳 명단",
+       "source": "newskr.kr",
+       "link": "http://www.newskr.kr/news/articleView.html?idxno=109184"
+      },
+      {
+       "title": "공공기관 174곳 지방행…충청권 74곳 '최대 몫', 전북은 농협·국부펀드...",
+       "source": "newsian.co.kr",
+       "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103714"
+      },
+      {
+       "title": "KIST 등 연구기관은 대전으로…과학연구에서 벤처까지 거점 육성",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/23/2026122310165435865"
+      },
+      {
+       "title": "[공공기관 지방 이전] 한은 세종 가고 산은·기은 남는다…‘공공기관 ...",
+       "source": "news-s.kr",
+       "link": "https://news-s.kr/view.html?id=L261223102034635c"
+      },
+      {
+       "title": "KIST 설립 60년 만에 대전행…수도권 과기 출연연 4곳 지방으로[공공기...",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261223_0003920728"
+      },
+      {
+       "title": "한은 세종·농협은 전북으로…174개 공공기관 지방 이전",
+       "source": "public25.com",
+       "link": "https://www.public25.com/news/articleView.html?idxno=60752"
+      },
+      {
+       "title": "[2차 공공기관 지방이전]KIST 대전으로…수도권 과학기술·R&D 기관도 지...",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20130116?ref=naver"
+      },
+      {
+       "title": "[상보] 한은 세종·농협 전북·코트라 부산으로…공공기관 174곳 지방 이...",
+       "source": "newsian.co.kr",
+       "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103713"
+      },
+      {
+       "title": "[속보]국민체육진흥공단-대한체육회 충북 진천 이전 발표...'장애접근성...",
+       "source": "sportschosun.com",
+       "link": "https://www.sportschosun.com/sports-news/2026-12-23/202612230100134200010018"
+      },
+      {
+       "title": "KIST·한국벤처투자 대전行···과학계·기업 등 '환영' \"R&D 성과·딥테...",
+       "source": "대덕넷",
+       "link": "http://www.hellodd.com/news/articleView.html?idxno=114336"
+      },
+      {
+       "title": "한은 세종·농협 전북·코트라 부산…174개 기관 지방 이전",
+       "source": "4th.kr",
+       "link": "http://www.4th.kr/news/articleView.html?idxno=2124748"
+      },
+      {
+       "title": "[표]2차 공공기관 지방 이전 대상 명단 및 배치 지역",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261223_0003920418"
+      },
+      {
+       "title": "한은, 세종행..금감원, 서울 잔류",
+       "source": "smarttoday.co.kr",
+       "link": "https://www.smarttoday.co.kr/ko-kr/articles/114856"
+      },
+      {
+       "title": "대전, 2차 공공기관 이전 대상지 19곳…과학·철도·지식재산 집중",
+       "source": "dtnews24.com",
+       "link": "http://www.dtnews24.com/news/articleView.html?idxno=818878"
+      },
+      {
+       "title": "드디어 명단 나왔다…수도권 떠나 지방으로 옮기는 공공기관은 어디?",
+       "source": "위키트리",
+       "link": "https://www.wikitree.co.kr/articles/1185623"
+      },
+      {
+       "title": "KIST 등 공공기관 19곳 품는 대전…국가 R&D 중심지로 도약",
+       "source": "대전일보",
+       "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2322630"
+      },
+      {
+       "title": "과학기술·창업기관 대전으로 모인다…공공기관 19곳 이전",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/local/daejeon-chungnam/6396167"
+      },
+      {
+       "title": "2차 공공기관 지방 이전 지역별 배치 결과",
+       "source": "news.einfomax.co.kr",
+       "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450973"
+      },
+      {
+       "title": "[명단] 공공기관 174곳 지방행... 한은 결국 세종으로, 국책은행은 서울...",
+       "source": "lawtv.kr",
+       "link": "https://www.lawtv.kr/news/articleView.html?idxno=61801"
+      },
+      {
+       "title": "KIST·과학창의재단 대전으로…과기정통부 산하·유관기관 14곳 지방 이...",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2664413"
+      },
+      {
+       "title": "한은 세종·농협 전북·마사회 경북으로…코트라·서울보증보험 부산행",
+       "source": "아주경제",
+       "link": "https://www.ajunews.com/view/20261223094028467"
+      }
+     ]
+    },
+    {
+     "title": "[영화 속 그녀들, 세상을 바꾸다] ⑤\"우리가 계산한 궤적이 우주를 움직...",
+     "desc": "실제 과학기술정보통신부와 한국여성과학기술인육성재단(WISET)이 올해 3월 발표한 '2024년도 여성과학기술인력 활용 실태조사'에 따르면 연구개발 인력 가운데 여성 비중은 23.7%로 5년 연속 상승했다. 신규 채용 인력 중...",
+     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=109109",
+     "naver_link": "https://www.womentimes.co.kr/news/articleView.html?idxno=109109",
+     "source": "womentimes.co.kr",
+     "pub": "2026-12-23T20:42+09:00",
+     "keyword": "WISET",
+     "section": "WISET 직접 언급",
+     "sub": "WISET 관련",
+     "alt_sections": {},
+     "summary": "과기정통부와 한국여성과학기술인육성재단이 올해 3월 발표한 2024년도 여성과학기술인력 활용 실태조사를 인용해 연구개발 인력 중 여성 비중이 23.7%라고 전했다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 61
+  },
+  "정부정책동향": {
+   "items": [
+    {
+     "title": "내년 서민금융 3조7400억 투입…‘농민 육아수당’ 하반기 도입",
+     "desc": "고용노동부는 육아휴직급여를 받지 못하는 1인 자영업자, 특수형태근로종사자, 프리랜서 등에게 6월부터 1인당 최대 150만원의 육아수당을 지급할 계획이다. 농민도 지원대상으로 보고, 구체적인 자격 요건 등을...",
+     "link": "https://www.nongmin.com/article/20261223500500",
+     "naver_link": "https://n.news.naver.com/mnews/article/662/0000111365?sid=101",
+     "source": "농민신문",
+     "pub": "2026-12-24T05:01+09:00",
+     "keyword": "고용노동부+육아",
+     "section": "정부정책동향",
+     "sub": "고용노동부",
+     "alt_sections": {},
+     "summary": "고용노동부는 육아휴직급여를 받지 못하는 1인 자영업자와 프리랜서 등에게 6월부터 1인당 최대 150만원의 육아수당을 지급할 계획이라고 밝혔다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "“AI 활용·산재 승인서 ‘성별 격차’ 개선해야”…노동부 양평위 권고",
+     "desc": "인공지능으로 인한 노동시장의 변화가 성별에 따라 서로 다른 영향을 미칠 수 있고, 산업안전 분야도 여성의 신체적 특성 등을 제대로 반영하지 않으면 기존의 성별 격차를 심화할 수 있다는 이유에서다. 고용노동부...",
+     "link": "https://www.hani.co.kr/arti/society/labor/1293386.html",
+     "naver_link": "https://n.news.naver.com/mnews/article/028/0002838258?sid=102",
+     "source": "한겨레",
+     "pub": "2026-12-23T17:18+09:00",
+     "keyword": "고용노동부+여성",
+     "section": "정부정책동향",
+     "sub": "고용노동부",
+     "alt_sections": {},
+     "summary": "고용노동부 양성평등위원회는 AI 활용과 산업안전 정책에 성별 격차를 반영하라고 권고했다. 인공지능 노동시장 변화가 성별로 다르게 나타날 수 있다는 점을 짚었다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "AI가 ‘성차별’도 배웠다…노동부 양성평등위 “최종 판단은 인간이 해...",
+       "source": "국민일보",
+       "link": "https://www.kmib.co.kr/article/20261223501022"
+      },
+      {
+       "title": "\"AI인사평가, 성차별 발생할수도…최종 결정은 사람이 해야\"",
+       "source": "한국경제",
+       "link": "https://magazine.hankyung.com/business/article/202612238600b"
+      },
+      {
+       "title": "\"AI 인사평가 성차별 우려⋯사람 주도로\"⋯노동부 양성평등위 정책 제언",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2664748"
+      },
+      {
+       "title": "노동부 양성평등위 “AI가 채용·인사 평가 맡으면 성차별 위험”",
+       "source": "중앙일보",
+       "link": "https://www.joongang.co.kr/article/25490262"
+      },
+      {
+       "title": "노동부 양성평등위, AI 전환·산업안전에 '성인지 관점' 정책 제언",
+       "source": "아주경제",
+       "link": "https://www.ajunews.com/view/20261223153158888"
+      },
+      {
+       "title": "\"AI 인사평가, 사람 빠지면 성차별 위험\"…정부 자문위 제언",
+       "source": "노컷뉴스",
+       "link": "https://www.nocutnews.co.kr/news/6626222?utm_source=naver&utm_medium=article&utm_campaign=20261223160103"
+      },
+      {
+       "title": "노동부 양평위 \"AI전환·산업안전보건 정책에 성인지적 관점 필요\"",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261223001071"
+      },
+      {
+       "title": "AI 채용·인사 성차별 금지 원칙 설정…노동부 양성평등위 첫 제언",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/economy/employment-labor/6396678"
+      },
+      {
+       "title": "\"채용에 AI 써도 결정은 사람이\"…노동부 양성평등위 제언",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261223_0003921451"
+      }
+     ]
+    },
+    {
+     "title": "청년 여성 경력 유지 지원 강화…직장 내 스토킹 대응체계 개선",
+     "desc": "▲ 성평등가족부 정부가 지역 청년 여성의 경력 유지 지원을 강화하고 직장 내 스토킹 실태조사와 피해자 보호 체계를 보완하기로 했습니다. 성평등가족부는 직장 내 스토킹 예방·대응체계와 지역 청년 일자리 사업...",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906573&plink=ORI&cooper=NAVER",
+     "naver_link": "https://n.news.naver.com/mnews/article/055/0001412585?sid=102",
+     "source": "SBS",
+     "pub": "2026-12-23T13:34+09:00",
+     "keyword": "성평등가족부",
+     "section": "정부정책동향",
+     "sub": "성평등가족부·여성가족부",
+     "alt_sections": {},
+     "summary": "성평등가족부가 지역 청년 여성의 경력 유지 지원을 강화하고 직장 내 스토킹 실태조사와 피해자 보호 체계를 보완하기로 했다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "'균형발전' 앞세워 공공기관 절반 지방으로…일각 반발도 고려",
+     "desc": "지난 9월 법무부와 성평등가족부, 경찰청 등의 세종 이전 방침을 발표한 데 이어 이번엔 공공기관까지 지방으로 보낼 계획을 구체화한 것이다. 이렇게 행정·공공영역의 지방 분산에 박차를 가하는 배경에는 국토...",
+     "link": "https://www.yna.co.kr/view/AKR20261223086300001?input=1195m",
+     "naver_link": "https://n.news.naver.com/mnews/article/001/0016516402?sid=100",
+     "source": "연합뉴스",
+     "pub": "2026-12-23T12:03+09:00",
+     "keyword": "성평등가족부",
+     "section": "정부정책동향",
+     "sub": "성평등가족부·여성가족부",
+     "alt_sections": {},
+     "summary": "정부가 성평등가족부 등 공공기관 절반가량을 지방으로 옮기는 2차 공공기관 지방이전 계획을 구체화했다. 노동계의 반발도 이어지고 있다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "성평등부 세종 이전에 산하 5곳도 충청권으로[공공기관 이전]",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261223_0003920852"
+      },
+      {
+       "title": "정부와 '전면전' 선포한 한은 노조…사상 초유 총파업 가나",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261223_0003921929"
+      },
+      {
+       "title": "수도권 쏠림, 지방은 텅텅...\"더 이상 못 미뤄\" 지방 가는 174개 공공기관",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/estate/2026/12/24/2026122317510771131"
+      },
+      {
+       "title": "노동장관, 공공기관 지방이전에 \"노정 대화 창구될 것\"",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261223_0003922012"
+      },
+      {
+       "title": "균형발전과 엇가는 한은 노조…세종 이전에 삭발까지",
+       "source": "대전일보",
+       "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2322930"
+      },
+      {
+       "title": "김영훈 노동장관 “공공기관 지방이전 노정 소통할 것…부처별 전담감...",
+       "source": "경향신문",
+       "link": "https://www.khan.co.kr/article/202612232015001"
+      },
+      {
+       "title": "김영훈 노동장관 “공공기관 지방 이전, 부처별 전담 노동감독관 배치”...",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2664810"
+      },
+      {
+       "title": "노동장관 \"공공기관 지방이전 노정소통…부처별 전담감독관 배치\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261223172300530?input=1195m"
+      },
+      {
+       "title": "김영훈, 공공기관 이전에 “노동자 희생 강요 못해…최선 다해 대화”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/society/labor/1293416.html"
+      },
+      {
+       "title": "한은 노조, 삭발식에 총파업·법적대응 예고… “정부와 전면전” [2차 ...",
+       "source": "세계일보",
+       "link": "https://www.segye.com/newsView/20261223516144?OutUrl=naver"
+      },
+      {
+       "title": "공공기관 174곳 이전 반발…김영훈 장관 \"노정 가교로 갈등 조율\"",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/economy/employment-labor/6397147"
+      },
+      {
+       "title": "공공기관 이전 속도전에 파업 불씨…배치전환 구체화땐 교섭대상",
+       "source": "SBS",
+       "link": "https://biz.sbs.co.kr/article_hub/20000354699?division=NAVER"
+      },
+      {
+       "title": "지방 이전에 '파업' 만지작…노란봉투법 상 쟁의대상 될수도",
+       "source": "매일경제",
+       "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5237941"
+      },
+      {
+       "title": "'세종행' 예보 \"선정 기준 공개\" 촉구...'잔류' 국책은행, 안도",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/finance/2026/12/24/2026122314413479571"
+      },
+      {
+       "title": "[2차 공공기관 지방 이전] 한은·농수협 지방이전 반발…형평성 논란에...",
+       "source": "아주경제",
+       "link": "https://www.ajunews.com/view/20261223144019554"
+      },
+      {
+       "title": "노동부 산하기관 12곳 중 7곳 울산에…'고용노동' 거점으로[공공기관 이...",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261223_0003921274"
+      },
+      {
+       "title": "'전력'은 광주,'무역·해양'은 부산…2차 공공기관 이전 '특화거점' 완성",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/economy/2026/12/24/2026122313403514774"
+      },
+      {
+       "title": "2차 공공기관 이전 6곳 경남 \"수용 어려워…330만 도민 홀대\"(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261223084151052?input=1195m"
+      },
+      {
+       "title": "중기부 산하 5개 기관 지방 이전 … 인력 이탈·업무 공백 우려에 노조...",
+       "source": "뉴데일리경제",
+       "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/23/2026122350278.html"
+      },
+      {
+       "title": "\"중기 공공기관 떠난다\" 한유원·공영홈쇼핑·동반위 진주 이전",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612231420514131"
+      },
+      {
+       "title": "중진공 이어 공영홈쇼핑도 경남으로…중기부 관련 기관 5곳 지방이전",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261223000651"
+      },
+      {
+       "title": "[2차 공공기관 지방이전]한벤투 대전·한유원 경남…중기부 산하기관 5...",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20130166?ref=naver"
+      },
+      {
+       "title": "중기 공공기관 5곳 이전…한유원·동반위 진주로[공공기관 이전]",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261223_0003920900"
+      },
+      {
+       "title": "중기부 산하 5개 기관 지방 이전…한국벤처투자 대전, 한유원·공영홈쇼...",
+       "source": "조선비즈",
+       "link": "https://biz.chosun.com/industry/business-venture/2026/12/23/XRZHKSFQOZHDFHRFQAFXS32NZE/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+      },
+      {
+       "title": "한유원·공영홈쇼핑 경남 이전...한벤투는 대전으로 [공공기관 대이동]",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2664432"
+      },
+      {
+       "title": "한국벤처투자 대전·중기연 세종행…통합 앞둔 한유원·공영홈쇼핑은 경...",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261223000146"
+      },
+      {
+       "title": "350곳 중 174곳…기대 못 미친 공공기관 이전(종합)",
+       "source": "국제신문",
+       "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261224.22001008073"
+      },
+      {
+       "title": "44곳→71곳…세종 이전 규모 총 1만7378명 [공공기관 이전]",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261223_0003921431"
+      }
+     ]
+    },
+    {
+     "title": "‘성별 고용 격차’ 반영 못하는 지역 일자리정책…성평등부, 개선 권고",
+     "desc": "성평등가족부는 지난해 특정성별영향평가를 실시한 주요 정책 4건의 소관 부처와 지방정부를 대상으로 정책 개선을 권고했다고 23일 밝혔다. 특정성별영향평가는 성별영향평가법에 따라 성평등부가 중앙행정기관 및...",
+     "link": "https://www.hani.co.kr/arti/society/women/1293317.html",
+     "naver_link": "https://n.news.naver.com/mnews/article/028/0002838183?sid=102",
+     "source": "한겨레",
+     "pub": "2026-12-23T12:02+09:00",
+     "keyword": "성평등가족부",
+     "section": "정부정책동향",
+     "sub": "성평등가족부·여성가족부",
+     "alt_sections": {},
+     "summary": "성평등가족부는 지난해 특정성별영향평가를 실시한 주요 정책 4건의 소관 부처와 지방정부에 개선을 권고했다고 밝혔다. 지역 일자리정책의 성별 격차 반영이 핵심이다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "\"일터 위험성 평가에 성별 고려해야\"…스토킹 대응도 강화",
+       "source": "노컷뉴스",
+       "link": "https://www.nocutnews.co.kr/news/6626106?utm_source=naver&utm_medium=article&utm_campaign=20261223120103"
+      },
+      {
+       "title": "여성 건강사업은 임신·출산기에만?... 청년 일자리 정책도 '성별 격차'",
+       "source": "한국일보",
+       "link": "https://www.hankookilbo.com/news/article/A2026122310260004634?did=NA"
+      },
+      {
+       "title": "비수도권 떠나는 청년 여성…성평등부, 지역 일자리 사업 개선 권고",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/society/women-family/6396220"
+      },
+      {
+       "title": "\"위험성평가에 성별 특성 반영\"…성평등부, 4개 정책 개선 권고",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261223_0003920614"
+      },
+      {
+       "title": "일터까지 따라온 스토킹…정부, 직장 내 스토킹 대응 강화",
+       "source": "경향신문",
+       "link": "https://www.khan.co.kr/article/202612231200001"
+      },
+      {
+       "title": "사업장 위험성평가에 성별 특성 반영…청년 여성 고용·스토킹 피해자 ...",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261223000197"
+      }
+     ]
+    },
+    {
+     "title": "내년 AI 신약 등 미래 바이오기술 선점에 8736억 원 투자",
+     "desc": "과학기술정보통신부는 '2027년도 바이오·의료기술개발사업 시행계획'을 확정하고 미래 바이오 핵심기술 확보와 바이오산업 경쟁력 강화를 위해 전년 대비 15% 늘어난 규모의 바이오·의료 분야 연구개발사업을...",
+     "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148978647&call_from=naver_news",
+     "naver_link": "https://www.korea.kr/news/policyNewsView.do?newsId=148978647&call_from=naver_news",
+     "source": "정책브리핑",
+     "pub": "2026-12-23T17:47+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부가 2027년도 바이오·의료기술개발사업에 8736억원을 투입하며 전년 대비 15% 확대했다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "[AI정책노트] 정부, 바이오 R&D 8736억원 투입…AI 신약·정밀의료 거점...",
+       "source": "디지털데일리",
+       "link": "https://www.ddaily.co.kr/page/view/2026122309564842494"
+      },
+      {
+       "title": "과기정통부, 바이오 R&D에 8736억원 투자…AI 신약·뇌산업 육성",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2664394"
+      },
+      {
+       "title": "내년 바이오·의료 R&D 8736억원 투입…AI 신약 집중 육성",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1731055/?sc=Naver"
+      },
+      {
+       "title": "AI 신약부터 뇌·컴퓨터 연결까지…정부, 첨단바이오에 8736억 투입",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20130120?ref=naver"
+      },
+      {
+       "title": "과기정통부, 미래 바이오 기술 선점에 8736억 투자",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261223000239"
+      },
+      {
+       "title": "AI 신약 등 미래 바이오 기술 선점 8700억원 투자",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612231028051333"
+      },
+      {
+       "title": "내년 바이오·의료 R&D에 8736억원… 전년比 15% 확대",
+       "source": "조선비즈",
+       "link": "https://biz.chosun.com/science-chosun/science/2026/12/23/MRXZZBM22NDV5CKCL6PK2I4HCQ/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+      },
+      {
+       "title": "내년 바이오·의료 R&D에 8736억 투입…희귀·난치질환 민관합작법인 추...",
+       "source": "동아사이언스",
+       "link": "https://www.dongascience.com/news/view/81545"
+      },
+      {
+       "title": "내년 바이오·의료 R&D 8736억원 투자…AI 신약·뇌산업 개발 가속",
+       "source": "디지털투데이",
+       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724811"
+      },
+      {
+       "title": "AI 신약·질병 진단 기술 개발에 내년 8천736억 투자",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261223080200017?input=1195m"
+      },
+      {
+       "title": "AI가 신약 설계, 로봇이 실험…내년 바이오 R&D 8736억 투입",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261223_0003920747"
+      },
+      {
+       "title": "AI 신약·뇌산업 키운다…정부, 내년 바이오 R&D에 8736억원 투자",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026122310575030533"
+      },
+      {
+       "title": "AI 신약·BCI 개발에 8736억 투입…바이오 R&D 15% 확대",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/it-science/general-science/6396387"
+      }
+     ]
+    },
+    {
+     "title": "내년 창업지원 예산 4조 6943억 원 '역대 최대'…올해보다 35.5%↑",
+     "desc": "과학기술정보통신부는 공공기술기반 창업탐색(435억 원), 딥사이언스 창업 활성화(191억 원) 등을 통해 연구성과를 활용한 창업을 지원한다. 중기부는 초격차 스타트업 프로젝트(1563억 원), 팁스 연구개발(R&D·6699억...",
+     "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148978635&call_from=naver_news",
+     "naver_link": "https://www.korea.kr/news/policyNewsView.do?newsId=148978635&call_from=naver_news",
+     "source": "정책브리핑",
+     "pub": "2026-12-23T16:42+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부는 내년 창업지원 예산 4조6943억원을 편성했으며, 공공기술 창업탐색 등 연구성과 창업을 지원한다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "내년 창업지원사업 예산 4조6943억원 '역대 최대'",
+       "source": "경상일보",
+       "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076087"
+      },
+      {
+       "title": "4조6943억원, 내년 '역대 최대' 창업지원 쏟아진다",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/future/2026/12/23/2026122310254576993"
+      },
+      {
+       "title": "내년 창업지원 예산 4조7000억원 규모…역대 최대",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026122311222747010"
+      }
+     ]
+    },
+    {
+     "title": "AI기본법 의무 구체화에 업계 '긍정'…“규제 유예 연장해야”",
+     "desc": "23일 업계에 따르면 과학기술정보통신부가 18일 공청회에서 공개한 AI기본법 제도개선 연구결과에 대해 기업 다수가 대체로 만족하는 것으로 나타났다. 기존 최소규제 기조가 유지되는 데다 의무와 규제 대상이...",
+     "link": "https://www.etnews.com/20261223000355",
+     "naver_link": "https://n.news.naver.com/mnews/article/030/0003500233?sid=105",
+     "source": "전자신문",
+     "pub": "2026-12-23T14:45+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부의 AI기본법 제도개선 연구결과에 대해 기업 다수가 대체로 긍정적으로 평가했다는 업계 반응을 전했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "[디깅노트] 피클에게 생각까지 위임하시겠습니까",
+       "source": "블로터",
+       "link": "https://www.bloter.net/news/articleView.html?idxno=681984"
+      }
+     ]
+    },
+    {
+     "title": "정부, '모두의 AI 성장사다리' 접점 늘린다…스마트폰 바이브코딩도 지...",
+     "desc": "배경훈 부총리 겸 과학기술정보통신부 장관은 23일 서울 중구 코리아나호텔에서 열린 '모두의 AI 성장사다리 성과보고회'에서 “(모두의 AI 성장사다리로) AI를 배우는 국민이 AI를 만드는 국민으로 성장했다”며...",
+     "link": "https://www.etnews.com/20261223000328",
+     "naver_link": "https://n.news.naver.com/mnews/article/030/0003500215?sid=105",
+     "source": "전자신문",
+     "pub": "2026-12-23T14:21+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부가 '모두의 AI 성장사다리' 성과보고회에서 주요 성과와 내년 사업 방향을 공유했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "‘모두의 AI 성장사다리’ 성과 공유…우수 개발팀에 1억원",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1730753/?sc=Naver"
+      },
+      {
+       "title": "사기 예방 AI도 직접 만든다…AI 배운 국민, 생활 속 아이디어 실현",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261223_0003920398"
+      },
+      {
+       "title": "국민이 직접 만든 AI…4개월간 2만 5천여 개 개발 착수",
+       "source": "KBS",
+       "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746145&ref=A"
+      },
+      {
+       "title": "국민이 직접 AI 개발…4개월간 프로젝트 2만5천여건 탄생",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261222171100017?input=1195m"
+      },
+      {
+       "title": "'모두의 AI 성장사다리' 출범 4개월…국민 주도 프로젝트 2만5000건 돌파",
+       "source": "디지털투데이",
+       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724740"
+      }
+     ]
+    },
+    {
+     "title": "광복 100년의 과학 청사진…'세포 회춘·동물과 대화' 30대 미래기술, 포...",
+     "desc": "과학기술정보통신부는 16일 '2045 과학기술 프론티어 전략위원회' 제4차 총괄위원회를 열고 '대한민국 2045 과학기술 프론티어 전략' 초안을 처음으로 공개했다. 지난 6월 배경훈 부총리 겸 과기정통부 장관과 이광형 KAIST...",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=99303",
+     "naver_link": "https://www.eroun.net/news/articleView.html?idxno=99303",
+     "source": "이로운넷",
+     "pub": "2026-12-23T10:56+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {
+      "유관기관동향": "4대 과학기술원"
+     },
+     "summary": "과기정통부가 '2045 과학기술 프론티어 전략' 초안을 처음 공개하고 30대 미래기술을 제시했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 544
+  },
+  "유관기관동향": {
+   "items": [
+    {
+     "title": "박현민 전 표준연 원장, 제7대 KIRD 원장 취임",
+     "desc": "쿠키뉴스=명정삼 기자 | 국가과학기술인력개발원(KIRD) 제7대 원장에 박현민 전 한국표준과학연구원장이 취임했다. KIRD는 박현민 신임 원장이 23일 취임식을 갖고 본격적인 업무에 들어갔다고 밝혔다. 박 원장은...",
+     "link": "https://www.kukinews.com/article/view/kuk202612230191?mtm_campaign=naver",
+     "naver_link": "https://www.kukinews.com/article/view/kuk202612230191?mtm_campaign=naver",
+     "source": "쿠키뉴스",
+     "pub": "2026-12-23T18:12+09:00",
+     "keyword": "KIRD",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {
+      "참고보도": "인재·채용"
+     },
+     "summary": "박현민 전 한국표준과학연구원장이 제7대 국가과학기술인력개발원(KIRD) 원장에 취임해 본격적인 업무에 들어갔다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "박현민 KIRD 원장 \"교육은 수단, 인재 성장과 국가 R&D 혁신이 핵심\"",
+       "source": "대덕넷",
+       "link": "http://www.hellodd.com/news/articleView.html?idxno=114340"
+      },
+      {
+       "title": "박현민 제7대 KIRD 원장 취임",
+       "source": "대전일보",
+       "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2322833"
+      },
+      {
+       "title": "박현민 KIRD 신임 원장 \"AI 시대, 과학기술인과 함께 성장\"",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261223_0003921569"
+      },
+      {
+       "title": "박현민 KIRD 원장 취임···\"AI 시대 과학기술인과 함께 성장\"",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=03371846645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "국가과학기술인력개발원 신임 원장에 박현민 전 표준연 원장",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10978087?ref=naver"
+      },
+      {
+       "title": "박현민 KIRD 원장 취임…20년만에 출연연 출신 진입",
+       "source": "지디넷코리아",
+       "link": "https://zdnet.co.kr/view/?no=20261223094717"
+      },
+      {
+       "title": "박현민 KIRD 신임 원장 취임…“과학기술 인재개발 국가 컨트롤타워 도...",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261223000099"
+      }
+     ]
+    },
+    {
+     "title": "출연연 우수기술, 딥테크 창업으로···키스트이노베이션·KST 협력",
+     "desc": "한국과학기술연구원(KIST)을 비롯한 정부출연연구기관과 대학의 우수 연구성과를 발굴하고, 이를 바탕으로 글로벌 경쟁력을 갖춘 딥테크 기업을 육성하기 위해 마련됐다. 양 기관은 키스트이노베이션의 KIST 기술 기반...",
+     "link": "http://www.hellodd.com/news/articleView.html?idxno=114343",
+     "naver_link": "http://www.hellodd.com/news/articleView.html?idxno=114343",
+     "source": "대덕넷",
+     "pub": "2026-12-23T17:54+09:00",
+     "keyword": "KIST",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "출연연 우수기술을 딥테크 창업으로 잇기 위해 키스트이노베이션과 KST가 협력한다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "과학도 안주가 된다···어른들 위한 과학 토크쇼 열렸다",
+     "desc": "[포스터=한국과학창의재단]맥주 한 잔을 앞에 두고 과학자와 이야기를 나눈다. 생명과학을 연구하며 겪은 인생의 전환점부터 원자로를 만드는 과정에서 만난 사람들까지. 평소 논문이나 뉴스에서는 접하기 어려웠던...",
+     "link": "http://www.hellodd.com/news/articleView.html?idxno=114339",
+     "naver_link": "http://www.hellodd.com/news/articleView.html?idxno=114339",
+     "source": "대덕넷",
+     "pub": "2026-12-23T17:54+09:00",
+     "keyword": "과학창의재단",
+     "section": "유관기관동향",
+     "sub": "한국과학창의재단",
+     "alt_sections": {},
+     "summary": "한국과학창의재단이 과학자와 대화하는 어른 대상 과학 토크쇼를 열었다. 과학자들의 연구 경험과 인생 이야기를 나누는 자리였다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "누리호 5차 발사·행성계 형성 원리…‘올해의 10대 과학기술 뉴스’",
+     "desc": "한국과학기술단체총연합회(과총)는 23일 ‘올해의 10대 과학기술 뉴스’를 발표했다. 과총은 과학기술에 대한 국민적 관심을 높이기 위해 2005년부터 해마다 10대 과학기술 뉴스를 선정하고 있다. 올해엔 2025년 12월~2026년...",
+     "link": "https://www.hani.co.kr/arti/science/science_general/1293360.html",
+     "naver_link": "https://n.news.naver.com/mnews/article/028/0002838235?sid=105",
+     "source": "한겨레",
+     "pub": "2026-12-23T16:02+09:00",
+     "keyword": "과총",
+     "section": "유관기관동향",
+     "sub": "과총·단체",
+     "alt_sections": {},
+     "summary": "과학기술단체총연합회(과총)가 올해의 10대 과학기술 뉴스를 발표했다. 누리호 5차 발사와 AI기본법 시행 등이 선정됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "누리호 5차 발사·AI기본법·PBS 폐지…과총, 올해 10대 과학기술 뉴스 ...",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026122316290823206"
+      },
+      {
+       "title": "누리호 5차·AI기본법 시행, 올해 10대 과학기술 뉴스 선정",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261223045200017?input=1195m"
+      },
+      {
+       "title": "로봇개·누리호·알츠하이머…과총, 국민이 뽑은 ‘10대 과학기술 뉴스...",
+       "source": "KBS",
+       "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746538&ref=A"
+      },
+      {
+       "title": "과총, 올해 10대 뉴스 '우주개발·AI전략·R&D혁신' 이슈",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612231519396542"
+      },
+      {
+       "title": "누리호·AI 기본법·마라톤 완주 로봇…올해 과학 뉴스 10선",
+       "source": "여성신문",
+       "link": "https://www.womennews.co.kr/news/articleView.html?idxno=286062"
+      },
+      {
+       "title": "로봇개·누리호·알츠하이머…국민이 뽑은 과학기술 10대뉴스에(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261223150600017?input=1195m"
+      },
+      {
+       "title": "사족보행로봇 마라톤 완주·국가 AI 전략…2026년 국내10대 과학기술 뉴...",
+       "source": "동아사이언스",
+       "link": "https://www.dongascience.com/news/view/81553"
+      },
+      {
+       "title": "누리호 5차 발사·AI 기본법 시행… 올해의 10대 과학기술 뉴스 선정",
+       "source": "조선비즈",
+       "link": "https://biz.chosun.com/science-chosun/science/2026/12/23/ISHKVVYYJVGGLP5O7UV6FLO4EY/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+      },
+      {
+       "title": "누리호 성공·AI 3강 시동·R&D 혁신…올해의 과학기술뉴스에",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261223000284"
+      },
+      {
+       "title": "우주·바이오·에너지·로봇 등 올해 과학 10대 뉴스는? [지금은 과학]",
+       "source": "아이뉴스24",
+       "link": "http://www.inews24.com/view/9991322"
+      },
+      {
+       "title": "누리호 5차 발사부터 국가 AI 전략까지…국민이 꼽은 '2026 과학기술 10대...",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261223_0003920367"
+      },
+      {
+       "title": "'누리호·AI기본법·R&D 혁신' 올해의 10대 과학뉴스는?",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/23/2026122315352291569"
+      },
+      {
+       "title": "누리호 5차 발사·AI 기본법·R&D 예타 폐지 등…올해 10대 과학·기술 뉴...",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2664552"
+      }
+     ]
+    },
+    {
+     "title": "에너지공대 이사회, 총장 후보 장길수 고려대 공과대학장 선출",
+     "desc": "3월부터 고려대 공과대학 전기전자공학부 교수로 재직해 왔다. 또한 미국 코넬대 방문 부교수, 고려대 공과대학 부학장 및 기획예산처장을 역임했으며, 현재 고려대 공과대학장, 한국공학한림원 정회원으로 활동하고 있다.",
+     "link": "https://www.news1.kr/local/gwangju-jeonnam/6396796",
+     "naver_link": "https://n.news.naver.com/mnews/article/421/0009362018?sid=102",
+     "source": "뉴스1",
+     "pub": "2026-12-23T15:38+09:00",
+     "keyword": "공학한림원",
+     "section": "유관기관동향",
+     "sub": "과학기술한림원",
+     "alt_sections": {},
+     "summary": "한국에너지공과대학교 이사회가 고려대 장길수 공과대학장을 총장 후보로 선출했다. 3년간 이어진 총장 공백 해소 절차가 진행된다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "한국에너지공대 총장 후보에 장길수 고려대 교수…3년 공백 해소 수순",
+       "source": "매일경제",
+       "link": "https://www.mk.co.kr/article/12241190"
+      }
+     ]
+    },
+    {
+     "title": "UNIST, 한국형 R&D 매니지먼트 핵심 수행역량 119개 도출",
+     "desc": "UNIST는 18일 울산 동구 타니베이 호텔에서 '2026년 UNIST 연구행정의 날'을 열고 연구행정 전문가 3명에게 인증서를 수여했다. 이날 행사에는 연구행정 담당자 등 120여 명이 참석했다. UNIST는 실무 경력 1년 이상...",
+     "link": "https://www.kyosu.net/news/articleView.html?idxno=214031",
+     "naver_link": "https://www.kyosu.net/news/articleView.html?idxno=214031",
+     "source": "교수신문",
+     "pub": "2026-12-23T11:40+09:00",
+     "keyword": "UNIST",
+     "section": "유관기관동향",
+     "sub": "4대 과학기술원",
+     "alt_sections": {},
+     "summary": "UNIST가 연구행정의 날 행사에서 한국형 R&D 매니지먼트 핵심 수행역량 119개를 도출했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "이종호·김동명 등 48명, 한국공학한림원 신입 정회원 선정",
+     "desc": "신입 일반회원에는 박상후 부산대 부총장, 권석준 성균관대 교수, 정우성 포항공과대(포스텍) 교수(한국과학창의재단 이사장), 신진우 한국과학기술원(KAIST) 교수 등이 포함됐다. 산업계에서는 한진만·이종명·박홍근...",
+     "link": "https://view.asiae.co.kr/article/2026122309202716068",
+     "naver_link": "https://n.news.naver.com/mnews/article/277/0005860160?sid=105",
+     "source": "아시아경제",
+     "pub": "2026-12-23T11:00+09:00",
+     "keyword": "KAIST",
+     "section": "유관기관동향",
+     "sub": "4대 과학기술원",
+     "alt_sections": {},
+     "summary": "한국공학한림원이 신입 정회원 48명을 선정했으며 일반회원에는 학계 인사들이 포함됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "에스이노베이션스 박경준 CTO, 2027년도 한국공학한림원 신입 일반회원...",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261223000426"
+      },
+      {
+       "title": "김동명 LG엔솔·남석우 삼성전자 사장, 공학한림원 정회원 선정",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/industry/2026/12/24/2026122308553667132"
+      },
+      {
+       "title": "김동명 LG에너지솔루션 사장, 한국공학한림원 정회원 선정",
+       "source": "아이뉴스24",
+       "link": "http://www.inews24.com/view/9991201"
+      },
+      {
+       "title": "[미리보는 이데일리 신문] 의사 눈치 보느라 퇴보한 원격진료",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=06094246645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "심플랫폼 임대근 대표, 한국공학한림원 신입회원 선정",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261223000878"
+      },
+      {
+       "title": "임대근 심플랫폼 대표, 한국공학한림원 신입 회원 선정",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=04204966645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      }
+     ]
+    },
+    {
+     "title": "한국연구재단, 부패방지·규범준수 국제표준 통합 인증 획득",
+     "desc": "중소벤처기업인증원, ISO 37001·37301 통합 인증 수여 전 부서 윤리 위험 평가·내부신고자 보호 강화 홍원화 이사장 “투명한 국가 R&D 생태계 조성” 한국연구재단이 부패방지와 규범준수에 관한 국제표준 통합 인증을...",
+     "link": "https://www.segye.com/newsView/20261223505022?OutUrl=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/022/0004185247?sid=102",
+     "source": "세계일보",
+     "pub": "2026-12-23T10:12+09:00",
+     "keyword": "한국연구재단",
+     "section": "유관기관동향",
+     "sub": "기타 유관기관",
+     "alt_sections": {},
+     "summary": "한국연구재단이 ISO 37001·37301 통합 인증을 취득했다. 홍원화 이사장은 투명한 국가 R&D 생태계 조성을 강조했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "한국연구재단, ‘부패방지·규범준수 경영’ 통합인증 첫 획득",
+       "source": "중앙일보",
+       "link": "https://www.joongang.co.kr/article/25490307"
+      },
+      {
+       "title": "한국연구재단, 'ISO 37001·37301' 통합 인증 최초 취득",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261223000407"
+      },
+      {
+       "title": "중소벤처기업인증원, 한국연구재단 ‘ISO 통합 인증’…글로벌 윤리경영...",
+       "source": "서울신문",
+       "link": "https://www.seoul.co.kr/news/society/2026/12/23/20261223500046?wlog_tag3=naver"
+      },
+      {
+       "title": "‘국가 연구개발 투명성 높인다’…한국연구재단, 국제표준 통합 인증",
+       "source": "문화일보",
+       "link": "https://www.munhwa.com/article/11640694?ref=naver"
+      }
+     ]
+    },
+    {
+     "title": "KAIST \"주도적 AI 활용과 결과의 타당성 검증에 초점 맞춘 교육 혁신\"",
+     "desc": "학생 스스로 생각하는 힘을 길러 AI를 활용해 인류가 난제를 풀어갈 수 있도록 교육과 평가 그리고 학생선발 전반을 혁신하겠다.\" 배충식 KAIST 총장이 교내 교육 혁신에 관한 의지를 피력했다. 23일 KAIST는 전날(22일)...",
+     "link": "https://view.asiae.co.kr/article/2026122308253819160",
+     "naver_link": "https://n.news.naver.com/mnews/article/277/0005859979?sid=102",
+     "source": "아시아경제",
+     "pub": "2026-12-23T08:25+09:00",
+     "keyword": "KAIST",
+     "section": "유관기관동향",
+     "sub": "4대 과학기술원",
+     "alt_sections": {},
+     "summary": "배충식 KAIST 총장이 교내 교육 혁신을 강조하며, AI 활용을 전제로 교육·평가·학생선발 전반을 혁신하겠다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "KAIST ‘AI 써도 되는 과제’ 따로 정한다…입시 개편도 검토",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1730946/?sc=Naver"
+      },
+      {
+       "title": "[사이언스 리포트] KIGAM '희토류 자립 첫걸음'· '테이프로 뗀 반도체'...",
+       "source": "뉴스웍스",
+       "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907778"
+      },
+      {
+       "title": "KAIST, 내년 봄학기부터 AI 활용 기준 도입…구술·토론 평가 확대 검토",
+       "source": "디지털투데이",
+       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724764"
+      },
+      {
+       "title": "AI 활용 어디까지?…KAIST, 수업·평가·학생선발 등 교육 전반 새로 설...",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/local/daejeon-chungnam/6395965"
+      },
+      {
+       "title": "KAIST, 수업·평가부터 학생 선발까지… AI 시대 대학 교육 다시 짠다",
+       "source": "한국대학신문",
+       "link": "https://news.unn.net/news/articleView.html?idxno=603121"
+      },
+      {
+       "title": "카이스트, AI 시대 맞춰 대학 교육·평가·학생 선발 혁신...2027년 봄학기...",
+       "source": "한국강사신문",
+       "link": "https://www.lecturernews.com/news/articleView.html?idxno=215843"
+      },
+      {
+       "title": "KAIST, AI시대 맞춰 교육·평가·학생선발 전면 개편",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261223_0003921082"
+      },
+      {
+       "title": "KAIST, AI 시대 평가위한 커리큘럼 개편 착수",
+       "source": "지디넷코리아",
+       "link": "https://zdnet.co.kr/view/?no=20261223194450"
+      },
+      {
+       "title": "KAIST, 'AI 네이티브' 교육 혁신 속도낸다...수업·평가부터 학생 선발까...",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261223000470"
+      },
+      {
+       "title": "KAIST, AI 시대 인재 양성 새 틀 짠다···정답 찾기 넘어 난제 해결로",
+       "source": "대덕넷",
+       "link": "http://www.hellodd.com/news/articleView.html?idxno=114341"
+      },
+      {
+       "title": "카이스트, 과제마다 AI 허용 범위 달라진다… 입시 방식도 변화 예상",
+       "source": "한국일보",
+       "link": "https://www.hankookilbo.com/news/article/A2026122314590001153?did=NA"
+      },
+      {
+       "title": "KAIST, 수업·평가 방식 전면 개편...AI가 낸 답 구술시험으로 검증",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20130337?ref=naver"
+      },
+      {
+       "title": "KAIST \"AI 시대 수업·평가방식·학생선발체계 재설계\"",
+       "source": "SBS",
+       "link": "https://biz.sbs.co.kr/article_hub/20000354647?division=NAVER"
+      },
+      {
+       "title": "KAIST \"AI 시대 맞는 수업·평가방식·학생선발체계 재설계\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261223099300063?input=1195m"
+      },
+      {
+       "title": "KAIST, AI 쓰는 과제·못 쓰는 과제 나눈다…평가·입시도 개편키로",
+       "source": "조선일보",
+       "link": "https://www.chosun.com/economy/science/2026/12/23/FNK7IBALQJHEXPOQEI7IH2YTRQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
+      }
+     ]
+    }
+   ],
+   "note": null,
+   "candidates": 517
+  },
+  "여성과학기술인": {
+   "items": [],
+   "note": null,
+   "candidates": 12
+  },
+  "참고보도": {
+   "items": [
+    {
+     "title": "한은→세종, 농협→전북, 코트라→부산…공공기관 174개 지방 이전(종합...",
+     "desc": "대전에는 한국과학기술연구원·국토교통과학기술진흥원·한국과학창의재단 등 과학기술·연구개발·창업·지식재산 분야 19개 기관이 옮겨간다. 충북에는 한국공항공사·한국철도기술연구원·국민체육진흥공단...",
+     "link": "https://www.yna.co.kr/view/AKR20261223050651001?input=1195m",
+     "naver_link": "https://n.news.naver.com/mnews/article/001/0016516354?sid=102",
+     "source": "연합뉴스",
+     "pub": "2026-12-23T11:55+09:00",
+     "keyword": "과학창의재단",
+     "section": "참고보도",
+     "sub": "기타 동향",
+     "alt_sections": {},
+     "summary": "한국은행 세종 이전, 농협 전북 이전 등 공공기관 174곳의 지방 이전이 발표됐다. 대전에는 한국과학기술연구원, 국토교통과학기술진흥원, 한국과학창의재단 등 19개 기관이 옮겨간다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "참고보도",
+     "related": [
+      {
+       "title": "대전·세종·충남에 공공기관 58곳 이전",
+       "source": "노컷뉴스",
+       "link": "https://www.nocutnews.co.kr/news/6625954?utm_source=naver&utm_medium=article&utm_campaign=20261223101401"
+      },
+      {
+       "title": "한국공항공사 청주·KIND 부산행…국토부 소관 14곳 지방 이전 [공공기관...",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2664408"
+      },
+      {
+       "title": "174개 공공기관 지방이전…대전 19개 기관 이전 과학수도 육성",
+       "source": "중도일보",
+       "link": "https://www.joongdo.co.kr/web/view.php?key=20261223010008205"
+      },
+      {
+       "title": "\"수도권 174개 공공기관 지방이전...한국은행 세종행\" [현장영상+]",
+       "source": "YTN",
+       "link": "https://www.ytn.co.kr/_ln/0101_202612231001130695"
+      },
+      {
+       "title": "한국은행 등 주요 기관 27곳 유치 세종시 ‘A+ ’",
+       "source": "부산일보",
+       "link": "https://www.busan.com/view/busan/view.php?code=2026122318250995037"
+      },
+      {
+       "title": "공공기관 174곳 지방으로…'5극3특' 본궤도",
+       "source": "뉴스토마토",
+       "link": "http://www.newstomato.com/ReadNews.aspx?no=1325257&inflow=N"
+      },
+      {
+       "title": "교육 관련 기관 줄줄이 지방 이전…\"우리가 왜...\" 부글부글",
+       "source": "에듀프레스",
+       "link": "https://www.edupress.kr/news/articleView.html?idxno=30779"
+      },
+      {
+       "title": "공공기관 2차 이전, 지역별 희비 엇갈려",
+       "source": "내일신문",
+       "link": "https://www.naeil.com/news/read/613432?ref=naver"
+      },
+      {
+       "title": "대전 혁신도시 지정 6년만에 공공기관 이전 가시화···허태정 시장 “...",
+       "source": "경향신문",
+       "link": "https://www.khan.co.kr/article/202612231300001"
+      },
+      {
+       "title": "174개 기관 지역이전…정부 \"한은 이전 검토 과정서 의견 제출\"",
+       "source": "한국일보",
+       "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7200256"
+      },
+      {
+       "title": "한은 가고 산은 남는다…174곳 지방 이전",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10978379?ref=naver"
+      },
+      {
+       "title": "한국은행 세종으로…정부, 공공기관 174곳 이전 발표",
+       "source": "프레시안",
+       "link": "https://www.pressian.com/pages/articles/2026122310531492700?utm_source=naver&utm_medium=search"
+      },
+      {
+       "title": "공공기관 174곳 지방으로…한국은행 '세종' 간다 [현장영상]",
+       "source": "MBN",
+       "link": "http://www.mbn.co.kr/pages/vod/programContents.php?progCode=683&menuCode=4385&bcastSeqNo=1436762"
+      },
+      {
+       "title": "세종에 금융정책·부산 무역·전북 농생명…공공기관 2차 이전",
+       "source": "SBS",
+       "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906319&plink=ORI&cooper=NAVER"
+      },
+      {
+       "title": "한은 세종 가고, 산은 서울 남는다…174개 기관 3.5만명 대이동",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10978322?ref=naver"
+      },
+      {
+       "title": "한은 세종으로, 농협 전북으로…공공기관 174개 지방 이전",
+       "source": "MBN",
+       "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005990152"
+      },
+      {
+       "title": "한은은 세종, 코트라는 부산으로…174개 공공기관 지방 이전",
+       "source": "뉴스웍스",
+       "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907804"
+      },
+      {
+       "title": "한은 세종·농협중앙회 전북·코트라 부산으로…공공기관 174곳 지방 이...",
+       "source": "IT조선",
+       "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004014"
+      },
+      {
+       "title": "한국은행 '세종'·농협 '전북'으로…공공기관 174개 지방이전",
+       "source": "연합뉴스TV",
+       "link": "http://www.yonhapnewstv.co.kr/news/AKR20261223103637Jrw"
+      },
+      {
+       "title": "[2차 공공기관 이전]한국은행→세종, 농협→전북, 수협→전남광주",
+       "source": "BBS",
+       "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126626"
+      },
+      {
+       "title": "한국은행, 예금보험공사, 한국공항공사, 한국지역난방공사 등 174개 공공...",
+       "source": "강원일보",
+       "link": "https://www.kwnews.co.kr/article/20261223500198"
+      },
+      {
+       "title": "한은→세종, 농협→전북, 코트라→부산…174개 공공기관 옮긴다",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/assembly/1293279.html"
+      },
+      {
+       "title": "한은 세종, 농협 전북 이전 등…공공기관 174개 지방으로",
+       "source": "한국경제",
+       "link": "https://www.hankyung.com/article/2026122372487"
+      },
+      {
+       "title": "한은 세종, 농협 전북 간다…공공기관 174곳 지방 이전",
+       "source": "동아일보",
+       "link": "https://www.donga.com/news/Politics/article/all/20261223/135252942/1"
+      },
+      {
+       "title": "한국은행, 세종으로 간다…‘3대 국책은행’ 산은·수은·기은, 금감원은...",
+       "source": "세계일보",
+       "link": "https://www.segye.com/newsView/20261223505033?OutUrl=naver"
+      },
+      {
+       "title": "한국은행 '세종'으로 간다…농협→전북, 코트라→부산",
+       "source": "한국경제TV",
+       "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230039&t=NN"
+      },
+      {
+       "title": "한국은행, 세종으로…산은·수은·기은 '3대 국책은행' 서울 잔류",
+       "source": "JTBC",
+       "link": "https://news.jtbc.co.kr/article/NB12334425?influxDiv=NAVER"
+      },
+      {
+       "title": "정부, 한은 세종 이전 발표... “추이 봐가며 추진”",
+       "source": "조선일보",
+       "link": "https://www.chosun.com/politics/blue_house/2026/12/23/4U2LR6EUXNGI3PQYLHL2BUX64I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
+      },
+      {
+       "title": "한은 세종·농협중앙회 전북으로…3대 국책은행·금감원 잔류",
+       "source": "한국일보",
+       "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7200192"
+      },
+      {
+       "title": "[속보]한국은행, 세종으로…수은·산은 서울 잔류",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20130069?ref=naver"
+      }
+     ],
+     "moved_from": "유관기관동향"
+    },
+    {
+     "title": "[기고]“무엇을 바꾸었는가” 묻는 사회…호주 성평등 40년의 교훈",
+     "desc": "약 600만명 노동자와 9000개 이상 사업체 데이터가 축적됐으며, 최근 호주의 성별 임금격차는 조사 이래 처음으로 20% 아래인 19.7%를 기록했다. 진전이 확인됐지만 과제도 드러났다. 2021년 법 검토 과정에서 ‘데이터...",
+     "link": "https://www.khan.co.kr/article/202612232007015",
+     "naver_link": "https://n.news.naver.com/mnews/article/032/0003490900?sid=110",
+     "source": "경향신문",
+     "pub": "2026-12-23T20:07+09:00",
+     "keyword": "성별 임금격차",
+     "section": "참고보도",
+     "sub": "다양성·포용",
+     "alt_sections": {},
+     "summary": "호주의 성평등 40년 정책을 되짚으며, 성별 임금격차가 19.7%로 조사 이래 처음 20% 아래로 내려왔다고 전했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "이전 노력 경영평가 반영… 통폐합 기관엔 임금 인센티브",
+     "desc": "23일 재정경제부에 따르면 공공기관운영위원회(공운위)는 전날 제14차 회의를 열고 이 같은 내용의 ‘2027년도 공기업·준정부기관 예산운용지침’과 ‘2027년도 공공기관 경영평가편람’, ‘공공기관 통합공시에 관한...",
+     "link": "https://www.kmib.co.kr/article/20261223501974",
+     "naver_link": "https://n.news.naver.com/mnews/article/005/0001893098?sid=101",
+     "source": "국민일보",
+     "pub": "2026-12-23T18:47+09:00",
+     "keyword": "공공기관+지침",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "2027년도 경영평가편람에 지방이전 노력을 혁신가점으로 반영하며, 통폐합 기관 임금 인센티브도 담겼다고 전했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "지방 이전 노력하는 공공기관, 내년 경영평가서 가점 받는다",
+       "source": "매일신문",
+       "link": "https://www.imaeil.com/page/view/2026122313513123555"
+      },
+      {
+       "title": "가족 함께 지방가면 월 최대 90만원…기관 이전 넘어 지역 정착 적극 유...",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10978416?ref=naver"
+      },
+      {
+       "title": "교통·의료 정주여건 갖추고 특별수당 지급…지역 정착 높인다",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026122310103965202"
+      },
+      {
+       "title": "내년부터 공공기관 경영평가 때 '지방이전 노력' 들여다본다",
+       "source": "국제신문",
+       "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261223.99099007656"
+      },
+      {
+       "title": "“가족 데리고 지방 가면 월 최대 90만원”…기관 이전 넘어 지역 정착...",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10978266?ref=naver"
+      }
+     ]
+    },
+    {
+     "title": "공공기관 총인건비, 내년 3.9% 인상",
+     "desc": "공공기관운영위원회는 지난 22일 제14차 회의를 열어 ‘2027년도 공기업·준정부기관 예산운용지침’을 심의·의결했다고 23일 밝혔다. 공운위는 내년 공공기관 총인건비 상승률을 공무원 처우 개선율과 같은 3.9%로...",
+     "link": "https://www.hankyung.com/article/2026122388101",
+     "naver_link": "https://n.news.naver.com/mnews/article/015/0005369129?sid=101",
+     "source": "한국경제",
+     "pub": "2026-12-23T17:58+09:00",
+     "keyword": "공공기관+지침",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "2027년도 공공기관 총인건비 인상률을 3.9%로 의결했으며, 통폐합 기관에 인센티브와 특별수당 지급 근거를 담았다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "내년 공공기관 총인건비 3.9% 상승… 무기계약 처우 개선",
+       "source": "서울신문",
+       "link": "https://www.seoul.co.kr/news/publicnews/policy_admin/public_org/2026/12/24/20261224010005?wlog_tag3=naver"
+      },
+      {
+       "title": "내년 공공기관 총인건비 3.9% 인상 … 통폐합 직원에 최대 480만원 특별...",
+       "source": "뉴데일리경제",
+       "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/23/2026122350244.html"
+      },
+      {
+       "title": "통폐합엔 수당, 지방이전엔 가점…공운위 첫 회의",
+       "source": "아이뉴스24",
+       "link": "http://www.inews24.com/view/9991340"
+      },
+      {
+       "title": "공공기관 총인건비 3.9% 인상…통폐합·기능개혁에 인건비 인센티브",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/economy/economy_general/1293306.html"
+      },
+      {
+       "title": "공공기관 월급 내년 3.9% 오른다",
+       "source": "한국경제",
+       "link": "https://magazine.hankyung.com/business/article/202612237523b"
+      },
+      {
+       "title": "내년 공공기관 인건비 3.9% 인상… 통폐합 기관 직원 최대 480만원 수당",
+       "source": "조선비즈",
+       "link": "https://biz.chosun.com/policy/policy_sub/2026/12/23/5QJRG4HI3JAMBHN42NABCYF5FI/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+      },
+      {
+       "title": "내년 공공기관 총인건비 3.9% 인상…통폐합 직원엔 최대 480만원",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20130139?ref=naver"
+      },
+      {
+       "title": "내년 공공기관 총인건비 3.9%↑...통폐합 2년간 월20만 원 수당",
+       "source": "YTN",
+       "link": "https://www.ytn.co.kr/_ln/0102_202612231047390535"
+      },
+      {
+       "title": "통폐합·지방이전 공공기관 직원당 최대 480만원 특별수당…총인건비 인...",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612231028356179"
+      },
+      {
+       "title": "내년 공공기관 총인건비 3.9%↑…통폐합 직원 최대 480만 원 수당",
+       "source": "SBS",
+       "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906132&plink=ORI&cooper=NAVER"
+      },
+      {
+       "title": "통폐합 앞당긴 공공기관 인건비 5.9% 인상…직원에 최대 480만원 수당",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261223000408"
+      },
+      {
+       "title": "공공기관 통폐합 땐 수당 480만원에 총인건비 최대 5.9%↑…지방이전엔...",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10978156?ref=naver"
+      },
+      {
+       "title": "통폐합 공공기관 인건비 최대 5.9% 인상…직원엔 480만원 특별수당(종합...",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026122310154495556"
+      },
+      {
+       "title": "공공기관 내년 임금 3.9%↑…저임금기관 추가 인상·무기계약직 복지 확...",
+       "source": "노컷뉴스",
+       "link": "https://www.nocutnews.co.kr/news/6625942?utm_source=naver&utm_medium=article&utm_campaign=20261223100900"
+      },
+      {
+       "title": "내년 공공기관 총인건비 3.9% 인상…통폐합·지방이전 인센티브 강화",
+       "source": "아주경제",
+       "link": "https://www.ajunews.com/view/20261223084946278"
+      },
+      {
+       "title": "통폐합하면 임금 더 올려준다…공공기관 최대 5.9% 인상",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026122309560455086"
+      },
+      {
+       "title": "내년 공공기관 총인건비 3.9% 오른다…임금 낮은 기관은 더 높게",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1730927/?sc=Naver"
+      },
+      {
+       "title": "내년 공공기관 총인건비 3.9% 인상…지방 이전 노력에 경평 가점",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/economy/trend/6395962"
+      },
+      {
+       "title": "내년 공공기관 총인건비 인상률 3.9%…통폐합시 최고 2%p 인센티브",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261223_0003920505"
+      },
+      {
+       "title": "내년 공공기관 총인건비 3.9%↑…통폐합 특별수당 20만원",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/economy/2026/12/23/2026122308282929504"
+      },
+      {
+       "title": "공공기관 총인건비 3.9%인상…무기계약직·육아지원 처우개선 확대",
+       "source": "BBS",
+       "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126607"
+      }
+     ]
+    },
+    {
+     "title": "국민연금 직원이 폭로한 지방 이전 11년 현실 \"본사 발령이 형벌 됐다\"",
+     "desc": "“공공기관 지방 이전하면 생기는 일? 우리 회사가 딱 이 케이스인데, 본사 발령이 형벌이 됐습니다.”... 그 이유는 국민연금공단 내부 지침상 조기 승진하면 바로 본사 발령 명단에 들어가는데, 승진으로 오르는 연봉보다...",
+     "link": "https://realty.chosun.com/site/data/html_dir/2026/12/23/2026122301973.html",
+     "naver_link": "https://realty.chosun.com/site/data/html_dir/2026/12/23/2026122301973.html",
+     "source": "조선일보",
+     "pub": "2026-12-23T14:58+09:00",
+     "keyword": "공공기관+지침",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "국민연금공단 직원이 지방 이전 11년의 현실을 폭로하며, 조기 승진자의 본사 발령 등 내부 지침의 부작용을 전했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "공공기관 174곳 지방이전…내년 하반기부터 혁신도시·세종으로",
+     "desc": "공공기관 기능개혁에 따른 통폐합 계획과 지방정부 유치 수요, 이전기관 희망지역도 배치에 반영했다. 다만 관리 대상시설과 가까워야 하거나 핵심 유관기관과의 집적 효과가 큰 경우 등 입지 적합성이 현저히 높으면...",
+     "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148978617&call_from=naver_news",
+     "naver_link": "https://www.korea.kr/news/policyNewsView.do?newsId=148978617&call_from=naver_news",
+     "source": "정책브리핑",
+     "pub": "2026-12-23T14:50+09:00",
+     "keyword": "공공기관+통폐합",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "정부가 공공기관 174곳의 지방이전 계획을 발표하고, 내년 하반기부터 혁신도시·세종으로 순차 이전한다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "집값 뛰고 지방은 텅텅…7.5만명·연 64조원 투자 지방으로 옮긴다",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/estate/2026/12/24/2026122313415852868"
+      },
+      {
+       "title": "174개 공공기관 지방으로 옮긴다",
+       "source": "내일신문",
+       "link": "https://www.naeil.com/news/read/613445?ref=naver"
+      },
+      {
+       "title": "문화예술·학술 기관도 대거 지방이전…전남광주·대전·세종 분산",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261223077000005?input=1195m"
+      },
+      {
+       "title": "한은→세종, 농협→전북, 마사회→영천.. '174개' 2차 공공기관 이전 발...",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612230954524293"
+      },
+      {
+       "title": "농협중앙회 전북으로, 수협중앙회 전남광주로…공공기관 2차 이전 윤곽",
+       "source": "SBS",
+       "link": "https://biz.sbs.co.kr/article_hub/20000354573?division=NAVER"
+      }
+     ]
+    }
+   ],
+   "note": null,
+   "candidates": 180
+  },
+  "기고칼럼": {
+   "items": [],
+   "note": null,
+   "candidates": 15
+  }
+ }
+}

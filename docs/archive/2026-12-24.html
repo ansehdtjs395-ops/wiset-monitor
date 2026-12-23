@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<title>주요 언론보도 · 12/24(목)</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2e3192">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="WISET 언론">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<style>
+:root {
+  --bg: #f6f7fb; --card: #ffffff; --text: #1d1f2a; --muted: #5f6475; --line: #e3e5ee;
+  --brand: #2e3192; --brand-soft: #eceefc; --link: #1f2a9c; --mark: #fff1a8;
+  --wiset: #6b2fa0; --wiset-soft: #f5eefc; --hi: #c2410c; --mid: #1d4ed8; --lo: #6b7280;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #14151c; --card: #1d1f29; --text: #e9eaf1; --muted: #a3a8ba; --line: #2e3140;
+    --brand: #9fa6ff; --brand-soft: #262a46; --link: #b5bbff; --mark: #5c4b00;
+    --wiset: #d4a8ff; --wiset-soft: #2c2140; --hi: #fb923c; --mid: #93b4ff; --lo: #9ca3af;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 64px; }
+body { margin: 0; background: var(--bg); color: var(--text); font-size: 16px; line-height: 1.6;
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+  overflow-wrap: anywhere; word-break: keep-all; }
+a { color: var(--link); }
+mark { background: var(--mark); color: inherit; padding: 0 2px; border-radius: 3px; }
+.wrap { max-width: 820px; margin: 0 auto; padding: 0 16px; }
+header.top { background: var(--brand); color: #fff; padding: 20px 0 16px; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) header.top { background: #23266b; } }
+header.top h1 { margin: 0; font-size: 24px; letter-spacing: -0.02em; }
+header.top .date { font-size: 17px; font-weight: 600; margin-top: 2px; }
+header.top .meta { margin-top: 8px; font-size: 15px; opacity: .92; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+header.top a { color: #fff; }
+.print-only { display: none; }
+footer { color: var(--muted); font-size: 14px; padding: 24px 0 40px; }
+footer a { color: var(--muted); }
+@media print {
+  :root { --bg: #fff; --card: #fff; --text: #000; --muted: #444; --line: #ccc; --mark: #fff1a8; }
+  body { font-size: 11pt; }
+  .no-print { display: none !important; }
+  .print-only { display: block; }
+  header.top { background: none !important; color: #000; padding: 0 0 8px; border-bottom: 2px solid #000; }
+  header.top a { color: #000; text-decoration: none; }
+  a { color: #000; text-decoration: none; }
+  .wrap { max-width: none; padding: 0; }
+}
+</style><style>
+nav.tabs { position: sticky; top: 0; z-index: 10; background: var(--card); border-bottom: 1px solid var(--line);
+  box-shadow: 0 1px 4px rgba(0,0,0,.04); }
+nav.tabs .wrap { display: flex; gap: 6px; overflow-x: auto; padding-top: 8px; padding-bottom: 8px;
+  scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+nav.tabs .wrap::-webkit-scrollbar { display: none; }
+nav.tabs a { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px;
+  border-radius: 999px; background: var(--brand-soft); color: var(--brand); text-decoration: none; font-size: 15px;
+  font-weight: 600; white-space: nowrap; }
+nav.tabs a .n { font-size: 13px; font-weight: 700; opacity: .8; }
+nav.tabs a.wiset { background: var(--wiset-soft); color: var(--wiset); }
+nav.tabs a.empty { opacity: .55; }
+nav.tabs .tools { margin-left: auto; padding-left: 6px; display: flex; gap: 6px; }
+nav.tabs button { min-height: 40px; padding: 0 12px; border: 1px solid var(--line); border-radius: 999px;
+  background: var(--card); color: var(--muted); font: inherit; font-size: 14px; cursor: pointer; white-space: nowrap; }
+main { padding: 16px 0 8px; }
+section.sec { background: var(--card); border: 1px solid var(--line); border-radius: 14px; margin: 0 0 14px; overflow: hidden; }
+section.sec.wiset { border: 2px solid var(--wiset); }
+section.sec > details > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 10px;
+  padding: 14px 16px; min-height: 52px; }
+section.sec > details > summary::-webkit-details-marker { display: none; }
+section.sec > details > summary h2 { margin: 0; font-size: 19px; letter-spacing: -0.01em; }
+section.sec > details > summary .cnt { color: var(--muted); font-size: 15px; }
+section.sec > details > summary .chev { margin-left: auto; color: var(--muted); transition: transform .15s; font-size: 14px; }
+section.sec > details:not([open]) > summary .chev { transform: rotate(-90deg); }
+section.sec.wiset > details > summary { background: var(--wiset-soft); }
+section.sec.wiset h2 { color: var(--wiset); }
+.note { margin: 0 16px 12px; padding: 10px 12px; border-radius: 10px; background: #fff4e5; color: #8a4b00; font-size: 15px; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .note { background: #3a2a12; color: #ffcf8a; } }
+.empty-msg { margin: 0; padding: 4px 16px 16px; color: var(--muted); font-size: 15px; }
+ol.items { list-style: none; margin: 0; padding: 0; }
+li.item { padding: 14px 16px 16px; border-top: 1px solid var(--line); }
+.item .title { font-size: 17px; font-weight: 700; line-height: 1.5; margin: 0; }
+.item .title a { text-decoration: none; display: inline; }
+.item .title a:hover { text-decoration: underline; }
+.item .src { color: var(--muted); font-weight: 600; }
+.item .summary { margin: 6px 0 0; font-size: 16px; }
+.item .meta { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; font-size: 14px; color: var(--muted); }
+.imp { font-weight: 700; letter-spacing: 1px; }
+.imp.h { color: var(--hi); } .imp.m { color: var(--mid); } .imp.l { color: var(--lo); }
+.imp small { font-weight: 600; letter-spacing: 0; margin-left: 2px; }
+.author { color: var(--text); font-weight: 600; }
+.sub { border: 1px solid var(--line); border-radius: 6px; padding: 0 6px; }
+details.rel { margin-top: 8px; font-size: 15px; }
+details.rel summary { cursor: pointer; color: var(--link); min-height: 32px; display: inline-flex; align-items: center; }
+details.rel ul { margin: 4px 0 0; padding-left: 18px; }
+details.rel li { margin: 4px 0; }
+@media (min-width: 900px) {
+  header.top h1 { font-size: 28px; }
+  .item .title { font-size: 18px; }
+}
+@media print {
+  section.sec { border: none; border-radius: 0; margin: 0 0 10pt; break-inside: auto; }
+  section.sec.wiset { border: none; }
+  section.sec > details > summary { padding: 6pt 0; min-height: 0; border-bottom: 1px solid #000; background: none !important; }
+  section.sec > details > summary h2 { font-size: 13pt; color: #000 !important; }
+  section.sec > details > summary h2::before { content: "◆ "; }
+  .chev, details.rel { display: none; }
+  li.item { padding: 5pt 0; border-top: none; break-inside: avoid; }
+  .item .title { font-size: 11pt; }
+  .item .summary { font-size: 10pt; margin-top: 1pt; }
+  .item .meta { font-size: 9pt; margin-top: 2pt; }
+  .note { background: none; border: 1px solid #999; color: #000; }
+  .empty-msg { display: none; }
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>주요 언론보도</h1>
+    <div class="date">2026년 12월 24일 목요일</div>
+    <div class="meta">
+      <span>수집 기간 12/23(수) 07:30 ~ 12/24(목) 07:30</span>
+      <span>총 28건</span>
+      <a class="no-print" href="../archive/">지난 리포트 ›</a>
+    </div>
+    <div class="print-only" style="font-size:9pt;margin-top:4pt">한국여성과학기술인육성재단 대외협력홍보팀 · AI 자동 선별·요약</div>
+  </div>
+</header>
+
+<nav class="tabs no-print" aria-label="섹션 바로가기">
+  <div class="wrap">
+    <a href="#s1" class="wiset ">WISET<span class="n">3</span></a>
+    <a href="#s2" class=" ">정부정책<span class="n">10</span></a>
+    <a href="#s3" class=" ">유관기관<span class="n">9</span></a>
+    <a href="#s4" class=" empty">여성과기인<span class="n">0</span></a>
+    <a href="#s5" class=" ">참고보도<span class="n">6</span></a>
+    <a href="#s6" class=" empty">기고칼럼<span class="n">0</span></a>
+    <span class="tools">
+      <button type="button" id="toggleAll">모두 접기</button>
+      <button type="button" onclick="window.print()">인쇄</button>
+    </span>
+  </div>
+</nav>
+
+<main class="wrap">
+  <section class="sec wiset" id="s1">
+    <details open>
+      <summary><h2>WISET 직접 언급</h2><span class="cnt">3건</span><span class="chev" aria-hidden="true">▼</span></summary>
+      <ol class="items">
+        <li class="item">
+          <p class="title"><span class="src">(동아사이언스)</span> <a href="https://www.dongascience.com/news/view/81556" target="_blank" rel="noopener">[올해의 여성과학자, 그 후] ③&#34;상 받고 애국자 됐다&#34;…신약 개발 후배...</a></p>
+<p class="summary">동아사이언스가 <mark>한국여성과학기술인육성재단</mark>(<mark>WISET</mark>)과 함께 역대 올해의 여성과학자 수상자들의 연구 현장과 이후 행보를 추적하는 기획 기사다.</p>          <div class="meta">
+            <span class="imp h" title="중요도">★★★<small>즉시 대응</small></span>
+            <span class="sub">WISET 관련</span>
+          </div>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(뉴스1)</span> <a href="https://www.news1.kr/it-science/general-science/6396265" target="_blank" rel="noopener">과기정통부 산하 14개 기관, 대전·대구·충북·경북·전북 이전</a></p>
+<p class="summary">과기정통부 산하 14개 기관을 대전·대구·충북·경북·전북 등으로 이전하는 계획을 전했으며, <mark>한국여성과학기술인육성재단</mark>도 대전 이전 대상에 포함됐다.</p>          <div class="meta">
+            <span class="imp h" title="중요도">★★★<small>즉시 대응</small></span>
+            <span class="sub">WISET 관련</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 58건</summary>
+            <ul>
+<li>(대전일보) <a href="https://www.daejonilbo.com/news/articleView.html?idxno=2322899" target="_blank" rel="noopener">충청권에 74개 기관 이전…행정·과학·국방·항공기관 새 둥지</a></li><li>(동아사이언스) <a href="https://www.dongascience.com/news/view/81557" target="_blank" rel="noopener">과학기술분야 출연연 4곳 지방이전…&#34;KIST는 단계적 추진&#34;</a></li><li>(ccdailynews.com) <a href="https://www.ccdailynews.com/news/articleView.html?idxno=2458325" target="_blank" rel="noopener">충청지역, 2차 공공기관 이전 대상 74곳 유치</a></li><li>(뉴스1) <a href="https://www.news1.kr/it-science/general-science/6396942" target="_blank" rel="noopener">60년만에 대전행 KIST·세종행 방미심위…갑작스런 이전에 &#39;술렁&#39;</a></li><li>(중도일보) <a href="https://www.joongdo.co.kr/web/view.php?key=20261223010008380" target="_blank" rel="noopener">대전, 공공기관 19곳 유치 쾌거… 미래 성장동력 확보</a></li><li>(여성신문) <a href="https://www.womennews.co.kr/news/articleView.html?idxno=286038" target="_blank" rel="noopener">공공기관 174곳 지방 이전… 여성·성평등·가족 기관 10곳 어디로?</a></li><li>(교수신문) <a href="https://www.kyosu.net/news/articleView.html?idxno=214129" target="_blank" rel="noopener">서울대·한예종은 남고 한중연은 전남광주로 통합 추진…학계 45곳 &#34;재검...</a></li><li>(chungnamilbo.co.kr) <a href="http://www.chungnamilbo.co.kr/news/articleView.html?idxno=928743" target="_blank" rel="noopener">허태정 시장 &#34;19개 공공기관 대전 이전, 대한민국 혁신성장 거점 도약 전...</a></li><li>(ccdn.co.kr) <a href="https://www.ccdn.co.kr/news/articleView.html?idxno=1119577" target="_blank" rel="noopener">[공공기관 이전] 조승래 의원, 19곳 대전 이전 환영…&#34;과학수도 도약 전...</a></li><li>(프레시안) <a href="https://www.pressian.com/pages/articles/2026122311432168090?utm_source=naver&amp;utm_medium=search" target="_blank" rel="noopener">2차 공공기관 19곳·4000명 대전 이전 확정…혁신도시 지정 6년 만에 본...</a></li><li>(뉴데일리) <a href="https://cc.newdaily.co.kr/site/data/html/2026/12/23/2026122350229.html" target="_blank" rel="noopener">&#34;충북·충남 제치고 19개 공공기관 한보따리 유치한 대전&#34;… 허태정 시장...</a></li><li>(디지털타임스) <a href="https://www.dt.co.kr/article/12102158?ref=naver" target="_blank" rel="noopener">KIST 등 9개 기관, 대전 이전…명실상부 ‘과학수도’ 도약</a></li><li>(newsian.co.kr) <a href="https://www.newsian.co.kr/news/articleView.html?idxno=103735" target="_blank" rel="noopener">[종합] 공공기관 174곳 지방 이전 확정…3만5000명 이동, 최대 2510만원 ...</a></li><li>(브레이크뉴스) <a href="http://www.breaknews.com/1263231" target="_blank" rel="noopener">[전문] 2차 공공기관 지방이전 174곳 및 배치 지역</a></li><li>(mygoyang.com) <a href="http://www.mygoyang.com/news/articleView.html?idxno=91822" target="_blank" rel="noopener">한국건설기술연구원 대전 이전 확정, 고양시 어쩌나</a></li><li>외 43건</li>            </ul>
+          </details>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(womentimes.co.kr)</span> <a href="https://www.womentimes.co.kr/news/articleView.html?idxno=109109" target="_blank" rel="noopener">[영화 속 그녀들, 세상을 바꾸다] ⑤&#34;우리가 계산한 궤적이 우주를 움직...</a></p>
+<p class="summary">과기정통부와 <mark>한국여성과학기술인육성재단</mark>이 올해 3월 발표한 2024년도 <mark>여성과학기술인</mark>력 활용 실태조사를 인용해 연구개발 인력 중 여성 비중이 23.7%라고 전했다.</p>          <div class="meta">
+            <span class="imp m" title="중요도">★★☆<small>업무 참고</small></span>
+            <span class="sub">WISET 관련</span>
+          </div>
+        </li>
+      </ol>
+    </details>
+  </section>
+  <section class="sec " id="s2">
+    <details open>
+      <summary><h2>정부정책동향</h2><span class="cnt">10건</span><span class="chev" aria-hidden="true">▼</span></summary>
+      <ol class="items">
+        <li class="item">
+          <p class="title"><span class="src">(농민신문)</span> <a href="https://www.nongmin.com/article/20261223500500" target="_blank" rel="noopener">내년 서민금융 3조7400억 투입…‘농민 육아수당’ 하반기 도입</a></p>
+<p class="summary">고용노동부는 육아휴직급여를 받지 못하는 1인 자영업자와 프리랜서 등에게 6월부터 1인당 최대 150만원의 육아수당을 지급할 계획이라고 밝혔다.</p>          <div class="meta">
+            <span class="imp m" title="중요도">★★☆<small>업무 참고</small></span>
+            <span class="sub">고용노동부</span>
+          </div>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(한겨레)</span> <a href="https://www.hani.co.kr/arti/society/labor/1293386.html" target="_blank" rel="noopener">“AI 활용·산재 승인서 ‘성별 격차’ 개선해야”…노동부 양평위 권고</a></p>
+<p class="summary">고용노동부 양성평등위원회는 AI 활용과 산업안전 정책에 성별 격차를 반영하라고 권고했다. 인공지능 노동시장 변화가 성별로 다르게 나타날 수 있다는 점을 짚었다.</p>          <div class="meta">
+            <span class="imp m" title="중요도">★★☆<small>업무 참고</small></span>
+            <span class="sub">고용노동부</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 9건</summary>
+            <ul>
+<li>(국민일보) <a href="https://www.kmib.co.kr/article/20261223501022" target="_blank" rel="noopener">AI가 ‘성차별’도 배웠다…노동부 양성평등위 “최종 판단은 인간이 해...</a></li><li>(한국경제) <a href="https://magazine.hankyung.com/business/article/202612238600b" target="_blank" rel="noopener">&#34;AI인사평가, 성차별 발생할수도…최종 결정은 사람이 해야&#34;</a></li><li>(이투데이) <a href="https://www.etoday.co.kr/news/view/2664748" target="_blank" rel="noopener">&#34;AI 인사평가 성차별 우려⋯사람 주도로&#34;⋯노동부 양성평등위 정책 제언</a></li><li>(중앙일보) <a href="https://www.joongang.co.kr/article/25490262" target="_blank" rel="noopener">노동부 양성평등위 “AI가 채용·인사 평가 맡으면 성차별 위험”</a></li><li>(아주경제) <a href="https://www.ajunews.com/view/20261223153158888" target="_blank" rel="noopener">노동부 양성평등위, AI 전환·산업안전에 &#39;성인지 관점&#39; 정책 제언</a></li><li>(노컷뉴스) <a href="https://www.nocutnews.co.kr/news/6626222?utm_source=naver&amp;utm_medium=article&amp;utm_campaign=20261223160103" target="_blank" rel="noopener">&#34;AI 인사평가, 사람 빠지면 성차별 위험&#34;…정부 자문위 제언</a></li><li>(뉴스핌) <a href="https://www.newspim.com/news/view/20261223001071" target="_blank" rel="noopener">노동부 양평위 &#34;AI전환·산업안전보건 정책에 성인지적 관점 필요&#34;</a></li><li>(뉴스1) <a href="https://www.news1.kr/economy/employment-labor/6396678" target="_blank" rel="noopener">AI 채용·인사 성차별 금지 원칙 설정…노동부 양성평등위 첫 제언</a></li><li>(뉴시스) <a href="https://www.newsis.com/view/NISX20261223_0003921451" target="_blank" rel="noopener">&#34;채용에 AI 써도 결정은 사람이&#34;…노동부 양성평등위 제언</a></li>            </ul>
+          </details>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(SBS)</span> <a href="https://news.sbs.co.kr/news/endPage.do?news_id=N1008906573&amp;plink=ORI&amp;cooper=NAVER" target="_blank" rel="noopener">청년 여성 경력 유지 지원 강화…직장 내 스토킹 대응체계 개선</a></p>
+<p class="summary"><mark>성평등가족부</mark>가 지역 청년 여성의 경력 유지 지원을 강화하고 직장 내 스토킹 실태조사와 피해자 보호 체계를 보완하기로 했다.</p>          <div class="meta">
+            <span class="imp m" title="중요도">★★☆<small>업무 참고</small></span>
+            <span class="sub">성평등가족부·여성가족부</span>
+          </div>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(연합뉴스)</span> <a href="https://www.yna.co.kr/view/AKR20261223086300001?input=1195m" target="_blank" rel="noopener">&#39;균형발전&#39; 앞세워 공공기관 절반 지방으로…일각 반발도 고려</a></p>
+<p class="summary">정부가 <mark>성평등가족부</mark> 등 공공기관 절반가량을 지방으로 옮기는 2차 공공기관 지방이전 계획을 구체화했다. 노동계의 반발도 이어지고 있다.</p>          <div class="meta">
+            <span class="imp m" title="중요도">★★☆<small>업무 참고</small></span>
+            <span class="sub">성평등가족부·여성가족부</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 28건</summary>
+            <ul>
+<li>(뉴시스) <a href="https://www.newsis.com/view/NISX20261223_0003920852" target="_blank" rel="noopener">성평등부 세종 이전에 산하 5곳도 충청권으로[공공기관 이전]</a></li><li>(뉴시스) <a href="https://www.newsis.com/view/NISX20261223_0003921929" target="_blank" rel="noopener">정부와 &#39;전면전&#39; 선포한 한은 노조…사상 초유 총파업 가나</a></li><li>(머니투데이) <a href="https://www.mt.co.kr/estate/2026/12/24/2026122317510771131" target="_blank" rel="noopener">수도권 쏠림, 지방은 텅텅...&#34;더 이상 못 미뤄&#34; 지방 가는 174개 공공기관</a></li><li>(뉴시스) <a href="https://www.newsis.com/view/NISX20261223_0003922012" target="_blank" rel="noopener">노동장관, 공공기관 지방이전에 &#34;노정 대화 창구될 것&#34;</a></li><li>(대전일보) <a href="https://www.daejonilbo.com/news/articleView.html?idxno=2322930" target="_blank" rel="noopener">균형발전과 엇가는 한은 노조…세종 이전에 삭발까지</a></li><li>(경향신문) <a href="https://www.khan.co.kr/article/202612232015001" target="_blank" rel="noopener">김영훈 노동장관 “공공기관 지방이전 노정 소통할 것…부처별 전담감...</a></li><li>(이투데이) <a href="https://www.etoday.co.kr/news/view/2664810" target="_blank" rel="noopener">김영훈 노동장관 “공공기관 지방 이전, 부처별 전담 노동감독관 배치”...</a></li><li>(연합뉴스) <a href="https://www.yna.co.kr/view/AKR20261223172300530?input=1195m" target="_blank" rel="noopener">노동장관 &#34;공공기관 지방이전 노정소통…부처별 전담감독관 배치&#34;</a></li><li>(한겨레) <a href="https://www.hani.co.kr/arti/society/labor/1293416.html" target="_blank" rel="noopener">김영훈, 공공기관 이전에 “노동자 희생 강요 못해…최선 다해 대화”</a></li><li>(세계일보) <a href="https://www.segye.com/newsView/20261223516144?OutUrl=naver" target="_blank" rel="noopener">한은 노조, 삭발식에 총파업·법적대응 예고… “정부와 전면전” [2차 ...</a></li><li>(뉴스1) <a href="https://www.news1.kr/economy/employment-labor/6397147" target="_blank" rel="noopener">공공기관 174곳 이전 반발…김영훈 장관 &#34;노정 가교로 갈등 조율&#34;</a></li><li>(SBS) <a href="https://biz.sbs.co.kr/article_hub/20000354699?division=NAVER" target="_blank" rel="noopener">공공기관 이전 속도전에 파업 불씨…배치전환 구체화땐 교섭대상</a></li><li>(매일경제) <a href="http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&amp;news_seq_no=5237941" target="_blank" rel="noopener">지방 이전에 &#39;파업&#39; 만지작…노란봉투법 상 쟁의대상 될수도</a></li><li>(머니투데이) <a href="https://www.mt.co.kr/finance/2026/12/24/2026122314413479571" target="_blank" rel="noopener">&#39;세종행&#39; 예보 &#34;선정 기준 공개&#34; 촉구...&#39;잔류&#39; 국책은행, 안도</a></li><li>(아주경제) <a href="https://www.ajunews.com/view/20261223144019554" target="_blank" rel="noopener">[2차 공공기관 지방 이전] 한은·농수협 지방이전 반발…형평성 논란에...</a></li><li>외 13건</li>            </ul>
+          </details>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(한겨레)</span> <a href="https://www.hani.co.kr/arti/society/women/1293317.html" target="_blank" rel="noopener">‘성별 고용 격차’ 반영 못하는 지역 일자리정책…성평등부, 개선 권고</a></p>
+<p class="summary"><mark>성평등가족부</mark>는 지난해 특정성별영향평가를 실시한 주요 정책 4건의 소관 부처와 지방정부에 개선을 권고했다고 밝혔다. 지역 일자리정책의 성별 격차 반영이 핵심이다.</p>          <div class="meta">
+            <span class="imp m" title="중요도">★★☆<small>업무 참고</small></span>
+            <span class="sub">성평등가족부·여성가족부</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 6건</summary>
+            <ul>
+<li>(노컷뉴스) <a href="https://www.nocutnews.co.kr/news/6626106?utm_source=naver&amp;utm_medium=article&amp;utm_campaign=20261223120103" target="_blank" rel="noopener">&#34;일터 위험성 평가에 성별 고려해야&#34;…스토킹 대응도 강화</a></li><li>(한국일보) <a href="https://www.hankookilbo.com/news/article/A2026122310260004634?did=NA" target="_blank" rel="noopener">여성 건강사업은 임신·출산기에만?... 청년 일자리 정책도 &#39;성별 격차&#39;</a></li><li>(뉴스1) <a href="https://www.news1.kr/society/women-family/6396220" target="_blank" rel="noopener">비수도권 떠나는 청년 여성…성평등부, 지역 일자리 사업 개선 권고</a></li><li>(뉴시스) <a href="https://www.newsis.com/view/NISX20261223_0003920614" target="_blank" rel="noopener">&#34;위험성평가에 성별 특성 반영&#34;…성평등부, 4개 정책 개선 권고</a></li><li>(경향신문) <a href="https://www.khan.co.kr/article/202612231200001" target="_blank" rel="noopener">일터까지 따라온 스토킹…정부, 직장 내 스토킹 대응 강화</a></li><li>(뉴스핌) <a href="https://www.newspim.com/news/view/20261223000197" target="_blank" rel="noopener">사업장 위험성평가에 성별 특성 반영…청년 여성 고용·스토킹 피해자 ...</a></li>            </ul>
+          </details>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(정책브리핑)</span> <a href="https://www.korea.kr/news/policyNewsView.do?newsId=148978647&amp;call_from=naver_news" target="_blank" rel="noopener">내년 AI 신약 등 미래 바이오기술 선점에 8736억 원 투자</a></p>
+<p class="summary">과기정통부가 2027년도 바이오·의료기술개발사업에 8736억원을 투입하며 전년 대비 15% 확대했다고 밝혔다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">과학기술정보통신부</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 13건</summary>
+            <ul>
+<li>(디지털데일리) <a href="https://www.ddaily.co.kr/page/view/2026122309564842494" target="_blank" rel="noopener">[AI정책노트] 정부, 바이오 R&amp;D 8736억원 투입…AI 신약·정밀의료 거점...</a></li><li>(이투데이) <a href="https://www.etoday.co.kr/news/view/2664394" target="_blank" rel="noopener">과기정통부, 바이오 R&amp;D에 8736억원 투자…AI 신약·뇌산업 육성</a></li><li>(데일리안) <a href="https://www.dailian.co.kr/news/view/1731055/?sc=Naver" target="_blank" rel="noopener">내년 바이오·의료 R&amp;D 8736억원 투입…AI 신약 집중 육성</a></li><li>(서울경제) <a href="https://www.sedaily.com/article/20130120?ref=naver" target="_blank" rel="noopener">AI 신약부터 뇌·컴퓨터 연결까지…정부, 첨단바이오에 8736억 투입</a></li><li>(전자신문) <a href="https://www.etnews.com/20261223000239" target="_blank" rel="noopener">과기정통부, 미래 바이오 기술 선점에 8736억 투자</a></li><li>(파이낸셜뉴스) <a href="https://www.fnnews.com/news/202612231028051333" target="_blank" rel="noopener">AI 신약 등 미래 바이오 기술 선점 8700억원 투자</a></li><li>(조선비즈) <a href="https://biz.chosun.com/science-chosun/science/2026/12/23/MRXZZBM22NDV5CKCL6PK2I4HCQ/?utm_source=naver&amp;utm_medium=original&amp;utm_campaign=biz" target="_blank" rel="noopener">내년 바이오·의료 R&amp;D에 8736억원… 전년比 15% 확대</a></li><li>(동아사이언스) <a href="https://www.dongascience.com/news/view/81545" target="_blank" rel="noopener">내년 바이오·의료 R&amp;D에 8736억 투입…희귀·난치질환 민관합작법인 추...</a></li><li>(디지털투데이) <a href="https://www.digitaltoday.co.kr/news/articleView.html?idxno=724811" target="_blank" rel="noopener">내년 바이오·의료 R&amp;D 8736억원 투자…AI 신약·뇌산업 개발 가속</a></li><li>(연합뉴스) <a href="https://www.yna.co.kr/view/AKR20261223080200017?input=1195m" target="_blank" rel="noopener">AI 신약·질병 진단 기술 개발에 내년 8천736억 투자</a></li><li>(뉴시스) <a href="https://www.newsis.com/view/NISX20261223_0003920747" target="_blank" rel="noopener">AI가 신약 설계, 로봇이 실험…내년 바이오 R&amp;D 8736억 투입</a></li><li>(아시아경제) <a href="https://view.asiae.co.kr/article/2026122310575030533" target="_blank" rel="noopener">AI 신약·뇌산업 키운다…정부, 내년 바이오 R&amp;D에 8736억원 투자</a></li><li>(뉴스1) <a href="https://www.news1.kr/it-science/general-science/6396387" target="_blank" rel="noopener">AI 신약·BCI 개발에 8736억 투입…바이오 R&amp;D 15% 확대</a></li>            </ul>
+          </details>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(정책브리핑)</span> <a href="https://www.korea.kr/news/policyNewsView.do?newsId=148978635&amp;call_from=naver_news" target="_blank" rel="noopener">내년 창업지원 예산 4조 6943억 원 &#39;역대 최대&#39;…올해보다 35.5%↑</a></p>
+<p class="summary">과기정통부는 내년 창업지원 예산 4조6943억원을 편성했으며, 공공기술 창업탐색 등 연구성과 창업을 지원한다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">과학기술정보통신부</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 3건</summary>
+            <ul>
+<li>(경상일보) <a href="https://www.ksilbo.co.kr/news/articleView.html?idxno=1076087" target="_blank" rel="noopener">내년 창업지원사업 예산 4조6943억원 &#39;역대 최대&#39;</a></li><li>(머니투데이) <a href="https://www.mt.co.kr/future/2026/12/23/2026122310254576993" target="_blank" rel="noopener">4조6943억원, 내년 &#39;역대 최대&#39; 창업지원 쏟아진다</a></li><li>(아시아경제) <a href="https://view.asiae.co.kr/article/2026122311222747010" target="_blank" rel="noopener">내년 창업지원 예산 4조7000억원 규모…역대 최대</a></li>            </ul>
+          </details>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(전자신문)</span> <a href="https://www.etnews.com/20261223000355" target="_blank" rel="noopener">AI기본법 의무 구체화에 업계 &#39;긍정&#39;…“규제 유예 연장해야”</a></p>
+<p class="summary">과기정통부의 AI기본법 제도개선 연구결과에 대해 기업 다수가 대체로 긍정적으로 평가했다는 업계 반응을 전했다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">과학기술정보통신부</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 1건</summary>
+            <ul>
+<li>(블로터) <a href="https://www.bloter.net/news/articleView.html?idxno=681984" target="_blank" rel="noopener">[디깅노트] 피클에게 생각까지 위임하시겠습니까</a></li>            </ul>
+          </details>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(전자신문)</span> <a href="https://www.etnews.com/20261223000328" target="_blank" rel="noopener">정부, &#39;모두의 AI 성장사다리&#39; 접점 늘린다…스마트폰 바이브코딩도 지...</a></p>
+<p class="summary">과기정통부가 &#39;모두의 AI 성장사다리&#39; 성과보고회에서 주요 성과와 내년 사업 방향을 공유했다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">과학기술정보통신부</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 5건</summary>
+            <ul>
+<li>(데일리안) <a href="https://www.dailian.co.kr/news/view/1730753/?sc=Naver" target="_blank" rel="noopener">‘모두의 AI 성장사다리’ 성과 공유…우수 개발팀에 1억원</a></li><li>(뉴시스) <a href="https://www.newsis.com/view/NISX20261223_0003920398" target="_blank" rel="noopener">사기 예방 AI도 직접 만든다…AI 배운 국민, 생활 속 아이디어 실현</a></li><li>(KBS) <a href="https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746145&amp;ref=A" target="_blank" rel="noopener">국민이 직접 만든 AI…4개월간 2만 5천여 개 개발 착수</a></li><li>(연합뉴스) <a href="https://www.yna.co.kr/view/AKR20261222171100017?input=1195m" target="_blank" rel="noopener">국민이 직접 AI 개발…4개월간 프로젝트 2만5천여건 탄생</a></li><li>(디지털투데이) <a href="https://www.digitaltoday.co.kr/news/articleView.html?idxno=724740" target="_blank" rel="noopener">&#39;모두의 AI 성장사다리&#39; 출범 4개월…국민 주도 프로젝트 2만5000건 돌파</a></li>            </ul>
+          </details>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(이로운넷)</span> <a href="https://www.eroun.net/news/articleView.html?idxno=99303" target="_blank" rel="noopener">광복 100년의 과학 청사진…&#39;세포 회춘·동물과 대화&#39; 30대 미래기술, 포...</a></p>
+<p class="summary">과기정통부가 &#39;2045 과학기술 프론티어 전략&#39; 초안을 처음 공개하고 30대 미래기술을 제시했다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">과학기술정보통신부</span>
+          </div>
+        </li>
+      </ol>
+    </details>
+  </section>
+  <section class="sec " id="s3">
+    <details open>
+      <summary><h2>유관기관동향</h2><span class="cnt">9건</span><span class="chev" aria-hidden="true">▼</span></summary>
+      <ol class="items">
+        <li class="item">
+          <p class="title"><span class="src">(쿠키뉴스)</span> <a href="https://www.kukinews.com/article/view/kuk202612230191?mtm_campaign=naver" target="_blank" rel="noopener">박현민 전 표준연 원장, 제7대 KIRD 원장 취임</a></p>
+<p class="summary">박현민 전 한국표준과학연구원장이 제7대 국가과학기술인력개발원(KIRD) 원장에 취임해 본격적인 업무에 들어갔다.</p>          <div class="meta">
+            <span class="imp m" title="중요도">★★☆<small>업무 참고</small></span>
+            <span class="sub">정부출연연구기관</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 7건</summary>
+            <ul>
+<li>(대덕넷) <a href="http://www.hellodd.com/news/articleView.html?idxno=114340" target="_blank" rel="noopener">박현민 KIRD 원장 &#34;교육은 수단, 인재 성장과 국가 R&amp;D 혁신이 핵심&#34;</a></li><li>(대전일보) <a href="https://www.daejonilbo.com/news/articleView.html?idxno=2322833" target="_blank" rel="noopener">박현민 제7대 KIRD 원장 취임</a></li><li>(뉴시스) <a href="https://www.newsis.com/view/NISX20261223_0003921569" target="_blank" rel="noopener">박현민 KIRD 신임 원장 &#34;AI 시대, 과학기술인과 함께 성장&#34;</a></li><li>(이데일리) <a href="https://www.edaily.co.kr/News/Read?newsId=03371846645681472&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article" target="_blank" rel="noopener">박현민 KIRD 원장 취임···&#34;AI 시대 과학기술인과 함께 성장&#34;</a></li><li>(헤럴드경제) <a href="https://biz.heraldcorp.com/article/10978087?ref=naver" target="_blank" rel="noopener">국가과학기술인력개발원 신임 원장에 박현민 전 표준연 원장</a></li><li>(지디넷코리아) <a href="https://zdnet.co.kr/view/?no=20261223094717" target="_blank" rel="noopener">박현민 KIRD 원장 취임…20년만에 출연연 출신 진입</a></li><li>(전자신문) <a href="https://www.etnews.com/20261223000099" target="_blank" rel="noopener">박현민 KIRD 신임 원장 취임…“과학기술 인재개발 국가 컨트롤타워 도...</a></li>            </ul>
+          </details>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(대덕넷)</span> <a href="http://www.hellodd.com/news/articleView.html?idxno=114343" target="_blank" rel="noopener"><mark>출연연</mark> 우수기술, 딥테크 창업으로···키스트이노베이션·KST 협력</a></p>
+<p class="summary"><mark>출연연</mark> 우수기술을 딥테크 창업으로 잇기 위해 키스트이노베이션과 KST가 협력한다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">정부출연연구기관</span>
+          </div>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(대덕넷)</span> <a href="http://www.hellodd.com/news/articleView.html?idxno=114339" target="_blank" rel="noopener">과학도 안주가 된다···어른들 위한 과학 토크쇼 열렸다</a></p>
+<p class="summary">한국과학창의재단이 과학자와 대화하는 어른 대상 과학 토크쇼를 열었다. 과학자들의 연구 경험과 인생 이야기를 나누는 자리였다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">한국과학창의재단</span>
+          </div>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(한겨레)</span> <a href="https://www.hani.co.kr/arti/science/science_general/1293360.html" target="_blank" rel="noopener">누리호 5차 발사·행성계 형성 원리…‘올해의 10대 과학기술 뉴스’</a></p>
+<p class="summary">과학기술단체총연합회(과총)가 올해의 10대 과학기술 뉴스를 발표했다. 누리호 5차 발사와 AI기본법 시행 등이 선정됐다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">과총·단체</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 13건</summary>
+            <ul>
+<li>(아시아경제) <a href="https://view.asiae.co.kr/article/2026122316290823206" target="_blank" rel="noopener">누리호 5차 발사·AI기본법·PBS 폐지…과총, 올해 10대 과학기술 뉴스 ...</a></li><li>(연합뉴스) <a href="https://www.yna.co.kr/view/AKR20261223045200017?input=1195m" target="_blank" rel="noopener">누리호 5차·AI기본법 시행, 올해 10대 과학기술 뉴스 선정</a></li><li>(KBS) <a href="https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746538&amp;ref=A" target="_blank" rel="noopener">로봇개·누리호·알츠하이머…과총, 국민이 뽑은 ‘10대 과학기술 뉴스...</a></li><li>(파이낸셜뉴스) <a href="https://www.fnnews.com/news/202612231519396542" target="_blank" rel="noopener">과총, 올해 10대 뉴스 &#39;우주개발·AI전략·R&amp;D혁신&#39; 이슈</a></li><li>(여성신문) <a href="https://www.womennews.co.kr/news/articleView.html?idxno=286062" target="_blank" rel="noopener">누리호·AI 기본법·마라톤 완주 로봇…올해 과학 뉴스 10선</a></li><li>(연합뉴스) <a href="https://www.yna.co.kr/view/AKR20261223150600017?input=1195m" target="_blank" rel="noopener">로봇개·누리호·알츠하이머…국민이 뽑은 과학기술 10대뉴스에(종합)</a></li><li>(동아사이언스) <a href="https://www.dongascience.com/news/view/81553" target="_blank" rel="noopener">사족보행로봇 마라톤 완주·국가 AI 전략…2026년 국내10대 과학기술 뉴...</a></li><li>(조선비즈) <a href="https://biz.chosun.com/science-chosun/science/2026/12/23/ISHKVVYYJVGGLP5O7UV6FLO4EY/?utm_source=naver&amp;utm_medium=original&amp;utm_campaign=biz" target="_blank" rel="noopener">누리호 5차 발사·AI 기본법 시행… 올해의 10대 과학기술 뉴스 선정</a></li><li>(전자신문) <a href="https://www.etnews.com/20261223000284" target="_blank" rel="noopener">누리호 성공·AI 3강 시동·R&amp;D 혁신…올해의 과학기술뉴스에</a></li><li>(아이뉴스24) <a href="http://www.inews24.com/view/9991322" target="_blank" rel="noopener">우주·바이오·에너지·로봇 등 올해 과학 10대 뉴스는? [지금은 과학]</a></li><li>(뉴시스) <a href="https://www.newsis.com/view/NISX20261223_0003920367" target="_blank" rel="noopener">누리호 5차 발사부터 국가 AI 전략까지…국민이 꼽은 &#39;2026 과학기술 10대...</a></li><li>(머니투데이) <a href="https://www.mt.co.kr/tech/2026/12/23/2026122315352291569" target="_blank" rel="noopener">&#39;누리호·AI기본법·R&amp;D 혁신&#39; 올해의 10대 과학뉴스는?</a></li><li>(이투데이) <a href="https://www.etoday.co.kr/news/view/2664552" target="_blank" rel="noopener">누리호 5차 발사·AI 기본법·R&amp;D 예타 폐지 등…올해 10대 과학·기술 뉴...</a></li>            </ul>
+          </details>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(뉴스1)</span> <a href="https://www.news1.kr/local/gwangju-jeonnam/6396796" target="_blank" rel="noopener">에너지공대 이사회, 총장 후보 장길수 고려대 공과대학장 선출</a></p>
+<p class="summary">한국에너지공과대학교 이사회가 고려대 장길수 공과대학장을 총장 후보로 선출했다. 3년간 이어진 총장 공백 해소 절차가 진행된다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">과학기술한림원</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 1건</summary>
+            <ul>
+<li>(매일경제) <a href="https://www.mk.co.kr/article/12241190" target="_blank" rel="noopener">한국에너지공대 총장 후보에 장길수 고려대 교수…3년 공백 해소 수순</a></li>            </ul>
+          </details>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(교수신문)</span> <a href="https://www.kyosu.net/news/articleView.html?idxno=214031" target="_blank" rel="noopener">UNIST, 한국형 R&amp;D 매니지먼트 핵심 수행역량 119개 도출</a></p>
+<p class="summary">UNIST가 연구행정의 날 행사에서 한국형 R&amp;D 매니지먼트 핵심 수행역량 119개를 도출했다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">4대 과학기술원</span>
+          </div>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(아시아경제)</span> <a href="https://view.asiae.co.kr/article/2026122309202716068" target="_blank" rel="noopener">이종호·김동명 등 48명, 한국공학한림원 신입 정회원 선정</a></p>
+<p class="summary">한국공학한림원이 신입 정회원 48명을 선정했으며 일반회원에는 학계 인사들이 포함됐다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">4대 과학기술원</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 6건</summary>
+            <ul>
+<li>(전자신문) <a href="https://www.etnews.com/20261223000426" target="_blank" rel="noopener">에스이노베이션스 박경준 CTO, 2027년도 한국공학한림원 신입 일반회원...</a></li><li>(머니투데이) <a href="https://www.mt.co.kr/industry/2026/12/24/2026122308553667132" target="_blank" rel="noopener">김동명 LG엔솔·남석우 삼성전자 사장, 공학한림원 정회원 선정</a></li><li>(아이뉴스24) <a href="http://www.inews24.com/view/9991201" target="_blank" rel="noopener">김동명 LG에너지솔루션 사장, 한국공학한림원 정회원 선정</a></li><li>(이데일리) <a href="https://www.edaily.co.kr/News/Read?newsId=06094246645681472&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article" target="_blank" rel="noopener">[미리보는 이데일리 신문] 의사 눈치 보느라 퇴보한 원격진료</a></li><li>(뉴스핌) <a href="https://www.newspim.com/news/view/20261223000878" target="_blank" rel="noopener">심플랫폼 임대근 대표, 한국공학한림원 신입회원 선정</a></li><li>(이데일리) <a href="https://www.edaily.co.kr/News/Read?newsId=04204966645681472&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article" target="_blank" rel="noopener">임대근 심플랫폼 대표, 한국공학한림원 신입 회원 선정</a></li>            </ul>
+          </details>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(세계일보)</span> <a href="https://www.segye.com/newsView/20261223505022?OutUrl=naver" target="_blank" rel="noopener">한국연구재단, 부패방지·규범준수 국제표준 통합 인증 획득</a></p>
+<p class="summary">한국연구재단이 ISO 37001·37301 통합 인증을 취득했다. 홍원화 이사장은 투명한 국가 R&amp;D 생태계 조성을 강조했다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">기타 유관기관</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 4건</summary>
+            <ul>
+<li>(중앙일보) <a href="https://www.joongang.co.kr/article/25490307" target="_blank" rel="noopener">한국연구재단, ‘부패방지·규범준수 경영’ 통합인증 첫 획득</a></li><li>(전자신문) <a href="https://www.etnews.com/20261223000407" target="_blank" rel="noopener">한국연구재단, &#39;ISO 37001·37301&#39; 통합 인증 최초 취득</a></li><li>(서울신문) <a href="https://www.seoul.co.kr/news/society/2026/12/23/20261223500046?wlog_tag3=naver" target="_blank" rel="noopener">중소벤처기업인증원, 한국연구재단 ‘ISO 통합 인증’…글로벌 윤리경영...</a></li><li>(문화일보) <a href="https://www.munhwa.com/article/11640694?ref=naver" target="_blank" rel="noopener">‘국가 연구개발 투명성 높인다’…한국연구재단, 국제표준 통합 인증</a></li>            </ul>
+          </details>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(아시아경제)</span> <a href="https://view.asiae.co.kr/article/2026122308253819160" target="_blank" rel="noopener"><mark>KAIST</mark> &#34;주도적 AI 활용과 결과의 타당성 검증에 초점 맞춘 교육 혁신&#34;</a></p>
+<p class="summary">배충식 <mark>KAIST</mark> 총장이 교내 교육 혁신을 강조하며, AI 활용을 전제로 교육·평가·학생선발 전반을 혁신하겠다고 밝혔다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">4대 과학기술원</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 15건</summary>
+            <ul>
+<li>(데일리안) <a href="https://www.dailian.co.kr/news/view/1730946/?sc=Naver" target="_blank" rel="noopener">KAIST ‘AI 써도 되는 과제’ 따로 정한다…입시 개편도 검토</a></li><li>(뉴스웍스) <a href="https://www.newsworks.co.kr/news/articleView.html?idxno=907778" target="_blank" rel="noopener">[사이언스 리포트] KIGAM &#39;희토류 자립 첫걸음&#39;· &#39;테이프로 뗀 반도체&#39;...</a></li><li>(디지털투데이) <a href="https://www.digitaltoday.co.kr/news/articleView.html?idxno=724764" target="_blank" rel="noopener">KAIST, 내년 봄학기부터 AI 활용 기준 도입…구술·토론 평가 확대 검토</a></li><li>(뉴스1) <a href="https://www.news1.kr/local/daejeon-chungnam/6395965" target="_blank" rel="noopener">AI 활용 어디까지?…KAIST, 수업·평가·학생선발 등 교육 전반 새로 설...</a></li><li>(한국대학신문) <a href="https://news.unn.net/news/articleView.html?idxno=603121" target="_blank" rel="noopener">KAIST, 수업·평가부터 학생 선발까지… AI 시대 대학 교육 다시 짠다</a></li><li>(한국강사신문) <a href="https://www.lecturernews.com/news/articleView.html?idxno=215843" target="_blank" rel="noopener">카이스트, AI 시대 맞춰 대학 교육·평가·학생 선발 혁신...2027년 봄학기...</a></li><li>(뉴시스) <a href="https://www.newsis.com/view/NISX20261223_0003921082" target="_blank" rel="noopener">KAIST, AI시대 맞춰 교육·평가·학생선발 전면 개편</a></li><li>(지디넷코리아) <a href="https://zdnet.co.kr/view/?no=20261223194450" target="_blank" rel="noopener">KAIST, AI 시대 평가위한 커리큘럼 개편 착수</a></li><li>(전자신문) <a href="https://www.etnews.com/20261223000470" target="_blank" rel="noopener">KAIST, &#39;AI 네이티브&#39; 교육 혁신 속도낸다...수업·평가부터 학생 선발까...</a></li><li>(대덕넷) <a href="http://www.hellodd.com/news/articleView.html?idxno=114341" target="_blank" rel="noopener">KAIST, AI 시대 인재 양성 새 틀 짠다···정답 찾기 넘어 난제 해결로</a></li><li>(한국일보) <a href="https://www.hankookilbo.com/news/article/A2026122314590001153?did=NA" target="_blank" rel="noopener">카이스트, 과제마다 AI 허용 범위 달라진다… 입시 방식도 변화 예상</a></li><li>(서울경제) <a href="https://www.sedaily.com/article/20130337?ref=naver" target="_blank" rel="noopener">KAIST, 수업·평가 방식 전면 개편...AI가 낸 답 구술시험으로 검증</a></li><li>(SBS) <a href="https://biz.sbs.co.kr/article_hub/20000354647?division=NAVER" target="_blank" rel="noopener">KAIST &#34;AI 시대 수업·평가방식·학생선발체계 재설계&#34;</a></li><li>(연합뉴스) <a href="https://www.yna.co.kr/view/AKR20261223099300063?input=1195m" target="_blank" rel="noopener">KAIST &#34;AI 시대 맞는 수업·평가방식·학생선발체계 재설계&#34;</a></li><li>(조선일보) <a href="https://www.chosun.com/economy/science/2026/12/23/FNK7IBALQJHEXPOQEI7IH2YTRQ/?utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=naver-news" target="_blank" rel="noopener">KAIST, AI 쓰는 과제·못 쓰는 과제 나눈다…평가·입시도 개편키로</a></li>            </ul>
+          </details>
+        </li>
+      </ol>
+    </details>
+  </section>
+  <section class="sec " id="s4">
+    <details open>
+      <summary><h2>여성과학기술인</h2><span class="cnt">0건</span><span class="chev" aria-hidden="true">▼</span></summary>
+      <p class="empty-msg">이번 수집 기간에 해당 기사가 없습니다.</p>
+    </details>
+  </section>
+  <section class="sec " id="s5">
+    <details open>
+      <summary><h2>참고보도</h2><span class="cnt">6건</span><span class="chev" aria-hidden="true">▼</span></summary>
+      <ol class="items">
+        <li class="item">
+          <p class="title"><span class="src">(연합뉴스)</span> <a href="https://www.yna.co.kr/view/AKR20261223050651001?input=1195m" target="_blank" rel="noopener">한은→세종, 농협→전북, 코트라→부산…공공기관 174개 지방 이전(종합...</a></p>
+<p class="summary">한국은행 세종 이전, 농협 전북 이전 등 공공기관 174곳의 지방 이전이 발표됐다. 대전에는 한국과학기술연구원, 국토교통과학기술진흥원, 한국과학창의재단 등 19개 기관이 옮겨간다.</p>          <div class="meta">
+            <span class="imp m" title="중요도">★★☆<small>업무 참고</small></span>
+            <span class="sub">기타 동향</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 30건</summary>
+            <ul>
+<li>(노컷뉴스) <a href="https://www.nocutnews.co.kr/news/6625954?utm_source=naver&amp;utm_medium=article&amp;utm_campaign=20261223101401" target="_blank" rel="noopener">대전·세종·충남에 공공기관 58곳 이전</a></li><li>(이투데이) <a href="https://www.etoday.co.kr/news/view/2664408" target="_blank" rel="noopener">한국공항공사 청주·KIND 부산행…국토부 소관 14곳 지방 이전 [공공기관...</a></li><li>(중도일보) <a href="https://www.joongdo.co.kr/web/view.php?key=20261223010008205" target="_blank" rel="noopener">174개 공공기관 지방이전…대전 19개 기관 이전 과학수도 육성</a></li><li>(YTN) <a href="https://www.ytn.co.kr/_ln/0101_202612231001130695" target="_blank" rel="noopener">&#34;수도권 174개 공공기관 지방이전...한국은행 세종행&#34; [현장영상+]</a></li><li>(부산일보) <a href="https://www.busan.com/view/busan/view.php?code=2026122318250995037" target="_blank" rel="noopener">한국은행 등 주요 기관 27곳 유치 세종시 ‘A+ ’</a></li><li>(뉴스토마토) <a href="http://www.newstomato.com/ReadNews.aspx?no=1325257&amp;inflow=N" target="_blank" rel="noopener">공공기관 174곳 지방으로…&#39;5극3특&#39; 본궤도</a></li><li>(에듀프레스) <a href="https://www.edupress.kr/news/articleView.html?idxno=30779" target="_blank" rel="noopener">교육 관련 기관 줄줄이 지방 이전…&#34;우리가 왜...&#34; 부글부글</a></li><li>(내일신문) <a href="https://www.naeil.com/news/read/613432?ref=naver" target="_blank" rel="noopener">공공기관 2차 이전, 지역별 희비 엇갈려</a></li><li>(경향신문) <a href="https://www.khan.co.kr/article/202612231300001" target="_blank" rel="noopener">대전 혁신도시 지정 6년만에 공공기관 이전 가시화···허태정 시장 “...</a></li><li>(한국일보) <a href="https://weekly.hankooki.com/news/articleView.html?idxno=7200256" target="_blank" rel="noopener">174개 기관 지역이전…정부 &#34;한은 이전 검토 과정서 의견 제출&#34;</a></li><li>(헤럴드경제) <a href="https://biz.heraldcorp.com/article/10978379?ref=naver" target="_blank" rel="noopener">한은 가고 산은 남는다…174곳 지방 이전</a></li><li>(프레시안) <a href="https://www.pressian.com/pages/articles/2026122310531492700?utm_source=naver&amp;utm_medium=search" target="_blank" rel="noopener">한국은행 세종으로…정부, 공공기관 174곳 이전 발표</a></li><li>(MBN) <a href="http://www.mbn.co.kr/pages/vod/programContents.php?progCode=683&amp;menuCode=4385&amp;bcastSeqNo=1436762" target="_blank" rel="noopener">공공기관 174곳 지방으로…한국은행 &#39;세종&#39; 간다 [현장영상]</a></li><li>(SBS) <a href="https://news.sbs.co.kr/news/endPage.do?news_id=N1008906319&amp;plink=ORI&amp;cooper=NAVER" target="_blank" rel="noopener">세종에 금융정책·부산 무역·전북 농생명…공공기관 2차 이전</a></li><li>(헤럴드경제) <a href="https://biz.heraldcorp.com/article/10978322?ref=naver" target="_blank" rel="noopener">한은 세종 가고, 산은 서울 남는다…174개 기관 3.5만명 대이동</a></li><li>외 15건</li>            </ul>
+          </details>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(경향신문)</span> <a href="https://www.khan.co.kr/article/202612232007015" target="_blank" rel="noopener">[기고]“무엇을 바꾸었는가” 묻는 사회…호주 성평등 40년의 교훈</a></p>
+<p class="summary">호주의 성평등 40년 정책을 되짚으며, 성별 임금격차가 19.7%로 조사 이래 처음 20% 아래로 내려왔다고 전했다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">다양성·포용</span>
+          </div>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(국민일보)</span> <a href="https://www.kmib.co.kr/article/20261223501974" target="_blank" rel="noopener">이전 노력 경영평가 반영… 통폐합 기관엔 임금 인센티브</a></p>
+<p class="summary">2027년도 경영평가편람에 지방이전 노력을 혁신가점으로 반영하며, 통폐합 기관 임금 인센티브도 담겼다고 전했다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">공공기관</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 5건</summary>
+            <ul>
+<li>(매일신문) <a href="https://www.imaeil.com/page/view/2026122313513123555" target="_blank" rel="noopener">지방 이전 노력하는 공공기관, 내년 경영평가서 가점 받는다</a></li><li>(헤럴드경제) <a href="https://biz.heraldcorp.com/article/10978416?ref=naver" target="_blank" rel="noopener">가족 함께 지방가면 월 최대 90만원…기관 이전 넘어 지역 정착 적극 유...</a></li><li>(아시아경제) <a href="https://view.asiae.co.kr/article/2026122310103965202" target="_blank" rel="noopener">교통·의료 정주여건 갖추고 특별수당 지급…지역 정착 높인다</a></li><li>(국제신문) <a href="http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&amp;key=20261223.99099007656" target="_blank" rel="noopener">내년부터 공공기관 경영평가 때 &#39;지방이전 노력&#39; 들여다본다</a></li><li>(헤럴드경제) <a href="https://biz.heraldcorp.com/article/10978266?ref=naver" target="_blank" rel="noopener">“가족 데리고 지방 가면 월 최대 90만원”…기관 이전 넘어 지역 정착...</a></li>            </ul>
+          </details>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(한국경제)</span> <a href="https://www.hankyung.com/article/2026122388101" target="_blank" rel="noopener">공공기관 총인건비, 내년 3.9% 인상</a></p>
+<p class="summary">2027년도 공공기관 총인건비 인상률을 3.9%로 의결했으며, 통폐합 기관에 인센티브와 특별수당 지급 근거를 담았다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">공공기관</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 21건</summary>
+            <ul>
+<li>(서울신문) <a href="https://www.seoul.co.kr/news/publicnews/policy_admin/public_org/2026/12/24/20261224010005?wlog_tag3=naver" target="_blank" rel="noopener">내년 공공기관 총인건비 3.9% 상승… 무기계약 처우 개선</a></li><li>(뉴데일리경제) <a href="https://biz.newdaily.co.kr/site/data/html/2026/12/23/2026122350244.html" target="_blank" rel="noopener">내년 공공기관 총인건비 3.9% 인상 … 통폐합 직원에 최대 480만원 특별...</a></li><li>(아이뉴스24) <a href="http://www.inews24.com/view/9991340" target="_blank" rel="noopener">통폐합엔 수당, 지방이전엔 가점…공운위 첫 회의</a></li><li>(한겨레) <a href="https://www.hani.co.kr/arti/economy/economy_general/1293306.html" target="_blank" rel="noopener">공공기관 총인건비 3.9% 인상…통폐합·기능개혁에 인건비 인센티브</a></li><li>(한국경제) <a href="https://magazine.hankyung.com/business/article/202612237523b" target="_blank" rel="noopener">공공기관 월급 내년 3.9% 오른다</a></li><li>(조선비즈) <a href="https://biz.chosun.com/policy/policy_sub/2026/12/23/5QJRG4HI3JAMBHN42NABCYF5FI/?utm_source=naver&amp;utm_medium=original&amp;utm_campaign=biz" target="_blank" rel="noopener">내년 공공기관 인건비 3.9% 인상… 통폐합 기관 직원 최대 480만원 수당</a></li><li>(서울경제) <a href="https://www.sedaily.com/article/20130139?ref=naver" target="_blank" rel="noopener">내년 공공기관 총인건비 3.9% 인상…통폐합 직원엔 최대 480만원</a></li><li>(YTN) <a href="https://www.ytn.co.kr/_ln/0102_202612231047390535" target="_blank" rel="noopener">내년 공공기관 총인건비 3.9%↑...통폐합 2년간 월20만 원 수당</a></li><li>(파이낸셜뉴스) <a href="https://www.fnnews.com/news/202612231028356179" target="_blank" rel="noopener">통폐합·지방이전 공공기관 직원당 최대 480만원 특별수당…총인건비 인...</a></li><li>(SBS) <a href="https://news.sbs.co.kr/news/endPage.do?news_id=N1008906132&amp;plink=ORI&amp;cooper=NAVER" target="_blank" rel="noopener">내년 공공기관 총인건비 3.9%↑…통폐합 직원 최대 480만 원 수당</a></li><li>(뉴스핌) <a href="https://www.newspim.com/news/view/20261223000408" target="_blank" rel="noopener">통폐합 앞당긴 공공기관 인건비 5.9% 인상…직원에 최대 480만원 수당</a></li><li>(헤럴드경제) <a href="https://biz.heraldcorp.com/article/10978156?ref=naver" target="_blank" rel="noopener">공공기관 통폐합 땐 수당 480만원에 총인건비 최대 5.9%↑…지방이전엔...</a></li><li>(아시아경제) <a href="https://view.asiae.co.kr/article/2026122310154495556" target="_blank" rel="noopener">통폐합 공공기관 인건비 최대 5.9% 인상…직원엔 480만원 특별수당(종합...</a></li><li>(노컷뉴스) <a href="https://www.nocutnews.co.kr/news/6625942?utm_source=naver&amp;utm_medium=article&amp;utm_campaign=20261223100900" target="_blank" rel="noopener">공공기관 내년 임금 3.9%↑…저임금기관 추가 인상·무기계약직 복지 확...</a></li><li>(아주경제) <a href="https://www.ajunews.com/view/20261223084946278" target="_blank" rel="noopener">내년 공공기관 총인건비 3.9% 인상…통폐합·지방이전 인센티브 강화</a></li><li>외 6건</li>            </ul>
+          </details>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(조선일보)</span> <a href="https://realty.chosun.com/site/data/html_dir/2026/12/23/2026122301973.html" target="_blank" rel="noopener">국민연금 직원이 폭로한 지방 이전 11년 현실 &#34;본사 발령이 형벌 됐다&#34;</a></p>
+<p class="summary">국민연금공단 직원이 지방 이전 11년의 현실을 폭로하며, 조기 승진자의 본사 발령 등 내부 지침의 부작용을 전했다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">공공기관</span>
+          </div>
+        </li>
+        <li class="item">
+          <p class="title"><span class="src">(정책브리핑)</span> <a href="https://www.korea.kr/news/policyNewsView.do?newsId=148978617&amp;call_from=naver_news" target="_blank" rel="noopener">공공기관 174곳 지방이전…내년 하반기부터 혁신도시·세종으로</a></p>
+<p class="summary">정부가 공공기관 174곳의 지방이전 계획을 발표하고, 내년 하반기부터 혁신도시·세종으로 순차 이전한다고 밝혔다.</p>          <div class="meta">
+            <span class="imp l" title="중요도">★☆☆<small>동향 파악</small></span>
+            <span class="sub">공공기관</span>
+          </div>
+          <details class="rel">
+            <summary>관련 기사 5건</summary>
+            <ul>
+<li>(머니투데이) <a href="https://www.mt.co.kr/estate/2026/12/24/2026122313415852868" target="_blank" rel="noopener">집값 뛰고 지방은 텅텅…7.5만명·연 64조원 투자 지방으로 옮긴다</a></li><li>(내일신문) <a href="https://www.naeil.com/news/read/613445?ref=naver" target="_blank" rel="noopener">174개 공공기관 지방으로 옮긴다</a></li><li>(연합뉴스) <a href="https://www.yna.co.kr/view/AKR20261223077000005?input=1195m" target="_blank" rel="noopener">문화예술·학술 기관도 대거 지방이전…전남광주·대전·세종 분산</a></li><li>(파이낸셜뉴스) <a href="https://www.fnnews.com/news/202612230954524293" target="_blank" rel="noopener">한은→세종, 농협→전북, 마사회→영천.. &#39;174개&#39; 2차 공공기관 이전 발...</a></li><li>(SBS) <a href="https://biz.sbs.co.kr/article_hub/20000354573?division=NAVER" target="_blank" rel="noopener">농협중앙회 전북으로, 수협중앙회 전남광주로…공공기관 2차 이전 윤곽</a></li>            </ul>
+          </details>
+        </li>
+      </ol>
+    </details>
+  </section>
+  <section class="sec " id="s6">
+    <details open>
+      <summary><h2>기고칼럼</h2><span class="cnt">0건</span><span class="chev" aria-hidden="true">▼</span></summary>
+      <p class="empty-msg">이번 수집 기간에 해당 기사가 없습니다.</p>
+    </details>
+  </section>
+</main>
+
+<footer class="wrap">
+  <div>생성 2026-12-24 07:30 (KST) · 네이버 뉴스 검색 + AI(claude-haiku-5-5) 자동 선별·요약. 요약은 제목·첫 문단 기준이니 원문을 확인하세요.</div>
+  <div class="no-print" style="margin-top:6px"><a href="../archive/">지난 리포트 보기</a> · <a href="../">최신 리포트</a></div>
+</footer>
+
+<script>
+(function () {
+  var all = document.querySelectorAll('section.sec > details');
+  var btn = document.getElementById('toggleAll');
+  function sync() { var anyOpen = [].some.call(all, function (d) { return d.open; }); btn.textContent = anyOpen ? '모두 접기' : '모두 펼치기'; }
+  btn.addEventListener('click', function () {
+    var open = ![].some.call(all, function (d) { return d.open; });
+    all.forEach(function (d) { d.open = open; }); sync();
+  });
+  all.forEach(function (d) { d.addEventListener('toggle', sync); });
+  document.querySelectorAll('nav.tabs a[href^="#"]').forEach(function (a) {
+    a.addEventListener('click', function () { var d = document.querySelector(a.getAttribute('href') + ' > details'); if (d) d.open = true; });
+  });
+  window.addEventListener('beforeprint', function () { all.forEach(function (d) { d.open = true; }); });
+})();
+</script>
+</body>
+</html>
