@@ -1,0 +1,1198 @@
+{
+ "generated": "2026-12-28T07:30:44.134516+09:00",
+ "start": "2026-12-24T07:30:44+09:00",
+ "end": "2026-12-28T07:30:44.134516+09:00",
+ "window_label": "12/24(목) 07:30 ~ 12/28(월) 07:30",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input": 216666,
+  "output": 32079,
+  "cache_read": 56349,
+  "cache_write": 6261,
+  "calls": 10,
+  "max_prompt": 74572,
+  "cost": 0.039052215,
+  "cost_usd": 0.03905
+ },
+ "sections": {
+  "WISET 직접 언급": {
+   "items": [
+    {
+     "title": "[뉴스 분석] 공공기관 74곳 품는 충청권…'균형발전 속 또 다른 불균형...",
+     "desc": "한국여성과학기술인육성재단. △창업·지식재산(5곳) 과학기술사업화진흥원, 한국발명진흥회, 한국지식재산보호원, 한국지식재산연구원, 한국벤처투자. △철도운영(2곳) 코레일유통, 코레일네트웍스. △행정지원(4곳)...",
+     "link": "https://www.bzeronews.com/news/articleView.html?idxno=827240",
+     "naver_link": "https://www.bzeronews.com/news/articleView.html?idxno=827240",
+     "source": "bzeronews.com",
+     "pub": "2026-12-25T11:10+09:00",
+     "keyword": "여성과학기술인육성재단",
+     "section": "WISET 직접 언급",
+     "sub": "WISET 관련",
+     "alt_sections": {},
+     "summary": "충청권에 공공기관 74곳이 집중된 현황을 분석한 기사로, 한국여성과학기술인육성재단도 이 지역 공공기관으로 함께 소개됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "참고보도",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 1
+  },
+  "정부정책동향": {
+   "items": [
+    {
+     "title": "‘육아기 10시 출근제’ 신규 지원 반토막…내년 예산은 두 배",
+     "desc": "28일 국회 기후에너지환경노동위원회 소속 어기구 더불어민주당 의원이 고용노동부로부터 제출받은 ‘육아기 10시 출근제 운영 현황’에 따르면, 지난 11월 신규 지원 인원은 226명으로 6월 444명보다 49.1% 감소했다....",
+     "link": "https://biz.heraldcorp.com/article/10981048?ref=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/016/0002742036?sid=101",
+     "source": "헤럴드경제",
+     "pub": "2026-12-28T06:24+09:00",
+     "keyword": "고용노동부+육아",
+     "section": "정부정책동향",
+     "sub": "고용노동부",
+     "alt_sections": {},
+     "summary": "고용노동부가 제출한 자료에 따르면 육아기 10시 출근제 신규 지원 인원이 감소했으나 내년 예산은 두 배로 편성됐다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "“눈치 보여 못 쓰나”…문턱 낮춘 육아기 10시 출근제, 반년 만에 신청...",
+       "source": "매일경제",
+       "link": "https://www.mk.co.kr/article/12243824"
+      },
+      {
+       "title": "'육아기 10시 출근제' 문턱 낮췄지만…신규 지원은 감소세",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261224_0003922744"
+      }
+     ]
+    },
+    {
+     "title": "韓 과학기술 이끌 17人…'국가과학자' 14년만에 부활",
+     "desc": "과학기술정보통신부가 한국 과학기술을 이끌어 갈 ‘리더급 국가과학기술자’ 17명을 선정했다. 젊은 우수한 연구자를 발굴해 세계적인 과학자로 성장하도록 지원하겠다는 취지다. 과기정통부는 학계에서 12명...",
+     "link": "https://www.hankyung.com/article/2026122413961",
+     "naver_link": "https://n.news.naver.com/mnews/article/015/0005369576?sid=101",
+     "source": "한국경제",
+     "pub": "2026-12-24T17:52+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부가 리더급 국가과학기술자 17명을 처음 선정했다. 연구자 개인을 지원하는 제도로, 최대 5년간 연 1억 원 지원한다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "첫 ‘리더급 국가과학기술자’ 17명 중 4명 대덕특구서 배출",
+       "source": "중도일보",
+       "link": "https://www.joongdo.co.kr/web/view.php?key=20261227010009008"
+      },
+      {
+       "title": "'메탄 저감 벼' 개발 류충민 생명연 센터장, 정부 최초 도입 '국가과학...",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261227000050"
+      },
+      {
+       "title": "밥 한 공기로 기후위기 막는 ‘감탄벼’… 류충민 센터장, 국가과학기술...",
+       "source": "중도일보",
+       "link": "https://www.joongdo.co.kr/web/view.php?key=20261226010008876"
+      },
+      {
+       "title": "“연구업적 탁월” 국가과학기술자 17명 첫 선정",
+       "source": "세계일보",
+       "link": "https://www.segye.com/newsView/20261224512218?OutUrl=naver"
+      },
+      {
+       "title": "“사람이 자산”… 리더급 국가과학기술자 17인 첫 선정",
+       "source": "서울신문",
+       "link": "https://www.seoul.co.kr/news/peoples/2026/12/25/20261225023007?wlog_tag3=naver"
+      },
+      {
+       "title": "5년간 年1억 … 국가대표 과학자 17명 뽑았다",
+       "source": "매일경제",
+       "link": "https://www.mk.co.kr/article/12242519"
+      },
+      {
+       "title": "이공계 롤 모델, ‘리더급 국가과학기술자’ 17명 첫 선정…연간 1억원...",
+       "source": "디지털타임스",
+       "link": "https://www.dt.co.kr/article/12102351?ref=naver"
+      },
+      {
+       "title": "'국가 핵심 자산' 첫 국가과학기술자 17명 선정.. KAIST/연대 3명 '최다'...",
+       "source": "베리타스알파",
+       "link": "https://www.veritas-a.com/news/articleView.html?idxno=645046"
+      },
+      {
+       "title": "55세 미만 대한민국 대표 과학인은?··· 국가 미래 개척 기대주",
+       "source": "대덕넷",
+       "link": "http://www.hellodd.com/news/articleView.html?idxno=114352"
+      },
+      {
+       "title": "첫 국가과학기술자 17명 선정…내년 초 추가 지정",
+       "source": "SBS",
+       "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908768&plink=ORI&cooper=NAVER"
+      },
+      {
+       "title": "국가과학기술자에 대학교수 13명+삼성맨 3명+생명연 1명",
+       "source": "지디넷코리아",
+       "link": "https://zdnet.co.kr/view/?no=20261224152229"
+      },
+      {
+       "title": "리더급 국가과학기술자 17명 첫 선정...국가적 예우",
+       "source": "YTN",
+       "link": "https://www.ytn.co.kr/_ln/0105_202612241452517106"
+      },
+      {
+       "title": "연 1억 원씩 최대 5년 지원… '리더급 국가과학기술자' 17명 첫 선정",
+       "source": "한국일보",
+       "link": "https://www.hankookilbo.com/news/article/A2026122411380002590?did=NA"
+      },
+      {
+       "title": "과제 아닌 사람에 투자…정부, 리더급 국가과학기술자 17명 첫 선정",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1731704/?sc=Naver"
+      },
+      {
+       "title": "첫 '국가과학기술자' 17명… 연 1억원 5년 자율연구",
+       "source": "디지털데일리",
+       "link": "https://www.ddaily.co.kr/page/view/2026122412342520341"
+      },
+      {
+       "title": "첫 국가과학기술자 17명 선정… 연구활동비 최대 5억원 지원",
+       "source": "조선일보",
+       "link": "https://www.chosun.com/economy/science/2026/12/24/ZLF4PA5XLRF3LERP5PYRPMAHII/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
+      },
+      {
+       "title": "‘국가대표 과학자’ 17명 첫 선정…산업계 3명 모두 삼성",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2665041"
+      },
+      {
+       "title": "삼성전자·전기·디스플레이 3인방 포함…‘국가과학기술자’ 17명 첫 선...",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=03601446645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "국가과학기술자 17명 첫 선정…MLCC·6G 기술패권 이끈 삼성 연구진도",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20130618?ref=naver"
+      },
+      {
+       "title": "과기정통부, 리더급 국가과학기술자 17명 첫 선정",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261224000052"
+      },
+      {
+       "title": "'리더급 국가과학기술자' 17명 첫 선정…여성은 1명",
+       "source": "동아사이언스",
+       "link": "https://www.dongascience.com/news/view/81562"
+      },
+      {
+       "title": "대한민국 과학기술 이끌 17인 선정…국가가 5년간 연구 지원",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612231751587199"
+      },
+      {
+       "title": "국가과학기술자 17명 첫 선정… 후보 3명 ‘난수 데이터’ 논란 등 추가...",
+       "source": "조선비즈",
+       "link": "https://biz.chosun.com/science-chosun/science/2026/12/24/BNCZ5OEXBBEB7EBVCLVCAS4MZQ/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+      },
+      {
+       "title": "장영실 이후 이공계 롤모델 나왔다…리더급 과학기술자 17명 선정",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/24/2026122410204321676"
+      },
+      {
+       "title": "첫 국가과학기술자 17명 선정…'과제' 아닌 '사람'에 투자한다",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261224_0003922378"
+      },
+      {
+       "title": "첫 '리더급 국가과학기술자' 17명 선정…연 1억 자율 연구비·대통령 지...",
+       "source": "뉴스웍스",
+       "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907956"
+      },
+      {
+       "title": "첫 국가과학기술자 17명…정부는 왜 과제가 아닌 사람에 투자하나",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026122410231406548"
+      },
+      {
+       "title": "과제 대신 사람 키운다… 과기정통부, 국가과학기술자 17명 첫 선정",
+       "source": "중앙일보",
+       "link": "https://www.joongang.co.kr/article/25490547"
+      },
+      {
+       "title": "정부, 첫 '리더급 국가과학기술자' 17명 선정…최대 5억 지원",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/it-science/general-science/6397685"
+      },
+      {
+       "title": "과기정통부, '국가과학기술자' 17명 첫 선정…최대 5년간 연 1억원 지원",
+       "source": "디지털투데이",
+       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725197"
+      }
+     ]
+    },
+    {
+     "title": "민간 고용평등상담실, 내년 전국 19곳으로 복원",
+     "desc": "당초 정부안에는 13곳의 운영 예산이 반영됐으나 여성노동계의 지속적인 복원 요구와 국회의 예산 증액으로 6곳이 추가됐다. 고용노동부(장관 김영훈)는 직장 내 성희롱·성차별 피해 노동자 지원을 강화하기 위해 2027년...",
+     "link": "https://www.womennews.co.kr/news/articleView.html?idxno=286089",
+     "naver_link": "https://n.news.naver.com/mnews/article/310/0000142944?sid=102",
+     "source": "여성신문",
+     "pub": "2026-12-24T11:44+09:00",
+     "keyword": "고용노동부+여성",
+     "section": "정부정책동향",
+     "sub": "고용노동부",
+     "alt_sections": {},
+     "summary": "고용노동부가 민간 고용평등상담실을 내년 전국 19곳으로 복원하며 직장 내 성희롱·성차별 피해 상담 지원을 이어간다고 밝혔다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "의사과학자 양성 연구중심의대…'별도 정원' 추진",
+     "desc": "이는 교육부 장관이 일정 수준 이상 연구역량과 교육여건을 갖춘 대학을 의사과학자 양성 목적 연구중심의대 설치 대학으로 지정할 수 있도록 하는 게 골자다. 연구중심의대 입학정원은 다른 일반 의대 입학정원과 별도로...",
+     "link": "https://www.dailymedi.com/news/news_view.php?wr_id=944066",
+     "naver_link": "https://www.dailymedi.com/news/news_view.php?wr_id=944066",
+     "source": "데일리메디",
+     "pub": "2026-12-28T05:34+09:00",
+     "keyword": "교육부+과학",
+     "section": "정부정책동향",
+     "sub": "교육부",
+     "alt_sections": {
+      "참고보도": "인재·채용"
+     },
+     "summary": "교육부 장관이 연구역량을 갖춘 대학을 연구중심의대로 지정할 수 있도록 하는 법안이 발의돼 별도 정원 배정이 추진된다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "포스텍 의대 설립 길 열리나…연구중심의대 정원 별도 배정 법안 발의",
+       "source": "메디게이트뉴스",
+       "link": "https://www.medigatenews.com/news/2176734056"
+      }
+     ]
+    },
+    {
+     "title": "정부, 내년 민간 GPU 6000장 빌려 산·학·연 지원…3870억 투입",
+     "desc": "과학기술정보통신부와 정보통신산업진흥원(NIPA)은 지난 24일 '2027년도 AI컴퓨팅자원 운영기관 모집 공고'를 냈다. 운영기관은 이용자 선정·관리, 공급사 협약, 비용 정산 등을 맡는다. 사업비 중 3845억원 안팎은...",
+     "link": "https://www.dt.co.kr/article/12102570?ref=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/029/0003066421?sid=105",
+     "source": "디지털타임스",
+     "pub": "2026-12-27T16:45+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부와 NIPA가 AI컴퓨팅자원 운영기관을 모집하며, 내년 민간 GPU 6000장을 빌려 산·학·연을 지원하는 데 3870억 원을 투입한다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "2500억 투입되는 '모두의 AI'…내년엔 이용자 확보·서비스 경쟁 시험대",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/it-science/internet-platform/6398573"
+      },
+      {
+       "title": "정부 GPU 새해 2월 말 배분…활용 효율도 높인다",
+       "source": "지디넷코리아",
+       "link": "https://zdnet.co.kr/view/?no=20261224095831"
+      }
+     ]
+    },
+    {
+     "title": "인공지능 활용해 수업했더니… 어라, 비판적 사고력이 늘었네",
+     "desc": "교육부는 2025년 11월 ‘모두를 위한 인공지능 인재양성 방안’을 발표하며 선도 학교 중심으로 인공지능... “처음에는 에이아이를 잘 쓸 줄 몰라 ‘이거 답이 뭐야’라고 질문했다”는 다찬은 “과학 시간에 ‘넌 나의...",
+     "link": "https://h21.hani.co.kr/arti/society/society_general/60370.html",
+     "naver_link": "https://n.news.naver.com/mnews/article/036/0000054647?sid=102",
+     "source": "한겨레",
+     "pub": "2026-12-27T09:32+09:00",
+     "keyword": "교육부+과학",
+     "section": "정부정책동향",
+     "sub": "교육부",
+     "alt_sections": {},
+     "summary": "교육부의 모두를 위한 인공지능 인재양성 방안 아래 선도학교 수업에서 비판적 사고력이 늘었다는 결과가 전해졌다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "성별영향평가센터·양성평등센터 '성평등센터'로 통합…내년 16곳 운영",
+     "desc": "성평등가족부는 지역 성평등정책 전달체계 개편안을 마련하고 내년부터 지역 성평등센터 16곳을 운영한다고 16일 밝혔다. 현재 전국에는 성별영향평가센터 16곳과 양성평등센터 6곳이 있다. 성별영향평가센터는 지방정부...",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=99292",
+     "naver_link": "https://www.eroun.net/news/articleView.html?idxno=99292",
+     "source": "이로운넷",
+     "pub": "2026-12-25T20:06+09:00",
+     "keyword": "성평등가족부",
+     "section": "정부정책동향",
+     "sub": "성평등가족부·여성가족부",
+     "alt_sections": {},
+     "summary": "성평등가족부는 지역 성평등정책 전달체계 개편안을 마련해 내년부터 지역 성평등센터 16곳을 운영한다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "공공기관 2차 이전 발표했지만 지원법 늦어져 '고용공백' 우려",
+     "desc": "법안은 내년 초 국회를 통과하더라도 공공기관이 옮겨가기 시작한 뒤인 2028년에야 시행될 전망이다. 최근 정부가 발표한 이전 계획의 지원 과제 55건 중 고용노동부가 맡은 3건은 배우자 실업급여와 취업 지원...",
+     "link": "https://www.mk.co.kr/article/12242997",
+     "naver_link": "https://n.news.naver.com/mnews/article/009/0005782795?sid=101",
+     "source": "매일경제",
+     "pub": "2026-12-25T17:16+09:00",
+     "keyword": "고용노동부+공공기관",
+     "section": "정부정책동향",
+     "sub": "고용노동부",
+     "alt_sections": {},
+     "summary": "정부의 2차 공공기관 지방이전 계획에 따라 지원법 제정이 늦어져 고용공백 우려가 제기됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "지방 이전 공공기관, 파업 저울질...교섭대상 될까?",
+       "source": "YTN",
+       "link": "https://www.ytn.co.kr/_ln/0103_202612252332507417"
+      },
+      {
+       "title": "경영평가때 ‘가점’ 준다는데… 2차 지방이전 대상 중 9%뿐",
+       "source": "국민일보",
+       "link": "https://www.kmib.co.kr/article/20261224501921"
+      },
+      {
+       "title": "한은 노조 ‘사상 첫 파업’ 실무 검토… 농협 이전에 농민단체도 반발",
+       "source": "서울신문",
+       "link": "https://www.seoul.co.kr/news/publicnews/policy_admin/public_org/2026/12/25/20261225006003?wlog_tag3=naver"
+      },
+      {
+       "title": "한은·농협엔 ‘지방이전 가점’ 무용지물…174곳 중 9%만 적용",
+       "source": "국민일보",
+       "link": "https://www.kmib.co.kr/article/20261224501438"
+      },
+      {
+       "title": "한은, 사상 첫 파업 실무 검토… 농협 이전에 ‘농심’도 술렁",
+       "source": "서울신문",
+       "link": "https://www.seoul.co.kr/news/economy/2026/12/24/20261224500255?wlog_tag3=naver"
+      },
+      {
+       "title": "“공공기관 아닌데 지방 가라고요?”…이전 대상 174곳 중 49곳은 공운법...",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1731793/?sc=Naver"
+      },
+      {
+       "title": "\"세종행 날벼락, 차라리 퇴사\"...전문 인력 줄줄이 떠나나",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/finance/2026/12/24/2026122414103272152"
+      },
+      {
+       "title": "한은 이전, ‘사상 첫 파업’ 채비-‘세종 사무소 명시’ 입법 공방으로...",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/economy/economy_general/1293522.html"
+      },
+      {
+       "title": "민주당, 일몰법안 처리 압박 속 공공기관 이전 입법 추진",
+       "source": "아주경제",
+       "link": "https://www.ajunews.com/view/20261224104512747"
+      },
+      {
+       "title": "\"미화·보안 자회사가 금융기관?\"…공공기관 지방이전 '숫자 부풀리기'...",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261224000671"
+      },
+      {
+       "title": "공공기관 174곳 중 제주에 단 1곳…정부, 후속 대책 마련",
+       "source": "EBN",
+       "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1735222"
+      },
+      {
+       "title": "공공기관 174곳 중 제주 1곳… 제주도의원 45명 전원 청와대 앞으로",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612271446524840"
+      },
+      {
+       "title": "'174곳 중 1곳' 제주 반발에 정부 TF… 공공기관 추가 이전은 미정",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612251432049064"
+      },
+      {
+       "title": "‘공공기관 174곳 중 달랑 1곳 이전’ 버스 떠났는데…위성곤, 정부 ‘T...",
+       "source": "세계일보",
+       "link": "https://www.segye.com/newsView/20261225503361?OutUrl=naver"
+      },
+      {
+       "title": "뿔난 제주 달래기?…정부 “제주 발전 TF 만든다”",
+       "source": "매일경제",
+       "link": "https://www.mk.co.kr/article/12242771"
+      },
+      {
+       "title": "정부-제주도, 가칭 제주 발전 관계부처 TF 구성…30일 첫 회의",
+       "source": "KBS",
+       "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748458&ref=A"
+      },
+      {
+       "title": "거센 반발에 화들짝?…제주 관련 TF 구성",
+       "source": "KBS",
+       "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748195&ref=A"
+      },
+      {
+       "title": "‘公기관 1곳 이전’ 뿔난 제주 달래기?…정부 “제주 발전 TF 만들겠다...",
+       "source": "동아일보",
+       "link": "https://www.donga.com/news/Politics/article/all/20261224/135265040/2"
+      },
+      {
+       "title": "정부 제주 발전 TF 발표에… 성탄절 1인 시위 철회한 위성곤 지사",
+       "source": "서울신문",
+       "link": "https://www.seoul.co.kr/news/society/2026/12/24/20261224500322?wlog_tag3=naver"
+      },
+      {
+       "title": "닻 올린 제주 발전 관계부처 TF \"잠재력 살려 실질적 발전대책 마련\"",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/politics/2026/12/24/2026122417390591727"
+      },
+      {
+       "title": "'지방으로 1곳 이전' 제주 반발에…정부, '제주 발전 TF' 띄운다",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=05028246645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "정부-제주도, 공공기관 이전 후속 대책 TF 출범",
+       "source": "KBS",
+       "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747638&ref=A"
+      },
+      {
+       "title": "‘1곳이 웬 말’ 반발에…정부, ‘제주 발전 관계부처 TF’ 출범",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/assembly/1293595.html"
+      },
+      {
+       "title": "공공기관 ‘단 1곳’ 제주 반발에 정부 후속 대책···‘제주 발전 TF’...",
+       "source": "경향신문",
+       "link": "https://www.khan.co.kr/article/202612241849001"
+      },
+      {
+       "title": "‘공공기관 1곳 이전’ 제주 반발…정부, 발표 하루만에 보완 TF 출범",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10980097?ref=naver"
+      },
+      {
+       "title": "공공기관 제주 이전 단 1곳 '반발'…정부, 제주발전TF 구성",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261224_0003923713"
+      },
+      {
+       "title": "제주 발전 '관계부처 TF' 출범…'공공기관 지방이전' 후속 조치",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261224_0003923692"
+      },
+      {
+       "title": "공공기관 이전 174곳 중 제주 1곳…반발에 하루 만에 TF 구성",
+       "source": "SBS",
+       "link": "https://biz.sbs.co.kr/article_hub/20000355008?division=NAVER"
+      },
+      {
+       "title": "공공기관 이전 '홀대' 반발에…정부, 하루 만에 제주발전TF 구성",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/local/jeju/6398490"
+      },
+      {
+       "title": "정부, ‘지방이전 홀대 논란’ 제주 발전 위한 TF 출범",
+       "source": "KBS",
+       "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747600&ref=A"
+      },
+      {
+       "title": "제주 '공공기관 1곳 이전' 반발에…정부, 제주 발전 TF 출범(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261224158051001?input=1195m"
+      },
+      {
+       "title": "정부·제주도, '제주 발전 관계부처 TF' 출범…30일 첫 회의",
+       "source": "BBS",
+       "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127095"
+      },
+      {
+       "title": "공공기관 이전 제주 후속대책 논의 본격화…정부 관계부처 TF 출범",
+       "source": "BBS",
+       "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127093"
+      }
+     ]
+    },
+    {
+     "title": "與野 희귀질환 제도 개선 맞손…치료제 만든 제약사 수혜 촉각",
+     "desc": "과학기술정보통신부는 기존 예산에 더해 내년도 미래대응기금에 ‘희귀·난치질환 유전자·세포치료제 사업화 및 투자생태계 구축’ 사업 예산 250억원을 추가 반영했다. 초희귀 혈액·면역질환(발작성 야간혈색소뇨증...",
+     "link": "https://www.hankyung.com/article/2026122413251",
+     "naver_link": "https://n.news.naver.com/mnews/article/015/0005369551?sid=100",
+     "source": "한국경제",
+     "pub": "2026-12-24T17:40+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부는 내년도 미래대응기금에 희귀·난치질환 유전자·세포치료제 사업화 예산 250억 원을 추가 반영했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "[단독] 배경훈 과기장관 첫 CES행…'피지컬 AI 1강' 승부수",
+     "desc": "배경훈 부총리 겸 과학기술정보통신부 장관이 다음 달 미국에서 열리는 세계 최대 가전·IT 전시회 CES에 참석하기로 한 것으로 확인됐습니다. 과기정통부 출범 이후 장관이 직접 찾는 건 처음으로 정부가 목표로 내건...",
+     "link": "https://biz.sbs.co.kr/article_hub/20000354869?division=NAVER",
+     "naver_link": "https://n.news.naver.com/mnews/article/374/0000551225?sid=101",
+     "source": "SBS",
+     "pub": "2026-12-24T11:46+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "배경훈 부총리 겸 과기정통부 장관이 다음 달 미국 CES에 참석할 예정이라고 단독 보도했다. 과기정통부 출범 이후 장관이 직접 찾는 첫 행사다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 584
+  },
+  "유관기관동향": {
+   "items": [
+    {
+     "title": "[아침마당] 에트리샛의 작은 신호, K-LEO의 별이 되기를",
+     "desc": "유준규 ETRI 위성시스템연구실장 2025년 11월 27일, 누리호에 실린 큐브위성 12기 가운데 에트리샛(ETRISat)은 맨... ETRI와 기업들은 2030년을 목표로 6G 표준 기반 저궤도 통신위성 2기를 개발하고 있고, 에트리샛2도 준비하고...",
+     "link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2242873",
+     "naver_link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2242873",
+     "source": "충청투데이",
+     "pub": "2026-12-28T06:02+09:00",
+     "keyword": "ETRI",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "ETRI 위성시스템연구실장이 2025년 누리호 발사 큐브위성 에트리샛을 소개하고, 2030년 목표 6G·위성 기술 개발 방향을 제시했다.",
+     "importance": "★☆☆",
+     "author": "유준규 ETRI 위성시스템연구실장",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "“논문 몇 편보다 세상에 없던 연구 하나”… 포스텍의 40년",
+     "desc": "61명으로 1위를 차지한 서울대와 50명인 KAIST에 이어 전국 3위다. 포스텍의 전임교원 수는 294명으로 서울대(2367명)의 약 8분의 1이지만 수상자 수는 서울대의 약 60%로 교원 규모 대비 수상 밀도는 국내 최상위다. 올해...",
+     "link": "https://www.donga.com/news/It/article/all/20261227/135270983/2",
+     "naver_link": "https://n.news.naver.com/mnews/article/020/0003772738?sid=105",
+     "source": "동아일보",
+     "pub": "2026-12-28T00:33+09:00",
+     "keyword": "KAIST",
+     "section": "유관기관동향",
+     "sub": "4대 과학기술원",
+     "alt_sections": {},
+     "summary": "포스텍이 창립 40년을 맞아 논문 수보다 세상에 없던 연구를 강조하며 교수 연구 성과와 수상 실적을 소개했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "에기연, AX·GX로 ‘국가 에너지 대전환’ 선도…연구혁신·사업화 ‘방...",
+     "desc": "그는 \"출연연은 원천기술을 꾸준히 개발해 왔지만 실증 데이터와 시험방법·표준역량 및 경험이 부족해... 게 출연연의 현실\"이라며 \"GX센터는 연구원 캠퍼스를 하나의 거대한 실증 공간으로 활용해 개발된 기술의...",
+     "link": "https://www.dt.co.kr/article/12102563?ref=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/029/0003066438?sid=105",
+     "source": "디지털타임스",
+     "pub": "2026-12-27T18:26+09:00",
+     "keyword": "출연연",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "에기연이 AX·GX 기반 국가 에너지 대전환 선도와 연구혁신·사업화 방향을 제시했으며, GX센터는 연구원 캠퍼스를 실증 공간으로 활용할 계획을 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "김종훈 에기연 GX센터장 “시장에서 쓰이는 에너지 기술 만들겠다”",
+       "source": "디지털타임스",
+       "link": "https://www.dt.co.kr/article/12102577?ref=naver"
+      }
+     ]
+    },
+    {
+     "title": "[인터뷰] 배충식 총장 \"KAIST, 기본이 강한 과학의 미래로 간다\"",
+     "desc": "2026년도 저물고 있던 12월 22일 배충식 한국과학기술원(KAIST) 총장을 집무실에서 만났다. 배 총장은 지난 7월 제18대 KAIST 총장으로 취임했다. 이어 8월 10일 배 총장이 직접 KAIST의 미래 모습 등을 담은 프레젠테이션을...",
+     "link": "http://www.inews24.com/view/9992101",
+     "naver_link": "https://n.news.naver.com/mnews/article/031/0001087219?sid=105",
+     "source": "아이뉴스24",
+     "pub": "2026-12-27T09:05+09:00",
+     "keyword": "KAIST",
+     "section": "유관기관동향",
+     "sub": "4대 과학기술원",
+     "alt_sections": {
+      "참고보도": "인재·채용"
+     },
+     "summary": "2026년 7월 취임한 배충식 KAIST 총장이 학교 운영 방향을 밝혔으며, 기본이 강한 과학의 미래를 강조했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "교사가 국산 AI모델로 교과맞춤 튜터 제작, 팀모노리스 교사개발자과정...",
+     "desc": "연수는 한국과학창의재단이 발주한 ‘2026 기업연계 정보교원 역량강화 프로젝트’에 따라 추진됐다. 교육 과정은 컨소시엄에 참여한 한국컴퓨터교육학회가 담당했다.",
+     "link": "https://www.dt.co.kr/article/12102341?ref=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/029/0003066191?sid=105",
+     "source": "디지털타임스",
+     "pub": "2026-12-24T16:53+09:00",
+     "keyword": "과학창의재단",
+     "section": "유관기관동향",
+     "sub": "한국과학창의재단",
+     "alt_sections": {},
+     "summary": "한국과학창의재단이 발주한 '2026 기업연계 정보교원 역량강화 프로젝트'에 따라 교사 연수가 진행됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "웹앱 만드는 교사와 수업하는 교사가 한 팀으로, 팀모노리스 바이브톤 ...",
+       "source": "디지털타임스",
+       "link": "https://www.dt.co.kr/article/12102340?ref=naver"
+      },
+      {
+       "title": "팀모노리스, AI 수업 직접 설계하는 정보교사 연수 운영",
+       "source": "경상일보",
+       "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076143"
+      },
+      {
+       "title": "팀모노리스, AI 수업 설계·제작 역량 강화 위한 정보교사 연수 진행",
+       "source": "한국강사신문",
+       "link": "https://www.lecturernews.com/news/articleView.html?idxno=215907"
+      },
+      {
+       "title": "팀모노리스, AI 도구 활용 넘어 수업 설계·제작까지… 정보교사 심화 ...",
+       "source": "동아일보",
+       "link": "https://edu.donga.com/news/articleView.html?idxno=114634"
+      }
+     ]
+    },
+    {
+     "title": "'베테랑' 은퇴 연구자 기업에 투입하니…자금 유치하고 매출↑",
+     "desc": "KIST \"엘케이켐·넥스젤바이오텍 등 재투입 효과 입증\" 정년퇴직한 연구자의 도움을 받은 기업들이 개발자금을 유치하거나 매출을 큰 폭으로 늘리는 등 성과를 거둔 것으로 나타났다. 한국과학기술연구원(KIST)은 24일...",
+     "link": "https://www.yna.co.kr/view/AKR20261224114000017?input=1195m",
+     "naver_link": "https://n.news.naver.com/mnews/article/001/0016519543?sid=105",
+     "source": "연합뉴스",
+     "pub": "2026-12-24T15:26+09:00",
+     "keyword": "KIST",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "정년퇴직 연구자를 재고용해 중소기업에 투입한 KIST 사업에서 엘케이켐 등 기업이 개발자금을 유치하거나 매출이 크게 늘었다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "정년 후 KIST 베테랑 연구자, 중소기업 인허가 문턱 낮추고 매출도 높여",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261227000035"
+      },
+      {
+       "title": "[사이언스게시판] 국립과천과학관, 수소·AI 담은 '전시관 속 전시관' 개...",
+       "source": "동아사이언스",
+       "link": "https://www.dongascience.com/news/view/81582"
+      },
+      {
+       "title": "은퇴 과학자 투입했더니…중소기업 매출 50% 성장",
+       "source": "매일경제",
+       "link": "https://www.mk.co.kr/article/12242372"
+      },
+      {
+       "title": "은퇴 연구자 다시 현장으로…KIST, 중소기업 사업화 지원",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1731582/?sc=Naver"
+      },
+      {
+       "title": "[사이언스 리포트] KIST '은퇴 연구자 기업행'·POSTECH 'AI로 찾은 새 합...",
+       "source": "뉴스웍스",
+       "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907971"
+      }
+     ]
+    },
+    {
+     "title": "'GIST-Arm 스쿨' 반도체설계아카데미 2027년 교육생 모집",
+     "desc": "광주과학기술원(GIST·총장 임기철)은 반도체 설계 분야의 실무형 전문인력 양성을 위한 'GIST-암(Arm) 스쿨' 반도체설계아카데미의 2027년 교육생을 모집한다고 24일 밝혔다. 교육을 담당하는 GIST...",
+     "link": "https://www.etnews.com/20261224000145",
+     "naver_link": "https://n.news.naver.com/mnews/article/030/0003500531?sid=102",
+     "source": "전자신문",
+     "pub": "2026-12-24T13:28+09:00",
+     "keyword": "GIST",
+     "section": "유관기관동향",
+     "sub": "4대 과학기술원",
+     "alt_sections": {},
+     "summary": "광주과학기술원(GIST)이 반도체 설계 실무형 인력 양성을 위한 반도체설계아카데미 2027년 교육생을 모집한다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "광주과기원, 'GIST-Arm 스쿨' 반도체 설계 교육생 모집",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261224_0003922569"
+      },
+      {
+       "title": "AI 반도체부터 물리설계까지…GIST, 실무 인재 키운다",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20130559?ref=naver"
+      }
+     ]
+    },
+    {
+     "title": "AI가 낸 답, 직접 검증하라…KAIST, 수업·평가 전면 개편",
+     "desc": "■ 대학 교육 패러다임 AI 중심 재편: KAIST가 내년 봄학기부터 수업을 AI 미사용·보조·핵심 활용 등... KAIST, 수업·평가 방식 전면 개편...AI가 낸 답 구술시험으로 검증 핵심 요약: KAIST가 내년 봄학기부터 수업을 AI...",
+     "link": "https://www.sedaily.com/article/20130640?ref=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/011/0004696257?sid=101",
+     "source": "서울경제",
+     "pub": "2026-12-24T10:23+09:00",
+     "keyword": "KAIST",
+     "section": "유관기관동향",
+     "sub": "4대 과학기술원",
+     "alt_sections": {},
+     "summary": "KAIST가 내년 봄학기부터 수업을 AI 미사용·보조·핵심 활용 등으로 나누고 평가 방식을 개편한다고 보도됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "국힘 최수진, '女의원 최초' 한림원 정회원 선정",
+     "desc": "최수진 국민의힘 의원이 국내 여성 국회의원 가운데 처음으로 한국공학한림원 정회원에 선정됐다. 한국공학한림원(NAEK·National Academy of Engineering of Korea, 이하 한림원)은 23일 최 의원을 포함한...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=03116006645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "naver_link": "https://n.news.naver.com/mnews/article/018/0006430488?sid=100",
+     "source": "이데일리",
+     "pub": "2026-12-24T10:03+09:00",
+     "keyword": "공학한림원",
+     "section": "유관기관동향",
+     "sub": "과학기술한림원",
+     "alt_sections": {},
+     "summary": "최수진 국민의힘 의원이 여성 국회의원 가운데 처음으로 한국공학한림원 정회원에 선정됐다. 한국공학한림원은 신입 정회원 48명 명단을 발표했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "여성과학기술인",
+     "related": [
+      {
+       "title": "최수진, 여성 국회의원 최초로 한국공학한림원 정회원 선정",
+       "source": "여성신문",
+       "link": "https://www.womennews.co.kr/news/articleView.html?idxno=286080"
+      }
+     ]
+    }
+   ],
+   "note": null,
+   "candidates": 498
+  },
+  "여성과학기술인": {
+   "items": [],
+   "note": null,
+   "candidates": 17
+  },
+  "참고보도": {
+   "items": [
+    {
+     "title": "연고대 반도체학과 합격자 60% 등록 포기…의대 등록 포기는 감소",
+     "desc": "올해 입시에서는 이공계의 인기도 높았다. 4대 과학기술원의 수시 지원자는 3만3349명으로 역대 가장 많았고, 서울 지역 8개 의대 지원자는 1만6181명으로 최근 10년 사이 가장 적었다. 그러나 의대와 계약학과에 모두...",
+     "link": "https://www.munhwa.com/article/11641499?ref=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/021/0002842788?sid=102",
+     "source": "문화일보",
+     "pub": "2026-12-27T21:36+09:00",
+     "keyword": "이공계",
+     "section": "참고보도",
+     "sub": "인재·채용",
+     "alt_sections": {},
+     "summary": "연·고대 반도체 계약학과 수시 합격자의 60%가 등록을 포기했고, 4대 과기원 수시 지원자는 역대 최多였다고 보도했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "'의대 쏠림' 여전…연·고대 반도체 수시 합격자 60% 등록 포기",
+       "source": "대전일보",
+       "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2323197"
+      },
+      {
+       "title": "[단독] 2027수시 SKY 1차추합 2535명(35.6%) '확대'.. '지역의사발 연쇄 이...",
+       "source": "베리타스알파",
+       "link": "https://www.veritas-a.com/news/articleView.html?idxno=645008"
+      }
+     ]
+    },
+    {
+     "title": "\"딸 있는 아빠는 그럴 수도\"…성추행 피해에 황당 발언한 간부",
+     "desc": "성추행 피해를 호소한 직원에게 가해자를 두둔하는 발언을 한 정부출연연구기관 간부가 항소심에서도... 26일 뉴시스에 따르면 대전지법 형사항소4부(부장판사 구창모)는 남녀고용평등과 일·가정 양립 지원에 관한 법률...",
+     "link": "https://www.mt.co.kr/society/2026/12/26/2026122621080790524",
+     "naver_link": "https://n.news.naver.com/mnews/article/008/0005460396?sid=102",
+     "source": "머니투데이",
+     "pub": "2026-12-26T21:17+09:00",
+     "keyword": "일가정양립+연구",
+     "section": "참고보도",
+     "sub": "일·가정양립",
+     "alt_sections": {},
+     "summary": "성추행 피해를 호소한 직원에게 가해자를 두둔한 정부출연연구기관 전직 간부의 일·가정 양립법 위반 혐의 항소심 벌금형 소식을 전했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "“딸 있는 아빠들 그럴 수도”…성추행 신고 여직원에 막말한 간부",
+       "source": "중앙일보",
+       "link": "https://www.joongang.co.kr/article/25490983"
+      },
+      {
+       "title": "“딸 둔 아빠 그럴 수도 있어”...추행 신고 무마 시도에 항소심도 벌금...",
+       "source": "경기일보",
+       "link": "https://www.kyeonggi.com/article/20261226580015"
+      },
+      {
+       "title": "\"나이 많은 아빠들은 그럴 수 있다\"…성추행 신고 무마하려던 연구소 간...",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1732139/?sc=Naver"
+      },
+      {
+       "title": "추행 피해 호소에 \"신고되면 감점\" 모 정부출연 연구원, 항소심도 벌금...",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261224_0003923661"
+      }
+     ]
+    },
+    {
+     "title": "유럽·미국 학계 “한중연 통폐합·이전, 함부로 추진하면 안 돼”",
+     "desc": "‘제2차 공공기관 지방 이전 계획’ 등에 따라 한국고전번역원·동북아역사재단과 통폐합돼 전남 광주 이전 대상으로 지정된 한국학중앙연구원(한중연)이 “학술 기관의 고유 기능과 전문성, 학문적 자율성을 고려하지...",
+     "link": "https://www.chosun.com/international/international_general/2026/12/26/3SKFDSNQMRFTJDGBMER4ZI2DPM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "naver_link": "https://n.news.naver.com/mnews/article/023/0004017642?sid=104",
+     "source": "조선일보",
+     "pub": "2026-12-26T05:51+09:00",
+     "keyword": "공공기관+통폐합",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "제2차 공공기관 지방이전 계획에 따른 한국학중앙연구원의 통폐합·이전에 대해 해외 학계가 우려를 표명했다고 전했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "교육부 소관 기관도 '지방이전' 반발…\"특수성 고려 없어\"",
+       "source": "TV조선",
+       "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590034.html"
+      },
+      {
+       "title": "교육부 유관 기관도 줄줄이 지방행…교직원공제회·학계 반발 확산",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/society/education/6398233"
+      },
+      {
+       "title": "“독도 영토주권을 누가 포기하는가”…동북아역사재단·한중연, 전남광...",
+       "source": "문화일보",
+       "link": "https://www.munhwa.com/article/11641010?ref=naver"
+      }
+     ]
+    },
+    {
+     "title": "“다른 선진국들은 못 해낸 일”…WP, 한국 출산율 반등 배경에 주목",
+     "desc": "특히 2024년부터 시행된 일·가정 양립정책을 긍정적으로 봤다. 고용보험을 통한 육아휴직 급여 지급... 경제협력개발기구(OECD) 연구결과를 인용해 “현금성 지원은 출산율을 높이는 효과가 미미하거나 일시적일 뿐”...",
+     "link": "https://www.mk.co.kr/article/12242707",
+     "naver_link": "https://n.news.naver.com/mnews/article/009/0005782616?sid=101",
+     "source": "매일경제",
+     "pub": "2026-12-25T08:22+09:00",
+     "keyword": "일가정양립+연구",
+     "section": "참고보도",
+     "sub": "일·가정양립",
+     "alt_sections": {},
+     "summary": "워싱턴포스트가 2024년 시행된 일·가정 양립정책과 육아휴직 급여 확대를 한국 출산율 반등의 배경으로 주목했다고 보도했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "아이와 출근해도 밤 8시까지 안심… “직장 어린이집 덕분이죠”",
+     "desc": "당시 본사 하나로 시작했던 어린이집은 연구·개발 시설인 ‘R&I센터’가 있는 경기 용인과 생산 시설인... “일·가정 양립 만드는 게 복지\" 아모레퍼시픽이 직원들의 ‘쉴 권리’ 보장에 적극적인 것도, 일·가정을 모두...",
+     "link": "https://www.chosun.com/culture-life/culture_general/2026/12/25/MYO26MFA4NHYHOROZAYXTWKQZU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "naver_link": "https://n.news.naver.com/mnews/article/023/0004017434?sid=103",
+     "source": "조선일보",
+     "pub": "2026-12-25T00:32+09:00",
+     "keyword": "일가정양립+연구",
+     "section": "참고보도",
+     "sub": "일·가정양립",
+     "alt_sections": {},
+     "summary": "아모레퍼시픽이 직원들의 일·가정 양립을 위해 운영하는 직장 어린이집과 쉴 권리 보장 사례를 소개했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "제주 1곳·경남 6곳…공공기관 지방 이전에 여당마저 '발끈'",
+     "desc": "이마저도 진주 혁신도시에 있는 한국저작권위원회와 통폐합이 예정돼 있다. 민주당 경남도당은 발전공기업 5사의 통합본사 유치를 비롯해 조선·방산·원전·우주항공 등 경남 주력산업과 연계한 공공기관의 추가 이전을...",
+     "link": "https://www.hankyung.com/article/202612240727i",
+     "naver_link": "https://n.news.naver.com/mnews/article/015/0005369486?sid=100",
+     "source": "한국경제",
+     "pub": "2026-12-24T15:55+09:00",
+     "keyword": "공공기관+통폐합",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "제2차 공공기관 지방이전 계획의 지역별 배정에 대해 여당 내에서도 형평성 문제가 제기됐다고 보도했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "출범 1년 맞은 재경부·기획처, 得보다 失?…174개 기관 이전도 우려[세...",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10981027?ref=naver"
+      },
+      {
+       "title": "경남시장·군수협, 2차 공공기관 지방이전 전면 재검토 촉구",
+       "source": "노컷뉴스",
+       "link": "https://www.nocutnews.co.kr/news/6627565?utm_source=naver&utm_medium=article&utm_campaign=20261227213155"
+      },
+      {
+       "title": "참담한 2차 공공기관 이전, 경남 시민사회 뿔났다",
+       "source": "부산일보",
+       "link": "https://www.busan.com/view/busan/view.php?code=2026122718343686779"
+      },
+      {
+       "title": "\"174곳 중 6곳 이전 충격\" … 경남도민, 29일 공공기관 이전 계획 규탄대...",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026122717292765886"
+      },
+      {
+       "title": "경남, 공공기관 2차 이전 반발 확산…“원점 재검토” 요구",
+       "source": "뉴데일리",
+       "link": "https://pk.newdaily.co.kr/site/data/html/2026/12/25/2026122550011.html"
+      },
+      {
+       "title": "[기자의눈] 경남 홀대한 공공기관 이전…정부는 6곳 배정 근거 밝혀라",
+       "source": "아시아투데이",
+       "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010651"
+      },
+      {
+       "title": "2차 공공기관 이전 경남 홀대, 정치권 책임 공방으로 번져",
+       "source": "부산일보",
+       "link": "https://www.busan.com/view/busan/view.php?code=2026122710210812549"
+      },
+      {
+       "title": "조규일 진주시장 \"공공기관 이전 계획 재검토 촉구\"",
+       "source": "프레시안",
+       "link": "https://www.pressian.com/pages/articles/2026122510235034321?utm_source=naver&utm_medium=search"
+      },
+      {
+       "title": "김정호 김해乙 의원 \"한국발전, 경남 진주로 배치 돼야\"",
+       "source": "프레시안",
+       "link": "https://www.pressian.com/pages/articles/2026122516131500857?utm_source=naver&utm_medium=search"
+      },
+      {
+       "title": "공공기관 2차 이전 ‘경남 홀대’…18개 시군 단체장도 반발",
+       "source": "서울신문",
+       "link": "https://www.seoul.co.kr/news/publicnews/local_govern/2026/12/25/20261225500084?wlog_tag3=naver"
+      },
+      {
+       "title": "경상남도시장·군수협의회 “공공기관 이전 경남 홀대 전면 재검토”",
+       "source": "부산일보",
+       "link": "https://www.busan.com/view/busan/view.php?code=2026122511041357260"
+      },
+      {
+       "title": "홀대론·전략실종 '6곳 쇼크' 경남…발전공기업 통합본사 '승부처'",
+       "source": "노컷뉴스",
+       "link": "https://www.nocutnews.co.kr/news/6627189?utm_source=naver&utm_medium=article&utm_campaign=20261225111025"
+      },
+      {
+       "title": "박준 경남도의회 의장, 공공기관 이전계획 규탄 시위 … \"정부, 경남 무...",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026122423245970789"
+      },
+      {
+       "title": "청와대 간 박완수 경남지사 \"원칙 어긴 공공기관 2차 이전 계획, 전면 재...",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026122418301417993"
+      },
+      {
+       "title": "“이전 계획 전면 재검토” 청와대 1인 시위 나선 경남도지사",
+       "source": "부산일보",
+       "link": "https://www.busan.com/view/busan/view.php?code=2026122417422409600"
+      },
+      {
+       "title": "조규일 진주시장, 청와대서 공공기관 이전 재검토 촉구 1인 시위",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261224001021"
+      },
+      {
+       "title": "국힘, 정부 공공기관 이전 계획에 \"공정한 기준 없는 고무줄 잣대가 문...",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261224_0003923576"
+      },
+      {
+       "title": "공공기관 2차 이전 후폭풍…경남 정치권·지역사회 전면 재검토 촉구",
+       "source": "쿠키뉴스",
+       "link": "https://www.kukinews.com/article/view/kuk202612240153?mtm_campaign=naver"
+      },
+      {
+       "title": "'경남 이전 공공기관 6곳' 與 국회의원도 \"형평성 잃었다\"",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/local/busan-gyeongnam/6398281"
+      },
+      {
+       "title": "\"경남 홀대\" 박완수 지사, 국토부·청와대 항의 방문…1인시위 불사",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1731496/?sc=Naver"
+      },
+      {
+       "title": "공공기관 2차 이전 ‘경남 홀대론’…박완수 “원점 재검토하라”",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20130795?ref=naver"
+      },
+      {
+       "title": "정재욱 경남도의원 \"경남을 이렇게 홀대하고도 균형발전인가\"",
+       "source": "더팩트",
+       "link": "https://news.tf.co.kr/read/national/2405273.htm"
+      },
+      {
+       "title": "산은은 서울, 한은은 세종..정점식 \"공공기관 이전 고무줄 잣대\"",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612241123330755"
+      }
+     ]
+    },
+    {
+     "title": "공공기관 이전 경북 12곳 중 포항시 0곳…\"분원이라도\"",
+     "desc": "포항시가 희망한 기관 가운데 한국에너지기술평가원과 동북아역사재단은 전남광주, 한국과학창의재단은 대전, 한국산업기술진흥원은 대구로 간다. 한국환경공단은 수도권 폐기물 매립지에 있다는 사유로 잔류한다....",
+     "link": "https://www.dailian.co.kr/news/view/1732376/?sc=Naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/119/0003170992?sid=102",
+     "source": "데일리안",
+     "pub": "2026-12-27T20:33+09:00",
+     "keyword": "과학창의재단",
+     "section": "참고보도",
+     "sub": "기타 동향",
+     "alt_sections": {},
+     "summary": "2차 공공기관 지방이전에서 포항시가 희망한 기관 가운데 한국과학창의재단은 대전으로 가는 것으로 정해졌다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "참고보도",
+     "related": [
+      {
+       "title": "포항시, '제2차 공공기관 지방이전 계획' 포항 제외에 깊은 유감 표명",
+       "source": "대경일보",
+       "link": "https://www.dkilbo.com/news/articleView.html?idxno=565933"
+      },
+      {
+       "title": "포항시, 2차 공공기관 지방이전 대상 제외에 '유감'",
+       "source": "한국일보",
+       "link": "https://daily.hankooki.com/news/articleView.html?idxno=1439088"
+      },
+      {
+       "title": "2차 공공기관 경북 이전 12곳 중 유치 불발된 경주·포항, 재검토 촉구·...",
+       "source": "세계일보",
+       "link": "https://www.segye.com/newsView/20261224514926?OutUrl=naver"
+      },
+      {
+       "title": "공공기관 이전 제외에 경주 반발…포항도 유감",
+       "source": "연합뉴스TV",
+       "link": "http://www.yonhapnewstv.co.kr/news/AKR20261224163709qHD"
+      },
+      {
+       "title": "포항, 2차 공공기관 이전서 제외…유치전략 무산에 유감 표명",
+       "source": "노컷뉴스",
+       "link": "https://www.nocutnews.co.kr/news/6626987?utm_source=naver&utm_medium=article&utm_campaign=20261224162416"
+      },
+      {
+       "title": "포항시, 2차 공공기관 지방이전 대상 제외에 유감…후속 유치 전략 모색",
+       "source": "브레이크뉴스",
+       "link": "http://www.breaknews.com/1263902"
+      },
+      {
+       "title": "공공기관 한 곳도 못 받은 경주·포항 유감···경주는 배치 재검토 요...",
+       "source": "경향신문",
+       "link": "https://www.khan.co.kr/article/202612241620001"
+      },
+      {
+       "title": "공공기관 174곳 지방이전…포항은 한 곳도 없다",
+       "source": "이로운넷",
+       "link": "https://www.eroun.net/news/articleView.html?idxno=100501"
+      },
+      {
+       "title": "포항시 \"공공기관 지방 이전 '포항 제외' 깊은 유감\"[공공기관 이전]",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261224_0003923362"
+      },
+      {
+       "title": "공공기관 유치 불발된 경주·포항…재검토 요구·후속 대응(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261224104651053?input=1195m"
+      },
+      {
+       "title": "경북 올 공공기관 분산 배치 가능할까…허탈감 빠진 포항·경주",
+       "source": "매일신문",
+       "link": "https://www.imaeil.com/page/view/2026122411044694976"
+      },
+      {
+       "title": "2차 공공기관 지방이전서 포항 소외, 5개 유치 희망 모두 무산⋯“산업...",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2665214"
+      },
+      {
+       "title": "경북 공공기관 12곳 이전에도 포항·경주는 '허탈'",
+       "source": "매일신문",
+       "link": "https://www.imaeil.com/page/view/2026122316110577415"
+      }
+     ],
+     "moved_from": "유관기관동향"
+    },
+    {
+     "title": "[사설] 2차 공공기관 이전, 일자리·기업·인재에 성패",
+     "desc": "세종(행정·정책), 대전(과학기술·창업), 전남광주(에너지), 부산(해양·무역), 전북(농생명·자산운용) 등에 관련 기관을 집적하는 식이다. 이 원칙 아래 한국은행은 세종, 농협중앙회는 전북으로 이전하고...",
+     "link": "https://biz.heraldcorp.com/article/10979533?ref=naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/016/0002741358?sid=110",
+     "source": "헤럴드경제",
+     "pub": "2026-12-24T11:07+09:00",
+     "keyword": "사설+과학",
+     "section": "참고보도",
+     "sub": "기타 동향",
+     "alt_sections": {},
+     "summary": "2차 공공기관 이전이 지역별로 행정·과학기술·에너지 등 기관을 집적하는 원칙 아래 추진되며, 일자리·기업·인재에 성패가 달렸다고 짚었다.",
+     "importance": "★☆☆",
+     "author": "사설",
+     "move_to": "참고보도",
+     "related": [],
+     "moved_from": "기고칼럼"
+    }
+   ],
+   "note": null,
+   "candidates": 157
+  },
+  "기고칼럼": {
+   "items": [
+    {
+     "title": "[기고] 황금알 낳는 거위의 발목을 묶지 마라",
+     "desc": "한국과학기술기획평가원은 2024년 기준 반도체 핵심기술 5개 중 4개 분야의 기초역량에서 한국이 중국에 뒤졌다고 평가했다. 불 꺼지지 않는 연구실과 다크팩토리, 이것이 중국의 실력이다. 한국은 반도체 계약학과조차...",
+     "link": "https://www.hankyung.com/article/202612249423i",
+     "naver_link": "https://n.news.naver.com/mnews/article/015/0005369432?sid=101",
+     "source": "한국경제",
+     "pub": "2026-12-24T14:11+09:00",
+     "keyword": "기고+과학기술",
+     "section": "기고칼럼",
+     "sub": "과학기술 칼럼·기고",
+     "alt_sections": {},
+     "summary": "한국과학기술기획평가원이 2024년 반도체 핵심기술 5개 중 4개 분야 기초역량에서 한국이 중국에 뒤졌다고 평가했다는 점을 들어 연구 환경 규제를 풀어야 한다고 주장했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 11
+  }
+ }
+}
