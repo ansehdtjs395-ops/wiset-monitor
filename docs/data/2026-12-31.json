@@ -1,0 +1,1451 @@
+{
+ "generated": "2026-12-31T07:30:48.181260+09:00",
+ "start": "2026-12-30T07:30:46+09:00",
+ "end": "2026-12-31T07:30:48.181260+09:00",
+ "window_label": "12/30(수) 07:30 ~ 12/31(목) 07:30",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input": 163834,
+  "output": 24794,
+  "cache_read": 43827,
+  "cache_write": 6261,
+  "calls": 8,
+  "max_prompt": 73254,
+  "cost": 0.030001295000000004,
+  "cost_usd": 0.03
+ },
+ "sections": {
+  "WISET 직접 언급": {
+   "items": [
+    {
+     "title": "인하대, 바이오·로봇 분야 잇단 수상...대학원생부터 교수진까지 연구...",
+     "desc": "한국여성과학기술인육성재단(WISET)이 운영하는 여대학원생 공학연구팀제 지원사업은 여성 대학원생이 연구책임자로 참여해 공학 분야 연구를 주도하며 연구 역량과 리더십을 키울 수 있도록 지원하는 사업이다....",
+     "link": "https://www.ajunews.com/view/20261230110727611",
+     "naver_link": "https://www.ajunews.com/view/20261230110727611",
+     "source": "아주경제",
+     "pub": "2026-12-30T11:40+09:00",
+     "keyword": "WISET",
+     "section": "WISET 직접 언급",
+     "sub": "WISET 관련",
+     "alt_sections": {
+      "정부정책동향": "과학기술정보통신부",
+      "참고보도": "인재·채용"
+     },
+     "summary": "인하대 연구팀이 WISET이 운영하는 여대학원생 공학연구팀제 지원사업에서 대상과 우수상을 받았다. 이 사업은 여성 대학원생이 연구책임자로 공학 연구를 주도하도록 돕는다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "인하대, 항암 면역치료·대체당 연구로 WISET 대상·우수상",
+       "source": "cstimes.com",
+       "link": "https://www.cstimes.com/news/articleView.html?idxno=733891"
+      },
+      {
+       "title": "인하대 연구팀 2곳, WISET 대상·우수상…항암 면역치료·대체당 연구",
+       "source": "국제뉴스",
+       "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796601"
+      },
+      {
+       "title": "인하대 여성 대학원생 연구팀, 공학연구팀제 지원사업 '대상·우수상' 수...",
+       "source": "kihoilbo.co.kr",
+       "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045655"
+      },
+      {
+       "title": "차세대 항암 면역치료 플랫폼 연구…인하대 홍다운 팀, 과기부 장관상",
+       "source": "newstnt.com",
+       "link": "https://www.newstnt.com/news/articleView.html?idxno=736371"
+      },
+      {
+       "title": "인하대, 항암 면역치료·대체당 연구로 WISET 대상·우수상 수상",
+       "source": "kgnews.co.kr",
+       "link": "https://www.kgnews.co.kr/news/article.html?no=925679"
+      },
+      {
+       "title": "인하대 홍다운/신민경 연구팀 여대학원생 공학연구팀제 대상/우수상 수...",
+       "source": "베리타스알파",
+       "link": "https://www.veritas-a.com/news/articleView.html?idxno=645467"
+      }
+     ]
+    },
+    {
+     "title": "‘경력 단절’은 개선…‘임금 격차’는 여전",
+     "desc": "정부는 기존 여성새로일하기센터를 ‘여성경력온센터’로 개편해 여성의 생애주기별 경력개발을 적극 지원하고 여성 과학기술인의 경력 복귀도 돕기로 했다. 원민경 성평등부 장관은 “고용평등공시제 도입과...",
+     "link": "https://www.khan.co.kr/article/202612302054005",
+     "naver_link": "https://n.news.naver.com/mnews/article/032/0003492331?sid=102",
+     "source": "경향신문",
+     "pub": "2026-12-30T20:54+09:00",
+     "keyword": "여성과학기술인+경력복귀",
+     "section": "WISET 직접 언급",
+     "sub": "WISET 관련",
+     "alt_sections": {
+      "정부정책동향": "성평등가족부·여성가족부",
+      "여성과학기술인": "경력단절·젠더",
+      "참고보도": "일·가정양립"
+     },
+     "summary": "정부가 여성새로일하기센터를 여성경력온센터로 개편하고 여성 과학기술인의 경력 복귀를 돕기로 했다. 다만 남녀 임금 격차는 여전하다고 전했다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "정부정책동향",
+     "related": [
+      {
+       "title": "여성 월평균 임금, 남성보다 154만 원 적다",
+       "source": "womentimes.co.kr",
+       "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=109269"
+      },
+      {
+       "title": "30대 여성 고용률 10년 새 15%p 늘었지만…임금은 남성의 72%",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20132716?ref=naver"
+      },
+      {
+       "title": "여성 고용률 10년 새 5.2%p 올랐지만…성별 임금 격차는 여전",
+       "source": "ntoday.co.kr",
+       "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=132066"
+      },
+      {
+       "title": "30대 여성 고용률 10년 새 15.5%p 상승…'M-커브' 완화됐다",
+       "source": "ibabynews.com",
+       "link": "https://www.ibabynews.com/news/articleView.html?idxno=159253"
+      },
+      {
+       "title": "30대 여성 고용률 상승에 ‘M-커브’ 완화...성별임금격차는 여전",
+       "source": "여성신문",
+       "link": "https://www.womennews.co.kr/news/articleView.html?idxno=286281"
+      },
+      {
+       "title": "30대 여성 고용률 10년새 15%p 넘게 상승…'M자 곡선' 완화",
+       "source": "seouleconews.com",
+       "link": "http://www.seouleconews.com/news/articleView.html?idxno=95953"
+      },
+      {
+       "title": "10년 간 여성 경력단절 ‘M자 곡선’ 완화했지만···임금 격차 여전",
+       "source": "경향신문",
+       "link": "https://www.khan.co.kr/article/202612301110001"
+      },
+      {
+       "title": "[여성경제활동] 고용은 전진, 임금은 제자리",
+       "source": "00news.co.kr",
+       "link": "http://www.00news.co.kr/news/articleView.html?idxno=109162"
+      },
+      {
+       "title": "여성 고용률 10년 새 5.2%p 상승…30대 경력단절 완화·남성 육아휴직 급...",
+       "source": "kdpress.co.kr",
+       "link": "https://www.kdpress.co.kr/news/articleView.html?idxno=210570"
+      },
+      {
+       "title": "여성 고용률 10년 새 5.2%p 상승…성별 임금 격차는 여전",
+       "source": "newscammp.co.kr",
+       "link": "https://www.newscammp.co.kr/news/articleView.html?idxno=7529"
+      },
+      {
+       "title": "여성 고용률 오르고 남성 육아휴직 60% 급증…임금 격차는 여전",
+       "source": "아주경제",
+       "link": "https://www.ajunews.com/view/20261230092945015"
+      },
+      {
+       "title": "30대 여성 고용률 10년 새 15%p 늘었지만⋯남녀 임금 격차는 여전",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2666705"
+      },
+      {
+       "title": "30대 여성 고용률 큰 폭 상승...경력단절 줄고 임금 격차도 완화",
+       "source": "joongangenews.com",
+       "link": "https://www.joongangenews.com/news/articleView.html?idxno=574181"
+      },
+      {
+       "title": "출산·육아에 꺾이던 30대 여성 고용률 10년 새 15%p 이상 상승",
+       "source": "kado.net",
+       "link": "https://www.kado.net/news/articleView.html?idxno=2094625"
+      },
+      {
+       "title": "여성 고용률 10년 새 5.2%p 상승…여성 벤처기업 두 배 이상 늘어",
+       "source": "cstimes.com",
+       "link": "https://www.cstimes.com/news/articleView.html?idxno=733769"
+      }
+     ]
+    },
+    {
+     "title": "[여성일자리]⓶반도체·AI 첨단산업 질주에도 여성 인력은 '뒷걸음'",
+     "desc": "'여성과학기술인 연구개발(R&D) 경력복귀 지원사업' 예산은 2023년 120억원에서 지난해 71억7000만원으로 약 40% 줄었다. 지원 대상도 약 500명에서 300명 수준으로 축소됐다. 지원 종료 후 취업유지율은 2024년 97.2%에서...",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899656",
+     "naver_link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899656",
+     "source": "한스경제",
+     "pub": "2026-12-30T11:10+09:00",
+     "keyword": "여성과학기술인+경력복귀",
+     "section": "WISET 직접 언급",
+     "sub": "WISET 관련",
+     "alt_sections": {},
+     "summary": "여성과학기술인 R&D 경력복귀 지원사업 예산이 2023년 120억원에서 지난해 71억7000만원으로 약 40% 줄었고, 지원 대상도 약 500명에서 300명 수준으로 줄었다고 전했다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 24
+  },
+  "정부정책동향": {
+   "items": [
+    {
+     "title": "내년 6~12세 돌봄 정부지원 비율 최대 10%p 상향…양육 부담 완화",
+     "desc": "성평등가족부는 자녀 양육에 따른 가정의 부담을 완화하고 돌봄이 필요한 가정에 더욱 안정적으로 서비스를 제공하기 위해 내년 아이돌봄서비스 제도를 개선한다고 30일 밝혔다. 1일 은평구 서울시50플러스...",
+     "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148979027&call_from=naver_news",
+     "naver_link": "https://www.korea.kr/news/policyNewsView.do?newsId=148979027&call_from=naver_news",
+     "source": "정책브리핑",
+     "pub": "2026-12-30T17:15+09:00",
+     "keyword": "성평등가족부",
+     "section": "정부정책동향",
+     "sub": "성평등가족부·여성가족부",
+     "alt_sections": {},
+     "summary": "성평등가족부는 내년 아이돌봄서비스 제도를 개선해 6~12세 아동의 돌봄 정부지원 비율을 최대 10%p 높인다고 밝혔다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "초등학생 돌봄서비스 가정 부담 줄인다…정부 지원 확대",
+       "source": "아주경제",
+       "link": "https://www.ajunews.com/view/20261230083952807"
+      }
+     ]
+    },
+    {
+     "title": "'워라밸' 1위 전남, 꼴찌는 경북… 서울 '가사분담·여가' 점수 평균 이...",
+     "desc": "고용노동부는 30일 '2025년 기준 지역별 일·생활 균형 지수'를 발표했다. 노동부가 지역 단위의 일·생활... '생활'은 평일 여가시간이 0.5시간 늘고 여성 취업에 대한 긍정적 인식이 5.6%포인트(p) 높아진 부산이...",
+     "link": "https://www.hankookilbo.com/news/article/A2026123010140002743?did=NA",
+     "naver_link": "https://n.news.naver.com/mnews/article/469/0000974481?sid=102",
+     "source": "한국일보",
+     "pub": "2026-12-30T12:33+09:00",
+     "keyword": "고용노동부+여성",
+     "section": "정부정책동향",
+     "sub": "고용노동부",
+     "alt_sections": {},
+     "summary": "고용노동부가 2025년 기준 지역별 일·생활 균형 지수를 발표해 전남이 2년 연속 1위, 경북이 꼴찌를 기록했다고 밝혔다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "워라밸, 전남 2년째 으뜸·경북은 꼴찌…“일하기 좋은 제주”",
+       "source": "경향신문",
+       "link": "https://www.khan.co.kr/article/202612302051015"
+      },
+      {
+       "title": "부산, 여가·생활 지수 1위…‘여성 취업에 긍정적’",
+       "source": "KBS",
+       "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8752243&ref=A"
+      },
+      {
+       "title": "경북 ‘일·생활 균형 지수’ 2년 연속 꼴찌…대구는 12위",
+       "source": "영남일보",
+       "link": "https://www.yeongnam.com/web/view.php?key=20261230024459907"
+      },
+      {
+       "title": "'워라밸' 전국 3위 대전·4위 세종…충남은 평균 밑돌아",
+       "source": "충청투데이",
+       "link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2243069"
+      },
+      {
+       "title": "전국 ‘워라밸 지수’ 1위는 2년 연속 전남…꼴찌는 경북",
+       "source": "경향신문",
+       "link": "https://www.khan.co.kr/article/202612301448001"
+      },
+      {
+       "title": "대구경북 일·생활 불균형 심화",
+       "source": "대경일보",
+       "link": "https://www.dkilbo.com/news/articleView.html?idxno=566396"
+      },
+      {
+       "title": "일은 제주, 생활은 부산, 제도는 세종…지역별 ‘워라밸’ 보니",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/society/labor/1294290.html"
+      },
+      {
+       "title": "일·생활 균형 지수 전남 2년 연속 1위...일하기 좋은 곳은 제주",
+       "source": "여성신문",
+       "link": "https://www.womennews.co.kr/news/articleView.html?idxno=286283"
+      },
+      {
+       "title": "전국 '일·생활 균형' 1위는 전남‥'일하기 좋은 곳' 제주, '여가·생활'...",
+       "source": "MBC",
+       "link": "https://imnews.imbc.com/news/2026/society/article/10004143_36918.html"
+      },
+      {
+       "title": "17개 시·도 '일·생활 균형 제도' 점수 모두 올랐다",
+       "source": "아주경제",
+       "link": "https://www.ajunews.com/view/20261230095014152"
+      },
+      {
+       "title": "전남, 2년 연속 ‘워라밸’ 전국 1위…서울 2위·대전 3위",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1733605/?sc=Naver"
+      },
+      {
+       "title": "전국 17개 시·도 모두 근로시간 늘었는데…‘워라밸’ 1위는 2년째 ‘이...",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10983651?ref=naver"
+      },
+      {
+       "title": "전남, 일·생활 균형 지수 2년 연속 1위",
+       "source": "내일신문",
+       "link": "https://www.naeil.com/news/read/614025?ref=naver"
+      },
+      {
+       "title": "지난해 일·생활 균형 지수 개선세 유지…전남 2년 연속 1위",
+       "source": "노컷뉴스",
+       "link": "https://www.nocutnews.co.kr/news/6628789?utm_source=naver&utm_medium=article&utm_campaign=20261230090026"
+      },
+      {
+       "title": "워라밸 전국 1위 '전남'…일하기 좋은 곳은 제주·여가는 부산",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261229156500530?input=1195m"
+      },
+      {
+       "title": "통합 전 전남, 일·생활 균형 2년 연속 1위…서울 2위·대전 3위",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026123008350418713"
+      },
+      {
+       "title": "일·생활 균형 지수 역대 최고…근로시간은 모든 지역서 늘어",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261230_0003928620"
+      },
+      {
+       "title": "전남 '일·생활 균형 지수' 71.3점…2년 연속 전국 1위",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/economy/employment-labor/6402502"
+      }
+     ]
+    },
+    {
+     "title": "2035년까지 스스로 연구하는 'AI 과학자' 만든다",
+     "desc": "과학기술정보통신부는 30일 배경훈 부총리 겸 과기정통부 장관 주재로 과학기술관계장관회의를 열고 이 같은 내용을 담은 'K문샷 AI 과학자 미션 전략 로드맵'을 심의·의결했다. 우선 내년부터 국산 AI 모델과 과학기술...",
+     "link": "https://www.mk.co.kr/article/12246216",
+     "naver_link": "https://n.news.naver.com/mnews/article/009/0005784848?sid=105",
+     "source": "매일경제",
+     "pub": "2026-12-30T17:13+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과학기술정보통신부가 2035년까지 자율 연구를 수행하는 K문샷 AI 과학자 미션 전략 로드맵을 의결했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "가설 세우고 연구설계·실험까지 스스로…‘AI 과학자’ 2035년 개발",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20132812?ref=naver"
+      },
+      {
+       "title": "2035년까지 자율 연구하는 ‘AI 과학자’ 개발…내년엔 ‘과학 AI 랩’ ...",
+       "source": "조선일보",
+       "link": "https://www.chosun.com/economy/science/2026/12/30/MSDATU7OTZFRPPJS2MCEDYSL2Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
+      },
+      {
+       "title": "“가설 세우고 실험까지 스스로 척척”…2035년 ‘AI 과학자’ 뜬다",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10984369?ref=naver"
+      },
+      {
+       "title": "‘AI 과학자’로 인류난제 도전…AI가 자율실험실과 연구과제 수행",
+       "source": "디지털타임스",
+       "link": "https://www.dt.co.kr/article/12103227?ref=naver"
+      },
+      {
+       "title": "새해 'AI과학자' 실증 착수…글로벌 최상위 모델 '프론티어AI' 개발 도전",
+       "source": "동아사이언스",
+       "link": "https://www.dongascience.com/news/view/81660"
+      },
+      {
+       "title": "AI가 연구 기획하고 실험까지…2035년 '자율연구 AI 과학자' 만든다",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261230_0003929172"
+      }
+     ]
+    },
+    {
+     "title": "정부, 내년 GPU 3만3천장 배분…올해보다 3.7배 확대",
+     "desc": "과학기술정보통신부는 30일 제17회 과학기술관계장관회의에서 이런 내용을 담은 '국가 AI 혁신 가속화를 위한 정부 GPU 배분계획'을 심의·의결했다고 밝혔습니다. GPU 물량은 기종별 연산 성능을 고려해 엔비디아의...",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8751963&ref=A",
+     "naver_link": "https://n.news.naver.com/mnews/article/056/0012323032?sid=105",
+     "source": "KBS",
+     "pub": "2026-12-30T16:22+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과학기술정보통신부가 내년 정부 GPU 3만3000장의 배분계획을 의결했다. 올해보다 3.7배 확대된 규모다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "정부, 내년 GPU 3만 3000장 배분…산·학·연·정부 AI 사업 지원",
+       "source": "정책브리핑",
+       "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148979053&call_from=naver_news"
+      },
+      {
+       "title": "내년 AI GPU 3.3만장 공급 … 활용 못하면 회수후 재배분",
+       "source": "매일경제",
+       "link": "https://www.mk.co.kr/article/12246201"
+      },
+      {
+       "title": "정부 내년 GPU 3.3만장 푼다…프론티어AI·독파모에만 40% 배정 [2027 국가...",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2667008"
+      },
+      {
+       "title": "정부, 내년 GPU 3만3천 장 배분...올해보다 3.7배↑",
+       "source": "YTN",
+       "link": "https://www.ytn.co.kr/_ln/0102_202612301632484567"
+      },
+      {
+       "title": "정부, 내년 GPU 3.3만장 분배…프런티어AI·독파모는 1.3만장",
+       "source": "아주경제",
+       "link": "https://www.ajunews.com/view/20261230160401629"
+      },
+      {
+       "title": "프론티어 AI 개발에 '베라 루빈' 투입…GPU 8000장 집중 지원",
+       "source": "지디넷코리아",
+       "link": "https://zdnet.co.kr/view/?no=20261230111827"
+      },
+      {
+       "title": "정부, 내년 GPU 3만3000장 푼다…스타트업 이용료 37.5% 인하",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=04283686645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "과기정통부, 내년 GPU 3만3000장 배분⋯올해의 3.7배로 확대",
+       "source": "아이뉴스24",
+       "link": "http://www.inews24.com/view/9993597"
+      },
+      {
+       "title": "정부, 내년 GPU 3.3만장 배분…프론티어AI 개발에 8000장 투입",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261230000369"
+      },
+      {
+       "title": "정부 확보 GPU 3.3만장, 어디에 쓰이나…사용률 20% 미만은 회수",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/31/2026123009571730845"
+      },
+      {
+       "title": "정부, 내년 GPU 3.3만장 푼다…프런티어AI·독파모에 1만3000장 집중",
+       "source": "디지털데일리",
+       "link": "https://www.ddaily.co.kr/page/view/2026123010362456235"
+      },
+      {
+       "title": "정부, 내년 GPU 3만3000장 배분…올해보다 2만4000장 확대",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026123015030638563"
+      },
+      {
+       "title": "내년 정부 GPU 3.3만장 규모로 푼다…최상위·독자 AI에 1.3만장",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261230_0003929206"
+      },
+      {
+       "title": "[그래픽] 2027년 정부 GPU 배분계획",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/GYH20261230000500044?input=1363m"
+      }
+     ]
+    },
+    {
+     "title": "정부 4.6조 출자…‘세계 최상위 AI’ 만들 민관 합작사 세운다",
+     "desc": "과학기술정보통신부는 30일 과학기술관계장관회의를 열고 이 같은 내용이 담긴 ‘프론티어 인공지능 사업 추진 계획’을 의결했다고 밝혔다. 프론티어 인공지능 사업은 정부와 민간이 함께 출자한 기업을 세워 세계...",
+     "link": "https://www.hani.co.kr/arti/economy/it/1294352.html",
+     "naver_link": "https://n.news.naver.com/mnews/article/028/0002839229?sid=105",
+     "source": "한겨레",
+     "pub": "2026-12-30T16:02+09:00",
+     "keyword": "과학기술정보통신부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과학기술정보통신부가 관계장관회의에서 프론티어 인공지능 사업 추진계획을 의결했다. 정부가 4조6450억원을 출자해 민관 합작사를 세우는 내용이다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "최상위 AI 모델 개발… 국방·안보 등 핵심 분야 적용",
+       "source": "세계일보",
+       "link": "https://www.segye.com/newsView/20261230515064?OutUrl=naver"
+      },
+      {
+       "title": "정부 4.6조 ‘AI 승부수’… 미중에 맞설 기업 내년 출범",
+       "source": "서울신문",
+       "link": "https://www.seoul.co.kr/news/economy/2026/12/31/20261231029004?wlog_tag3=naver"
+      },
+      {
+       "title": "정부, 내년 4.6조 출자해 ‘프런티어 AI’ 개발 기업 출범",
+       "source": "동아일보",
+       "link": "https://www.donga.com/news/Economy/article/all/20261231/135294614/2"
+      },
+      {
+       "title": "한국, AI패권전쟁 참전…'한국판 오픈AI' 개발 승부수",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/31/2026123017160551684"
+      },
+      {
+       "title": "내년, 정부 4.6조 출자 '최상위 AI 개발' 민관기업 세운다",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/31/2026123019220871945"
+      },
+      {
+       "title": "‘한국판 클로드 미토스’ 개발할 AI기업 세운다…정부, 4.6조 투입",
+       "source": "동아일보",
+       "link": "https://www.donga.com/news/It/article/all/20261230/135293492/1"
+      },
+      {
+       "title": "민관 합작으로 ‘한국판 클로드’ 만든다… 정부, 4.6조 출자",
+       "source": "국민일보",
+       "link": "https://www.kmib.co.kr/article/20261230501676"
+      },
+      {
+       "title": "\"빅테크와 정면승부\"… 내년 7월 '프론티어 AI 기업' 띄운다",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612301823260574"
+      },
+      {
+       "title": "4.6조 '프론티어 AI', 오픈소스 대신 '빗장'…최상위 모델 '비공개'",
+       "source": "블로터",
+       "link": "https://www.bloter.net/news/articleView.html?idxno=682873"
+      },
+      {
+       "title": "민·관 9.3조원 투입…한국판 앤트로픽 육성",
+       "source": "한국경제",
+       "link": "https://www.hankyung.com/article/2026123018541"
+      },
+      {
+       "title": "민관 9조원 이상 투입해 프론티어AI 기업 띄운다…美·中 추격 본격화",
+       "source": "쿠키뉴스",
+       "link": "https://www.kukinews.com/article/view/kuk202612300207?mtm_campaign=naver"
+      },
+      {
+       "title": "독파모 이어 이번엔 프론티어 AI…10조원대 민관 프로젝트 시동",
+       "source": "매일경제",
+       "link": "https://www.mk.co.kr/article/12246224"
+      },
+      {
+       "title": "배경훈 \"프론티어 AI 첫 성과 내년 말 나올 것…초기 2조~4조 파라미터\"",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261230_0003929985"
+      },
+      {
+       "title": "美·中 따라잡을 '한국판 오픈AI'…내년 말 첫 성과",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=04588726645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "정부 내년 4.6조 출자...빅테크 추격할 ‘프론티어 AI’ 키운다 [2027 국...",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2667040"
+      },
+      {
+       "title": "[이슈진단+] 독파모·모두아이 이어 프론티어 AI…민간 투자 끌어낼 묘...",
+       "source": "지디넷코리아",
+       "link": "https://zdnet.co.kr/view/?no=20261230120945"
+      },
+      {
+       "title": "美·中 추격할 '한국형 프런티어 AI 기업' 내년 7월 출범",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261230000299"
+      },
+      {
+       "title": "[이슈진단+] AI 시대 '제2의 포스코' 키운다…정부가 프론티어 AI에 4.6조...",
+       "source": "지디넷코리아",
+       "link": "https://zdnet.co.kr/view/?no=20261230111854"
+      },
+      {
+       "title": "과기부, 4.6조 출자해 프론티어AI 기업 출범…GPU 3.3만장 배분",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261230001046"
+      },
+      {
+       "title": "정부, 세계 최고 AI 개발에 4.6조원 투입…GPU 3만3000장 공급",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1733732/?sc=Naver"
+      },
+      {
+       "title": "독파모 넘어 빅테크 추격…정부, 11조원 '프론티어 AI' 띄운다",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612301542356429"
+      },
+      {
+       "title": "정부, 4조6450억 출자해 민관 합작 ‘프런티어 AI’ 기업 내년 7월 출범",
+       "source": "조선일보",
+       "link": "https://www.chosun.com/economy/tech_it/2026/12/30/JN3BK3XSYNF7PA6NQDKYTY6RQ4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
+      },
+      {
+       "title": "정부, 10조원 들여 ‘프론티어AI’ 개발…“내년 7월 기업 출범 목표”",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10984384?ref=naver"
+      },
+      {
+       "title": "민관 10조원대 승부수…내년 '한국판 오픈AI' 띄운다",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=04286966645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "“가설 세우고 실험까지 스스로 척척”…2035년 ‘AI 과학자’ 뜬다",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10984369?ref=naver"
+      },
+      {
+       "title": "파라미터 2조↑ ‘프런티어AI’ 사업 본격 추진…민관 출자 11.6조원 규...",
+       "source": "디지털데일리",
+       "link": "https://www.ddaily.co.kr/page/view/2026123010292464294"
+      },
+      {
+       "title": "배경훈 \"최상위 AI 모델 확보는 시간 경쟁\"…정부 4.6조원 출자",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/it-science/internet-platform/6403167"
+      },
+      {
+       "title": "세계 최상위 AI 개발 나선다…정부 4조6450억원 출자",
+       "source": "지디넷코리아",
+       "link": "https://zdnet.co.kr/view/?no=20261230120531"
+      },
+      {
+       "title": "챗GPT·클로드 잡을 ‘K-AI’ 만든다…정부 4.6조, GPU 8000장 지원",
+       "source": "중앙일보",
+       "link": "https://www.joongang.co.kr/article/25492106"
+      },
+      {
+       "title": "정부, 4.6조 출자해 '프론티어AI' 기업 설립…GPU 3.3만장 푼다",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/31/2026123009304584556"
+      },
+      {
+       "title": "정부, 세계 최고수준 AI모델 개발 ‘프론티어AI’ 시동…4.6조 출자",
+       "source": "디지털타임스",
+       "link": "https://www.dt.co.kr/article/12103221?ref=naver"
+      },
+      {
+       "title": "정부, 4.6조 지원 '프론티어AI' 공공 지분 30% 미만 제한 … 독파모 '투트...",
+       "source": "뉴데일리경제",
+       "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050207.html"
+      },
+      {
+       "title": "프론티어AI 기업 내년 7월 출범… 민간 지분 70% 넘어야",
+       "source": "IT조선",
+       "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004435"
+      },
+      {
+       "title": "정부, 4.6조원 출자해 프론티어AI 기업 설립… 독자 AI·과학기술 역량 ...",
+       "source": "조선비즈",
+       "link": "https://biz.chosun.com/it-science/ict/2026/12/30/AVGNVZOTMVCNFJ6VVYKA7UX26E/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+      },
+      {
+       "title": "배경훈 \"해외 AI 의존 위험 가시화…글로벌 최상위 AI 모델 개발 속도\"",
+       "source": "머니투데이",
+       "link": "https://www.mt.co.kr/tech/2026/12/30/2026123014210733818"
+      },
+      {
+       "title": "\"글로벌 최상위 모델 목표\"…정부, 프런티어 AI 개발 본격화",
+       "source": "디지털투데이",
+       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726284"
+      },
+      {
+       "title": "정부, 내년 GPU 3.3만장 배분…프론티어 AI에 4조6450억 출자",
+       "source": "뉴스웍스",
+       "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908539"
+      }
+     ]
+    },
+    {
+     "title": "같은 연구장비, 1억원 가까이 비싸게 구매…정부, 가격 협상 직접 지원",
+     "desc": "이에 과기정통부는 장비 도입 단계에서 연구기관의 자율성을 확대하는 대신 사후관리 책임을 강화하는 방향으로 관리체계를 개편할 방침이다. 연구장비 가격 협상 지원…우수기관 자체심의 확대 과기정통부는...",
+     "link": "https://www.newsis.com/view/NISX20261230_0003929109",
+     "naver_link": "https://n.news.naver.com/mnews/article/003/0014415555?sid=103",
+     "source": "뉴시스",
+     "pub": "2026-12-30T16:00+09:00",
+     "keyword": "과기정통부",
+     "section": "정부정책동향",
+     "sub": "과학기술정보통신부",
+     "alt_sections": {},
+     "summary": "과기정통부가 연구장비 도입 시 가격 협상을 직접 지원하고 사후관리 책임을 강화하는 방향으로 관리체계를 개편한다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "중기부, 4조4천억 중기 R&D '사업화 성과 중심' 전면 개편",
+     "desc": "중소벤처기업부는 30일 제17회 과학기술관계장관회의에서 관계부처 합동으로 이런 내용의 '중소기업 기술혁신 지원제도(KOSBIR) 개편방안'을 발표했다. KOSBIR는 직전 3개년 평균 R&D 예산이 300억원 이상인 정부부처...",
+     "link": "https://www.yna.co.kr/view/AKR20261230120100030?input=1195m",
+     "naver_link": "https://n.news.naver.com/mnews/article/001/0016528488?sid=101",
+     "source": "연합뉴스",
+     "pub": "2026-12-30T16:00+09:00",
+     "keyword": "중소벤처기업부+과학",
+     "section": "정부정책동향",
+     "sub": "중소벤처기업부",
+     "alt_sections": {},
+     "summary": "중소벤처기업부는 제17회 과학기술관계장관회의에서 중소기업 R&D 지원제도(KOSBIR)를 매출·수출 성과 중심으로 개편한다고 발표했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "27년간 13배 커진 中企 R&D…기술료 발생률 11%→30% 높인다",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/industry/sb-founded/6403521"
+      },
+      {
+       "title": "中企 R&D 지원체계 전면 개선",
+       "source": "세계일보",
+       "link": "https://www.segye.com/newsView/20261230515065?OutUrl=naver"
+      },
+      {
+       "title": "중소기업 R&D 새 기준 만든다...이제 '매출'로 증명해야",
+       "source": "파이낸셜뉴스",
+       "link": "https://www.fnnews.com/news/202612301642230447"
+      },
+      {
+       "title": "정부, '중소기업 기술혁신 지원제도' 개편…\"돈이 되는 R&D로 전환\"",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026123017005684612"
+      },
+      {
+       "title": "정부, R&D 성과 제고 ‘中企 기술혁신 지원제도’ 대대적 개편",
+       "source": "메트로신문",
+       "link": "https://www.metroseoul.co.kr/article/20261230500692"
+      },
+      {
+       "title": "기술개발 넘어 매출·수출로…4.4조원 중기 R&D 체질 개선",
+       "source": "노컷뉴스",
+       "link": "https://www.nocutnews.co.kr/news/6629161?utm_source=naver&utm_medium=article&utm_campaign=20261230160029"
+      },
+      {
+       "title": "정부, 중소기업 R&D 사업화 성과 중심으로 개편",
+       "source": "조선비즈",
+       "link": "https://biz.chosun.com/industry/business-venture/2026/12/30/HXH3LO77I5H27HTURO4N5PZWME/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+      },
+      {
+       "title": "'돈이 되는 R&D'로 전환…정부, 4.4조 규모 中企 R&D 개편",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/industry/sb-founded/6402708"
+      },
+      {
+       "title": "4.4조원 규모 中企 R&D 전면 개편…‘돈 되는 기술’ 키운다",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10983780?ref=naver"
+      },
+      {
+       "title": "중기 R&D지원 판 바꾼다…'수출·매출' 중심 개편",
+       "source": "뉴시스",
+       "link": "https://www.newsis.com/view/NISX20261230_0003929251"
+      }
+     ]
+    }
+   ],
+   "note": null,
+   "candidates": 604
+  },
+  "유관기관동향": {
+   "items": [
+    {
+     "title": "표준연 신임 원장에 박연규…31일부터 3년 임기",
+     "desc": "지냈고, 올해 국제도량형위원회(CIPM) 위원의 대한민국 공식 추천 후보로 선정됐다. 한편, 이번 임시 이사회 안건으로 함께 오른 한국기계연구원 원장 선임 건은 무산됐다. 향후 재공모 절차가 진행될 예정이다.",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04979046645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "naver_link": "https://n.news.naver.com/mnews/article/018/0006432983?sid=105",
+     "source": "이데일리",
+     "pub": "2026-12-30T18:03+09:00",
+     "keyword": "한국기계연구원",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "국가과학기술연구회(NST) 임시이사회가 박연규 책임연구원을 한국표준과학연구원 신임 원장으로 선임했다고 전했다. 임기는 31일부터 3년이며, 같은 이사회에서 한국기계연구원 원장 선임은 무산돼 재공모에 들어간다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "한국표준과학연구원 신임 원장에 박연규 책임연구원",
+       "source": "조선일보",
+       "link": "https://www.chosun.com/economy/tech_it/2026/12/30/RH2EA3SDIVEUBDQLUG4MRAKYIA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
+      },
+      {
+       "title": "표준연 신임 원장에 박연규 부원장 선임...기계연은 재공모 결정",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261230000429"
+      },
+      {
+       "title": "표준연 신임 원장에 박연규 책임연구원…기계연은 '재공모'",
+       "source": "동아사이언스",
+       "link": "https://www.dongascience.com/news/view/81670"
+      },
+      {
+       "title": "표준연 신임 원장에 박연규 부원장…기계연 원장 선임은 ‘재공모’",
+       "source": "디지털타임스",
+       "link": "https://www.dt.co.kr/article/12103248?ref=naver"
+      },
+      {
+       "title": "표준연 신임 원장에 박연규 부원장···기계연은 재공모",
+       "source": "대덕넷",
+       "link": "http://www.hellodd.com/news/articleView.html?idxno=114407"
+      },
+      {
+       "title": "한국표준과학연구원 신임 원장에 박연규 책임연구원 선임",
+       "source": "뉴데일리",
+       "link": "https://cc.newdaily.co.kr/site/data/html/2026/12/30/2026123050393.html"
+      },
+      {
+       "title": "박연규 한국표준과학연구원 신임 원장 선임…31일 취임",
+       "source": "쿠키뉴스",
+       "link": "https://www.kukinews.com/article/view/kuk202612300215?mtm_campaign=naver"
+      },
+      {
+       "title": "‘측정과학 전문가’ 박연규 박사, 표준硏 신임원장 선임",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10984540?ref=naver"
+      },
+      {
+       "title": "표준연 새 원장에 박연규 부원장…2029년 12월까지 임기",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1734021/?sc=Naver"
+      },
+      {
+       "title": "NST, 한국표준과학연구원 박연규 신임 원장 선임",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20132759?ref=naver"
+      },
+      {
+       "title": "표준연 신임 원장에 박연규 책임연구원",
+       "source": "대전일보",
+       "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2324239"
+      }
+     ]
+    },
+    {
+     "title": "거점국립대 이공계 박사 60.4% 권역 이탈…포닥 체류 56.3%",
+     "desc": "과학기술정책연구원(STEPI) 엄미정 선임연구위원과 윤이정 연구원이 지난 11월 발간한 '과학기술정책 Brief' Vol. 2(제70호, '거점국립대학 이공계 신규 공급 박사의 특성 분석')에 따르면, 2022년도 조사(모집단 8...",
+     "link": "https://www.kyosu.net/news/articleView.html?idxno=214271",
+     "naver_link": "https://www.kyosu.net/news/articleView.html?idxno=214271",
+     "source": "교수신문",
+     "pub": "2026-12-30T14:16+09:00",
+     "keyword": "STEPI",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {
+      "참고보도": "인재·채용"
+     },
+     "summary": "STEPI 엄미정 선임연구위원 등이 발간한 정책 브리프에 따르면 거점국립대 이공계 신규 박사의 60.4%가 권역을 이탈했고, 포닥 체류율은 56.3%였다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "제 39대 원자력학회장에 문주현 단국대 교수 취임",
+     "desc": "문주현 신임 학회장은 서울대학교 원자핵공학과에서 박사학위를 받았으며, 동국대학교 교수와 한국연구재단 원자력PM 등을 거쳐 현재 단국대학교 에너지공학과 교수로 재직 중이다. 학회에서는 부회장 및 소통위원회...",
+     "link": "https://view.asiae.co.kr/article/2026123020270791651",
+     "naver_link": "https://n.news.naver.com/mnews/article/277/0005862808?sid=101",
+     "source": "아시아경제",
+     "pub": "2026-12-30T20:27+09:00",
+     "keyword": "한국연구재단",
+     "section": "유관기관동향",
+     "sub": "기타 유관기관",
+     "alt_sections": {},
+     "summary": "원자력학회가 문주현 단국대 교수를 제39대 학회장으로 선임해 취임을 앞두고 있다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "제39대 원자력학회장에 문주현 단국대 교수",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20132713?ref=naver"
+      },
+      {
+       "title": "한국원자력학회 신임 회장에 문주현 단국대 교수",
+       "source": "한국경제",
+       "link": "https://magazine.hankyung.com/business/article/202612301092b"
+      },
+      {
+       "title": "한국원자력학회장에 문주현 단국대 교수... “신뢰 받는 학회 만들 것”",
+       "source": "조선일보",
+       "link": "https://www.chosun.com/economy/economy_general/2026/12/30/CZKTUC4OEBFA7GXL3QXV4VWYIA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
+      },
+      {
+       "title": "원자력학회장에 문주현 단국대 교수…\"신뢰받는 학회 만들겠다\"",
+       "source": "뉴스웍스",
+       "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908599"
+      }
+     ]
+    },
+    {
+     "title": "이한주 이사장 \"AI 시대 발전 가로막는 기술·사회 격차⋯'기본사회'로...",
+     "desc": "한국과학기술단체총연합회(과총) 주최 제1회 ‘따뜻한 미래포럼’에서 AI 시대 급격한 기술 발전으로 인한 격차를 ‘기본사회’로 보완하는 방안을 제시하며 이같이 밝혔다. 따뜻한 미래포럼은 과총 창립 60주년에 제시된...",
+     "link": "https://www.etoday.co.kr/news/view/2666944",
+     "naver_link": "https://www.etoday.co.kr/news/view/2666944",
+     "source": "이투데이",
+     "pub": "2026-12-30T17:46+09:00",
+     "keyword": "과총",
+     "section": "유관기관동향",
+     "sub": "과총·단체",
+     "alt_sections": {},
+     "summary": "과총 이한주 이사장이 제1회 따뜻한 미래포럼에서 AI 시대 기술·사회 격차를 기본사회로 보완하는 방안을 제시했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "[인사] 한국전기연구원",
+     "desc": "◆한국전기연구원 △대전력평가본부장 이정기 △적합성운영본부장 최익순 △전력ICT연구센터장 오휘명 △분산전력시스템연구센터장 김경훈 △차세대전지연구센터장 이유진 △기술창업실장 오경연 △기업지원실장...",
+     "link": "https://www.etnews.com/20261230000434",
+     "naver_link": "https://n.news.naver.com/mnews/article/030/0003502466?sid=102",
+     "source": "전자신문",
+     "pub": "2026-12-30T17:24+09:00",
+     "keyword": "한국전기연구원",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "한국전기연구원이 대전력평가본부장, 전력ICT연구센터장, 차세대전지연구센터장 등 본부·센터장급 인사를 발표했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "[인사] 기후에너지환경부 外",
+       "source": "중앙일보",
+       "link": "https://www.joongang.co.kr/article/25492192"
+      }
+     ]
+    },
+    {
+     "title": "이화여자대학교 신경식·이준성 교수, 2027년 한국공학한림원 회원 선정",
+     "desc": "이화여대 신경식·이준성 교수 [사진출처=이화여대]  이화여자대학교 신경식 경영학부 교수와 이준성 건축도시시스템공학과 교수가 2027년도 한국공학한림원 회원으로 선정됐다. 신경식 교수는 일반회원에서 정회원으로...",
+     "link": "https://www.lecturernews.com/news/articleView.html?idxno=216118",
+     "naver_link": "https://www.lecturernews.com/news/articleView.html?idxno=216118",
+     "source": "한국강사신문",
+     "pub": "2026-12-30T16:22+09:00",
+     "keyword": "공학한림원",
+     "section": "유관기관동향",
+     "sub": "과학기술한림원",
+     "alt_sections": {},
+     "summary": "이화여대 신경식·이준성 교수가 2027년도 한국공학한림원 회원으로 선정됐다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "미래경제교육네트워크, 경제금융교사협회와 '초등 방과 후 경제교육' 맞...",
+     "desc": "이번 협약은 미래경제교육네트워크가 한국과학창의재단과 함께 추진하는 초등학교 방과 후 특색 분야 경제교육 프로그램의 전문성과 현장 적합성을 높이기 위해 마련됐다. 강사들의 교육 경험에 교사들의 학교 현장에...",
+     "link": "https://www.news1.kr/economy/trend/6403176",
+     "naver_link": "https://n.news.naver.com/mnews/article/421/0009372773?sid=101",
+     "source": "뉴스1",
+     "pub": "2026-12-30T14:31+09:00",
+     "keyword": "과학창의재단",
+     "section": "유관기관동향",
+     "sub": "한국과학창의재단",
+     "alt_sections": {},
+     "summary": "미래경제교육네트워크가 한국과학창의재단과 함께 추진하는 초등 방과 후 경제교육 프로그램의 강사 역량 강화를 위해 경제금융교사협회와 협약을 맺었다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "원자력硏, 연구·행정 돕는 'AI 동료' 도입",
+     "desc": "정부출연연구기관 최초로 도입했다. 원자력연구원은 연구개발과 행정업무를 지원하는 'KAERI AI 에이전트 포털(KAERI AI Agent Portal)'을 자체 구축하고 서비스를 시작했다고 30일 밝혔다. 정부출연연구기관 가운데...",
+     "link": "https://www.newsis.com/view/NISX20261230_0003929019",
+     "naver_link": "https://n.news.naver.com/mnews/article/003/0014414246?sid=102",
+     "source": "뉴시스",
+     "pub": "2026-12-30T10:25+09:00",
+     "keyword": "출연연",
+     "section": "유관기관동향",
+     "sub": "정부출연연구기관",
+     "alt_sections": {},
+     "summary": "원자력연구원이 정부출연연구기관 최초로 'KAERI AI 에이전트 포털'을 자체 구축해 연구개발과 행정업무를 지원하는 서비스를 시작했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "연구·행정 돕는 'AI 동료' 원자력연에...출연연 최초로 온프레미스 AI ...",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261230000450"
+      },
+      {
+       "title": "원자력硏, 출연연 최초 ‘AI 동료’ 도입",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10984546?ref=naver"
+      },
+      {
+       "title": "원자력연, ‘AI 동료’ 도입…연구부터 행정까지 지원",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20132503?ref=naver"
+      },
+      {
+       "title": "원자력연, 출연연 첫 내부망 AI 에이전트 통합 플랫폼 구축",
+       "source": "데일리안",
+       "link": "https://www.dailian.co.kr/news/view/1733671/?sc=Naver"
+      }
+     ]
+    }
+   ],
+   "note": null,
+   "candidates": 252
+  },
+  "여성과학기술인": {
+   "items": [
+    {
+     "title": "눈 대신 비 내린 북극의 경고…17년 지켜본 여성 해양학자",
+     "desc": "극지연구소 첫 여성 소장을 지낸 이홍금 전 소장은 '아라온호 보급품에 왜 생리대가 없느냐'고 문제를 제기해 개선을 이끌었다. 이제는 양 박사도 후배들의 버팀목이다. \"후배들이 열심히 일할 수 있도록 터를 닦아주는 게...",
+     "link": "https://www.womennews.co.kr/news/articleView.html?idxno=286220",
+     "naver_link": "https://n.news.naver.com/mnews/article/310/0000143095?sid=102",
+     "source": "여성신문",
+     "pub": "2026-12-30T17:58+09:00",
+     "keyword": "첫 여성",
+     "section": "여성과학기술인",
+     "sub": "여성 과학자·연구자",
+     "alt_sections": {},
+     "summary": "17년간 북극을 연구해 온 여성 해양학자의 경험과 극지 연구 현장의 경고를 전했다. 극지연구소 첫 여성 소장 출신 이홍금 전 소장이 아라온호 생리대 문제를 제기해 개선을 이끌었다고 소개했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    }
+   ],
+   "note": null,
+   "candidates": 8
+  },
+  "참고보도": {
+   "items": [
+    {
+     "title": "'경단녀' 207만→110만명… 10년만에 절반으로 '뚝'",
+     "desc": "30일 성평등가족부와 고용노동부가 공동 발간한 '2026년 여성경제활동 백서'에 따르면 지난해 15~64세 여성 고용률은 63.0%로 2015년에 비해 7.3%포인트 올랐다. 전년 대비 늘어난 15세 이상 취업자 19만3000명 중...",
+     "link": "https://www.mk.co.kr/article/12246286",
+     "naver_link": "https://n.news.naver.com/mnews/article/009/0005784902?sid=102",
+     "source": "매일경제",
+     "pub": "2026-12-30T17:41+09:00",
+     "keyword": "성평등가족부",
+     "section": "참고보도",
+     "sub": "기타 동향",
+     "alt_sections": {},
+     "summary": "성평등가족부와 고용노동부의 2026년 여성경제활동백서에 따르면 지난해 15~64세 여성 고용률은 63.0%로 2015년보다 7.3%포인트 올랐다.",
+     "importance": "★★☆",
+     "author": "",
+     "move_to": "참고보도",
+     "related": [
+      {
+       "title": "경단녀 절반으로 주는 동안…남편 육아휴직 14배 늘었다는데",
+       "source": "매일경제",
+       "link": "https://www.mk.co.kr/article/12246603"
+      },
+      {
+       "title": "경력단절 30대 여성이 끌어올린 여성 고용률",
+       "source": "부산일보",
+       "link": "https://www.busan.com/view/busan/view.php?code=2026123018200821800"
+      },
+      {
+       "title": "일하는 여성은 늘었지만…임금·돌봄·승진의 벽은 여전",
+       "source": "이로운넷",
+       "link": "https://www.eroun.net/news/articleView.html?idxno=101100"
+      },
+      {
+       "title": "성별임금격차 줄었지만 초단시간은 벌어져",
+       "source": "내일신문",
+       "link": "https://www.naeil.com/news/read/614066?ref=naver"
+      },
+      {
+       "title": "女 임금, 男의 72% 그쳐… 시간제 늘어 ‘고용의 질’도 악화",
+       "source": "문화일보",
+       "link": "https://www.munhwa.com/article/11642328?ref=naver"
+      },
+      {
+       "title": "워킹맘 늘어도 임금차 여전…남성 1만원 벌 때 여성은 7200원",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10984064?ref=naver"
+      },
+      {
+       "title": "30대 여성 일터 복귀…임금은 여전히 72%",
+       "source": "SBS",
+       "link": "https://biz.sbs.co.kr/article_hub/20000355837?division=NAVER"
+      },
+      {
+       "title": "[이코노미 플러스]출산·육아기 여성 고용률 상승…여전한 성별 임금 격...",
+       "source": "강원일보",
+       "link": "https://www.kwnews.co.kr/article/20261230500138"
+      },
+      {
+       "title": "30대 여성 고용률 70% 넘었지만… 남성보다 月154만 원 적게 번다",
+       "source": "대전일보",
+       "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2324073"
+      },
+      {
+       "title": "30대 여성 고용률 10년 새 70%대로 껑충…시간당 임금은 남성의 72%",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261230000134"
+      },
+      {
+       "title": "30대 여성 고용률 상승, 임금 격차는 여전",
+       "source": "KBS",
+       "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8751593&ref=A"
+      },
+      {
+       "title": "“경력단절 줄었다” 30대 여성 고용률 급등",
+       "source": "한국경제",
+       "link": "https://magazine.hankyung.com/business/article/202612309899b"
+      },
+      {
+       "title": "30대 여성 고용률 70%대…10년 새 15%p 넘게 올라",
+       "source": "SBS",
+       "link": "https://biz.sbs.co.kr/article_hub/20000355752?division=NAVER"
+      }
+     ],
+     "moved_from": "정부정책동향"
+    },
+    {
+     "title": "외국인유학생 40만 시대 목전…법무부 \"우수인재 정착 지원\"(종합)",
+     "desc": "특히 국내 대학을 졸업하고 한국어 능력과 학업 성적 등 요건을 갖춘 이공계 유학생이 제조업을 비롯해 인력이 부족한 현장에서 일할 수 있도록 체류자격 전환도 추진하기로 했다. 귀국한 유학생에게 복수비자를 발급해...",
+     "link": "https://www.yna.co.kr/view/AKR20261230100551004?input=1195m",
+     "naver_link": "https://n.news.naver.com/mnews/article/001/0016528726?sid=102",
+     "source": "연합뉴스",
+     "pub": "2026-12-30T17:15+09:00",
+     "keyword": "이공계",
+     "section": "참고보도",
+     "sub": "인재·채용",
+     "alt_sections": {},
+     "summary": "법무부가 국내 대학을 졸업한 이공계 유학생의 체류자격 전환과 정착 지원을 추진한다고 밝혔다. 외국인 유학생이 40만 명 시대를 앞두고 있다는 점이 배경이다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "[르포] 외국인 유학생 상담 20개 언어로…‘1345 콜센터’ 가보니 [유치...",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2666992"
+      },
+      {
+       "title": "[종합] \"취업시키고 싶어도 기업이 안 뽑아\"…법무부, 유학생 '육성형 이...",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261230001174"
+      },
+      {
+       "title": "내년부터 광역형 비자 정식 시행…외국인 선발·정착에 지자체 역할 확...",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/society/court-prosecution/6403494"
+      },
+      {
+       "title": "법무부, “입국부터 졸업 후까지 비자 손질”…10년 새 유학생 3.5배",
+       "source": "서울신문",
+       "link": "https://www.seoul.co.kr/news/society/2026/12/30/20261230500198?wlog_tag3=naver"
+      },
+      {
+       "title": "법무부 \"국내서 외국인재 양성해 정착 지원…국민 영향 최소화\"",
+       "source": "SBS",
+       "link": "https://biz.sbs.co.kr/article_hub/20000355899?division=NAVER"
+      },
+      {
+       "title": "외국인 유학생 35만명 시대…법무부, 취업·정착 중심 비자정책 개편",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=03988486645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+       "title": "이공계 외국인 유학생, 졸업 후 제조업 취업 길 넓어진다",
+       "source": "이투데이",
+       "link": "https://www.etoday.co.kr/news/view/2666881"
+      },
+      {
+       "title": "인력난 겪는 제조업에 외국인 유학생 활용…숙련기능인력 전환 확대한다",
+       "source": "서울경제",
+       "link": "https://www.sedaily.com/article/20132598?ref=naver"
+      },
+      {
+       "title": "우수 유학생 선별 유치한다…법무부, 요건 갖춘 인력 ‘체류자격 전환’...",
+       "source": "헤럴드경제",
+       "link": "https://biz.heraldcorp.com/article/10984260?ref=naver"
+      },
+      {
+       "title": "'유치' 넘어 '정착'으로…법무부, 외국인 유학생 비자 개편",
+       "source": "노컷뉴스",
+       "link": "https://www.nocutnews.co.kr/news/6629084?utm_source=naver&utm_medium=article&utm_campaign=20261230150028"
+      },
+      {
+       "title": "외국인 이공계 유학생 제조업 등 취업 쉬워진다…비자 전환 경로 신설",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/society/court-prosecution/6402625"
+      },
+      {
+       "title": "이공계 유학생, 졸업 후 제조업 숙련인력으로…법무부, 비자 전환 경로...",
+       "source": "뉴스핌",
+       "link": "https://www.newspim.com/news/view/20261230000661"
+      }
+     ]
+    },
+    {
+     "title": "'AI 대리전화' 반복·폭언 땐 상담 종료…정부, 공공기관 응대 지침 마련",
+     "desc": "이번 지침은 AI가 이용자를 대신해 문의와 예약 등을 처리하는 서비스가 확산하면서 공공기관 상담 현장의 혼선과 노동자 부담이 커진 데 따른 것이다. 정부에 따르면 주요 개인 AI 에이전트 서비스의 주간 이용자는 지난...",
+     "link": "https://www.dailian.co.kr/news/view/1733810/?sc=Naver",
+     "naver_link": "https://n.news.naver.com/mnews/article/119/0003172312?sid=105",
+     "source": "데일리안",
+     "pub": "2026-12-30T13:32+09:00",
+     "keyword": "공공기관+지침",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "정부가 AI 대리전화의 반복·폭언 시 상담을 종료할 수 있도록 하는 공공기관 응대 지침을 마련했다. AI 대리 문의 확산에 따른 상담 현장 부담이 배경이다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "AI 전화, 세 번 이상 반복하면 끊는다‥실효성은?",
+       "source": "MBC",
+       "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10004372_37012.html"
+      },
+      {
+       "title": "지칠 때까지 거는 AI비서 “끊어도 됩니다”…정부 지침 보니",
+       "source": "KBS",
+       "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8752586&ref=A"
+      },
+      {
+       "title": "AI비서가 같은 민원전화 3번 걸면 끊는다",
+       "source": "매일경제",
+       "link": "https://www.mk.co.kr/article/12246342"
+      },
+      {
+       "title": "박선원 의원 \"AI 시대 국민 상담 선택권과 상담노동자 권익 보호\"",
+       "source": "브레이크뉴스",
+       "link": "http://www.breaknews.com/1265475"
+      },
+      {
+       "title": "정부, AI 대리전화 상담 가이드라인 마련…반복·장시간 통화 제한",
+       "source": "EBN",
+       "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1735430"
+      }
+     ]
+    },
+    {
+     "title": "공공기관 이전 6곳 배정 경남…시군의회·지방시대위도 반발",
+     "desc": "경남으로 오는 기관 수가 상대적으로 매우 적을뿐더러 경남 주력산업과 1차 이전 공공기관과 연계성이 있는 기관 대부분이 빠졌다. 여기에다 한국저작권보호원은 경남혁신도시로 이미 옮긴 한국저작권위원회와 통폐합...",
+     "link": "https://www.yna.co.kr/view/AKR20261230091500052?input=1195m",
+     "naver_link": "https://n.news.naver.com/mnews/article/001/0016527664?sid=102",
+     "source": "연합뉴스",
+     "pub": "2026-12-30T11:47+09:00",
+     "keyword": "공공기관+통폐합",
+     "section": "참고보도",
+     "sub": "공공기관",
+     "alt_sections": {},
+     "summary": "경남이 2차 공공기관 지방이전에서 174곳 중 6곳만 배정받자 시군의회와 지방시대위원회가 재검토를 요구하고 있다고 전했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "경남시군의회 “공공기관 이전계획, 정부 배정 기준 공개·재협의 필요...",
+       "source": "국제신문",
+       "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261231.22008009901"
+      },
+      {
+       "title": "경남시군의회의장협의회 \"공공기관 2차 이전, 국가균형발전 원칙 지켜 ...",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026123017155138971"
+      },
+      {
+       "title": "경남시군의회의장협의회 \"제2차 공공기관 지방이전 전면 재검토하라\"",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/local/busan-gyeongnam/6403400"
+      },
+      {
+       "title": "'공공기관 사실상 4곳'…경남시군의회·지방시대위도 \"재검토하라\"",
+       "source": "노컷뉴스",
+       "link": "https://www.nocutnews.co.kr/news/6629197?utm_source=naver&utm_medium=article&utm_campaign=20261230155829"
+      },
+      {
+       "title": "공공기관 이전 홀대…일주일 지나도 들끓는 경남",
+       "source": "매일경제",
+       "link": "https://www.mk.co.kr/article/12246084"
+      },
+      {
+       "title": "조규일 시장 2027년 신년사, \"공공기관 이전 원점 재검토\"",
+       "source": "중도일보",
+       "link": "https://www.joongdo.co.kr/web/view.php?key=20261230010010206"
+      },
+      {
+       "title": "2차 공공기관 이전 후폭풍 계속",
+       "source": "내일신문",
+       "link": "https://www.naeil.com/news/read/614115?ref=naver"
+      },
+      {
+       "title": "진주·경남 1만명 한목소리…공공기관 2차 이전안 다시 짜라",
+       "source": "대한경제",
+       "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612292057552780236"
+      },
+      {
+       "title": "의령군의회, 공공기관 경남 배정안 재검토 촉구…인구감소지역 우선 배...",
+       "source": "쿠키뉴스",
+       "link": "https://www.kukinews.com/article/view/kuk202612300011?mtm_campaign=naver"
+      }
+     ]
+    },
+    {
+     "title": "외국인 과학기술인재 'K-STAR' 비자 체류 인원 678명…1년새 2배↑",
+     "desc": "K-STAR 비자트랙은 총장 추천을 받은 이공계 석·박사급 외국인 우수인재에게 취업 전에도 거주자격을... 앞서 법무부는 지난 2월 기존 이공계 특성화대학 5곳에만 적용하던 제도를 일반대학 27곳으로 넓혀 총 32개...",
+     "link": "https://www.newsis.com/view/NISX20261230_0003928925",
+     "naver_link": "https://n.news.naver.com/mnews/article/003/0014414082?sid=102",
+     "source": "뉴시스",
+     "pub": "2026-12-30T09:55+09:00",
+     "keyword": "이공계",
+     "section": "참고보도",
+     "sub": "인재·채용",
+     "alt_sections": {},
+     "summary": "K-STAR 비자로 체류하는 외국인 과학기술인재가 678명으로 1년 새 두 배가량 늘었다고 보도했다. 이공계 석·박사급 우수인재에게 취업 전 거주자격을 부여하는 제도다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "외국인 과학 인재 'K-STAR' 비자 확대 첫해…국내 체류자 두 배 '껑충'",
+       "source": "뉴스1",
+       "link": "https://www.news1.kr/society/court-prosecution/6402696"
+      },
+      {
+       "title": "'K-STAR 비자트랙' 확대 첫해…韓 정착 외국인 과학기술인재, 두 배 '껑충...",
+       "source": "이데일리",
+       "link": "https://www.edaily.co.kr/News/Read?newsId=02870006645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      }
+     ]
+    },
+    {
+     "title": "기존 예산은 존중하고 늘어나는 예산으로 개혁 추진… 역할 분담, 대학...",
+     "desc": "이번에 발간한 보고서는 교수와 기업인, 이공계 대학원생·박사후연구원 등 900명을 대상으로 정부 R&D 개편 방향에 대한 인식을 조사한 결과를 담았다. 조사 결과 연구 현장의 세 집단은 각자의 역할과 이해관계에 따라...",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519070",
+     "naver_link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519070",
+     "source": "핀포인트뉴스",
+     "pub": "2026-12-30T08:56+09:00",
+     "keyword": "이공계",
+     "section": "참고보도",
+     "sub": "인재·채용",
+     "alt_sections": {},
+     "summary": "교수, 기업인, 이공계 대학원생 등 900명을 대상으로 한 정부 R&D 개편 방향 인식 조사 결과를 담은 보고서가 발간됐다고 전했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "\"회사만 대전으로 갔다\"…공공기관 직원들 졸지에 주말부부",
+     "desc": "한국과학기술연구원, 국토교통과학기술진흥원, 한국과학창의재단, 한국벤처투자, 한국발명진흥회, 한국지식재산보호원, 코레일유통, 국가유산진흥원 등이 대상이다. 19개 기관에서 근무하는 4000여명의 임직원들은...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=03621126645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "naver_link": "https://n.news.naver.com/mnews/article/018/0006432782?sid=100",
+     "source": "이데일리",
+     "pub": "2026-12-30T13:47+09:00",
+     "keyword": "과학창의재단",
+     "section": "참고보도",
+     "sub": "일·가정양립",
+     "alt_sections": {
+      "참고보도": "일·가정양립"
+     },
+     "summary": "이전 공공기관 19곳 중 대전으로 옮긴 기관의 직원들이 가족과 떨어져 사는 주말부부 문제를 겪고 있다는 실태가 전해졌다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "참고보도",
+     "related": [],
+     "moved_from": "유관기관동향"
+    },
+    {
+     "title": "업계 첫 여성 CSO 발탁한 현대건설, 전 현장 공사 멈추고 안전 점검",
+     "desc": "앞서 현대건설은 지난 17일 박인주 상무를 건설업계 최초의 여성 안전최고책임자(CSO)로 선임하고... 서울 강남구 일원동 '디에이치 포레센트' 현장에서 현대건설 최초의 여성 현장소장을 맡았다. 이후 품질관리실장과...",
+     "link": "https://www.mt.co.kr/estate/2026/12/30/2026123017110386606",
+     "naver_link": "https://n.news.naver.com/mnews/article/008/0005462117?sid=101",
+     "source": "머니투데이",
+     "pub": "2026-12-30T17:17+09:00",
+     "keyword": "첫 여성",
+     "section": "참고보도",
+     "sub": "기타 동향",
+     "alt_sections": {},
+     "summary": "현대건설이 박인주 상무를 건설업계 최초 여성 안전최고책임자로 선임하고 국내 전 현장 공사를 일시 중단해 안전 점검에 나섰다고 밝혔다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "참고보도",
+     "related": [
+      {
+       "title": "\"안전 실효성 높이자\" 현대건설 임직원, 본사·현장서 머리맞대",
+       "source": "아시아경제",
+       "link": "https://view.asiae.co.kr/article/2026123016535865068"
+      },
+      {
+       "title": "현대건설, 국내 전 현장 공사 일시 중단…안전·품질 쇄신 나서",
+       "source": "아주경제",
+       "link": "https://www.ajunews.com/view/20261230164307817"
+      },
+      {
+       "title": "이한우 현대건설 대표 \"안전과 품질, 현장 실행 뒷받침돼야\"",
+       "source": "더팩트",
+       "link": "https://news.tf.co.kr/read/economy/2407275.htm"
+      }
+     ],
+     "moved_from": "여성과학기술인"
+    }
+   ],
+   "note": null,
+   "candidates": 81
+  },
+  "기고칼럼": {
+   "items": [
+    {
+     "title": "[ET시론] 새해, 연구 결실을 농업인의 삶으로",
+     "desc": "'K농업과학기술협의체'를 중심으로 농업인과 기업, 소비자에게 먼저 다가가 작은 목소리도 연구 개발과 기술보급에 반영하겠다. 우리 농업기술의 가능성은 국내에만 머물지 않는다. KOICA와 함께하는 '혁신적 농촌공동체...",
+     "link": "https://www.etnews.com/20261230000065",
+     "naver_link": "https://n.news.naver.com/mnews/article/030/0003502400?sid=101",
+     "source": "전자신문",
+     "pub": "2026-12-30T16:01+09:00",
+     "keyword": "시론+과학기술",
+     "section": "기고칼럼",
+     "sub": "과학기술 칼럼·기고",
+     "alt_sections": {},
+     "summary": "K농업과학기술협의체를 중심으로 농업인·기업·소비자의 목소리를 연구개발과 기술보급에 반영하고, 우리 농업기술의 해외 확산 가능성을 강조했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": []
+    },
+    {
+     "title": "[특별기고] 19개 공공기관 대전 이전, 연구개발 성과의 사업화에 힘을 ...",
+     "desc": "이전 대상은 과학기술·R&D 8개, 창업·지식재산 5개, 철도운영 2개, 행정지원 4개 기관이다. 특히 과학기술과 창업·지식재산 분야 기관이 다수 포함되면서, 대전이 가진 연구개발 역량에 새로운 성장동력이 더해지고 지역...",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1202562",
+     "naver_link": "https://www.ggilbo.com/news/articleView.html?idxno=1202562",
+     "source": "금강일보",
+     "pub": "2026-12-30T13:28+09:00",
+     "keyword": "기고+과학기술",
+     "section": "기고칼럼",
+     "sub": "과학기술 칼럼·기고",
+     "alt_sections": {},
+     "summary": "19개 공공기관의 대전 이전을 계기로 과학기술·R&D 기관과 창업·지식재산 기관이 집중되는 점을 짚고, 연구개발 성과의 사업화 방안을 제언했다.",
+     "importance": "★☆☆",
+     "author": "",
+     "move_to": "",
+     "related": [
+      {
+       "title": "[기고] 2차 공공기관 이전, 나누기에서 키우기로",
+       "source": "서울신문",
+       "link": "https://www.seoul.co.kr/news/editOpinion/opinion/contribution/2026/12/31/20261231026003?wlog_tag3=naver"
+      },
+      {
+       "title": "[기고]거점국립대와 공공기관 동반성장은 인재가 머물게 만드는 길",
+       "source": "한국일보",
+       "link": "https://www.hankookilbo.com/news/article/A2026123008540000362?did=NA"
+      },
+      {
+       "title": "[사설] 과학·행정·AI·창업에 빛나는 충청권 새해 기대",
+       "source": "대전일보",
+       "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2324254"
+      }
+     ]
+    }
+   ],
+   "note": null,
+   "candidates": 10
+  }
+ }
+}
